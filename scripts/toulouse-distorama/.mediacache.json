@@ -42156,7 +42156,10 @@
     "bandcamp_url": "https://bigelectriccat.bandcamp.com/album/dreams-of-a-mad-king",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2510485758/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-12"
+    "event_date": "2026-12-12",
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-11-30"
   },
   "DEATH FROM ABOVE": {
     "youtube_candidates": [
