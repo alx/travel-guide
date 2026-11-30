@@ -45574,11 +45574,15 @@
     ],
     "youtube_score": 0.65,
     "youtube_auto_validated": false,
-    "youtube_video_id": "ckmo77-jvjo",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-05"
+    "event_date": "2026-12-05",
+    "youtube_rejected_ids": [
+      "ckmo77-jvjo"
+    ],
+    "youtube_validated": false
   },
   "ESTHESIS": {
     "youtube_candidates": [
