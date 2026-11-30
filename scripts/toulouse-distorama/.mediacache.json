@@ -44522,7 +44522,10 @@
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
-    "event_date": "2026-12-13"
+    "event_date": "2026-12-13",
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-11-30"
   },
   "IKIOUS": {
     "youtube_candidates": [
