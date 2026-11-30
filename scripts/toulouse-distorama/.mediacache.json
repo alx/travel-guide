@@ -42596,11 +42596,15 @@
     ],
     "youtube_score": 3.41,
     "youtube_auto_validated": false,
-    "youtube_video_id": "gRkWlTPvRKM",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
-    "event_date": "2026-12-12"
+    "event_date": "2026-12-12",
+    "youtube_rejected_ids": [
+      "gRkWlTPvRKM"
+    ],
+    "youtube_validated": false
   },
   "BERGÉ VERSER": {
     "youtube_candidates": [
