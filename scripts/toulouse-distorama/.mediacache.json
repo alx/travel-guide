@@ -45650,11 +45650,14 @@
     ],
     "youtube_score": 5.54,
     "youtube_auto_validated": false,
-    "youtube_video_id": "4iv8UKHVDcM",
+    "youtube_video_id": "YKOVOCOr8lU",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-11"
+    "event_date": "2026-12-11",
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-11-30"
   },
   "SOLVENTIS": {
     "youtube_candidates": [
