@@ -44601,11 +44601,15 @@
     ],
     "youtube_score": 0.9,
     "youtube_auto_validated": false,
-    "youtube_video_id": "kCDFM_A-s1c",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
-    "event_date": "2026-12-13"
+    "event_date": "2026-12-13",
+    "youtube_rejected_ids": [
+      "kCDFM_A-s1c"
+    ],
+    "youtube_validated": false
   },
   "ARDENTE": {
     "youtube_candidates": [
