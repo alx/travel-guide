@@ -33271,7 +33271,9 @@
     "youtube_rejected_ids": [
       "jMtcPHYf-XQ"
     ],
-    "youtube_validated": false
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-11-30"
   },
   "DOUCE ANGOISSE": {
     "youtube_candidates": [
