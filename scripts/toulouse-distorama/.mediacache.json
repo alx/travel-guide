@@ -41900,13 +41900,14 @@
     ],
     "youtube_score": 1.03,
     "youtube_auto_validated": false,
-    "youtube_video_id": "HsyBlf9a21o",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-11",
     "youtube_rejected_ids": [
-      "9fFjIGu9wOI"
+      "9fFjIGu9wOI",
+      "HsyBlf9a21o"
     ],
     "youtube_validated": false
   },
