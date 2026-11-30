@@ -42318,11 +42318,15 @@
     ],
     "youtube_score": 0.81,
     "youtube_auto_validated": false,
-    "youtube_video_id": "4JkA68kceCw",
+    "youtube_video_id": "",
     "bandcamp_url": "https://bucketheadpikes.bandcamp.com/",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1836643031/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-12"
+    "event_date": "2026-12-12",
+    "youtube_rejected_ids": [
+      "4JkA68kceCw"
+    ],
+    "youtube_validated": false
   },
   "FUN FUN FUNERAL": {
     "youtube_candidates": [
