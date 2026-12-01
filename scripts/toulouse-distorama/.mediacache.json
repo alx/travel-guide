@@ -44806,11 +44806,15 @@
     ],
     "youtube_score": 0.56,
     "youtube_auto_validated": false,
-    "youtube_video_id": "pMptjSaLQm0",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
-    "event_date": "2026-12-14"
+    "event_date": "2026-12-14",
+    "youtube_rejected_ids": [
+      "pMptjSaLQm0"
+    ],
+    "youtube_validated": false
   },
   "AESTAS": {
     "youtube_candidates": [
