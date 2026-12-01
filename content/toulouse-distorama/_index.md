@@ -1,6 +1,6 @@
 ---
 title: "DistoraMaps"
-description: "Concerts et événements underground à Toulouse — 7 prochains jours (lundi 30 novembre 2026 – dimanche 6 décembre 2026)."
+description: "Concerts et événements underground à Toulouse — 7 prochains jours (mardi 1 décembre 2026 – lundi 7 décembre 2026)."
 type: "toulouse-distorama-event"
 accent_color: "#ffffff"
 section: "community"
