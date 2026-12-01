@@ -4056,7 +4056,7 @@
     "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": true,
+    "bandcamp_searched": false,
     "youtube_candidates": [
       {
         "id": "xue9cSVZp-U",
@@ -35192,7 +35192,7 @@
     "event_date": "2026-11-06"
   },
   "KLUB2CŒUR": {
-    "youtube_video_id": "fWVvN-6Dt1g",
+    "youtube_video_id": "KwaU-SYMBpw",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -39923,7 +39923,7 @@
     "event_date": "2026-11-21"
   },
   "Fanfares 100 % meufs et minorités de genre -> Dimanche Intense": {
-    "youtube_video_id": "iK5KqczKdm4",
+    "youtube_video_id": "6Vy6Sv92DV4",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -42580,7 +42580,7 @@
     ],
     "youtube_score": 0.69,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "efyVQ2qTiKg",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -42615,7 +42615,7 @@
     ],
     "youtube_score": 0.36,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "SrCswbTxgzM",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43133,7 +43133,7 @@
     "event_date": "2026-12-18"
   },
   "Antiform by NUL EN TEKNO PRODUCTION": {
-    "youtube_video_id": "vSpwSKbu0As",
+    "youtube_video_id": "kfyAWJ1o_fA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43472,10 +43472,10 @@
     ],
     "youtube_score": 0.78,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "0iYSfavCYXM",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": true,
+    "bandcamp_searched": false,
     "event_date": "2026-12-03",
     "youtube_rejected_ids": [
       "RR_K0L7B7RM",
@@ -43484,7 +43484,7 @@
     "youtube_validated": false
   },
   "Soutien à Autonomie : AESTAS": {
-    "youtube_video_id": "iGL4NCXnW-4",
+    "youtube_video_id": "tCuu5svODO8",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43756,7 +43756,7 @@
     ],
     "youtube_score": 0.85,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "P_xi42PwCPA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -44812,7 +44812,7 @@
     ],
     "youtube_score": 0.56,
     "youtube_auto_validated": false,
-    "youtube_video_id": "yOsaY8dsFns",
+    "youtube_video_id": "bQOf2zNKAiw",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -44821,7 +44821,9 @@
       "pMptjSaLQm0",
       "0McBLwxndLI"
     ],
-    "youtube_validated": false
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-12-01"
   },
   "AESTAS": {
     "youtube_candidates": [
@@ -45617,7 +45619,7 @@
     ],
     "youtube_score": 1.52,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "6Tmp6y1rxbA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
