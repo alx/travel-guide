@@ -381,12 +381,9 @@ async def handle_reaction(payload) -> None:  # discord.ReactionEvent (no public 
     else:
         return
 
-    state = load_state()
-    found = _find_by_message(state, payload.message_id)
-    if not found:
+    # Cheap pre-check so we don't fetch messages that aren't ours.
+    if _find_by_message(load_state(), payload.message_id) is None:
         return  # not one of our alert messages
-    key, meta = found
-    date_str, artist = key.split("|", 1)
 
     channel = client.get_channel(CHANNEL_ID)
     try:
@@ -395,12 +392,18 @@ async def handle_reaction(payload) -> None:  # discord.ReactionEvent (no public 
         print(f"⚠ cannot fetch message {payload.message_id}: {e}")
         return
 
-    print(f"[reaction] {decision} {artist!r} → {meta.get('video_id')} ({payload.event_type})")
-
-    # Serialise the read-modify-write of .mediacache.json (plus its git
-    # commit/push). Without this, overlapping reactions reload a stale cache
-    # and silently drop each other's rejections.
+    # Serialise the whole read-modify-write of BOTH state and .mediacache.json
+    # (plus the git commit/push). State must be re-read *inside* the lock: a
+    # snapshot taken before acquiring it is stale, and save_state() would then
+    # clobber entries written by reactions that landed in the meantime.
     async with REACTION_LOCK:
+        state = load_state()
+        found = _find_by_message(state, payload.message_id)
+        if not found:
+            return  # already handled by a concurrent reaction, or gone
+        key, meta = found
+        date_str, artist = key.split("|", 1)
+        print(f"[reaction] {decision} {artist!r} → {meta.get('video_id')} ({payload.event_type})")
         await _apply_reaction(decision, date_str, artist, meta, m, payload, state, key)
 
 
