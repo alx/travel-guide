@@ -45615,14 +45615,15 @@
     ],
     "youtube_score": 1.52,
     "youtube_auto_validated": false,
-    "youtube_video_id": "Ct7Gfvx4y4g",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-05",
     "youtube_rejected_ids": [
       "ckmo77-jvjo",
-      "jD7aUbeUbTw"
+      "jD7aUbeUbTw",
+      "Ct7Gfvx4y4g"
     ],
     "youtube_validated": false
   },
