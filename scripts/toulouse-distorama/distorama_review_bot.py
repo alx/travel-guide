@@ -106,6 +106,12 @@ def load_state() -> dict:
     return {"alerted": {}}
 
 
+# Guards against concurrent cycles (duplicate cycle_loop tasks) and against
+# concurrent reactions racing on the same state/mediacache files.
+CYCLE_LOCK = asyncio.Lock()
+REACTION_LOCK = asyncio.Lock()
+
+
 def save_state(state: dict) -> None:
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     tmp = STATE_PATH.with_suffix(".tmp")
@@ -217,18 +223,28 @@ async def run_ingest_stream(client: discord.Client) -> None:
 
 client = discord.Client(intents=discord.Intents.default())
 
+# on_ready fires on every gateway (re)connect — keep exactly one cycle loop.
+_cycle_task: asyncio.Task | None = None
+
 
 @client.event
 async def on_ready() -> None:
+    global _cycle_task
     print(f"Logged in as {client.user} (id={client.user.id})")
-    asyncio.create_task(cycle_loop())
+    if _cycle_task is not None and not _cycle_task.done():
+        print("on_ready: cycle loop already running — not starting another")
+        return
+    _cycle_task = asyncio.create_task(cycle_loop())
 
 
 async def cycle_loop() -> None:
     await asyncio.sleep(15)
     while True:
         try:
-            await run_cycle(client)
+            # Serialise cycles: a second trigger must never run ingest/alerts
+            # concurrently with an in-flight one.
+            async with CYCLE_LOCK:
+                await run_cycle(client)
         except Exception as e:
             print(f"⚠ cycle error: {e}")
         now = datetime.now()
@@ -275,7 +291,19 @@ async def send_alerts(client: discord.Client) -> None:
         return
 
     sent = 0
+    # One message per YouTube video per cycle: several artist spellings can
+    # resolve to the same candidate ("DJ set X" / "Dj set X" / "X"), and we
+    # already alerted videos earlier in this very loop.
+    seen_videos = {
+        meta.get("video_id")
+        for key, meta in alerted.items()
+        if meta.get("video_id")
+    }
     for row in fresh[:MAX_PER_RUN]:
+        vid = row.get("video_id")
+        if vid and vid in seen_videos:
+            print(f"↷ skip {row['artist']!r} — video {vid} already alerted")
+            continue
         msg = (
             f"**{row['artist']}** · {row['venue']} · {row['date']}\n"
             f"{row['url']}\n\n"
@@ -292,6 +320,11 @@ async def send_alerts(client: discord.Client) -> None:
             "url": row["url"],
         }
         sent += 1
+        if vid:
+            seen_videos.add(vid)
+        # Persist immediately: if the process dies mid-loop, messages already
+        # posted must not become untracked orphans (they'd be re-sent later).
+        save_state(state)
         await asyncio.sleep(1.0)
 
     if sent:
@@ -364,6 +397,23 @@ async def handle_reaction(payload) -> None:  # discord.ReactionEvent (no public 
 
     print(f"[reaction] {decision} {artist!r} → {meta.get('video_id')} ({payload.event_type})")
 
+    # Serialise the read-modify-write of .mediacache.json (plus its git
+    # commit/push). Without this, overlapping reactions reload a stale cache
+    # and silently drop each other's rejections.
+    async with REACTION_LOCK:
+        await _apply_reaction(decision, date_str, artist, meta, m, payload, state, key)
+
+
+async def _apply_reaction(
+    decision: str,
+    date_str: str,
+    artist: str,
+    meta: dict,
+    m,
+    payload,
+    state: dict,
+    key: str,
+) -> None:
     cache = load_mediacache()
     entry = cache.get(artist, {})
     if decision == "approve":
