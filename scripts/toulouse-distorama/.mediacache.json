@@ -44719,11 +44719,15 @@
     ],
     "youtube_score": 4.77,
     "youtube_auto_validated": false,
-    "youtube_video_id": "TX025rhlDTk",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
-    "event_date": "2026-12-14"
+    "event_date": "2026-12-14",
+    "youtube_rejected_ids": [
+      "TX025rhlDTk"
+    ],
+    "youtube_validated": false
   },
   "CAFÉ DES SPORES": {
     "youtube_candidates": [
