@@ -4053,7 +4053,7 @@
     "youtube_validated": true
   },
   "COUP DROIT": {
-    "youtube_video_id": "-Ymf3BMDfcY",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
@@ -4135,7 +4135,8 @@
     "youtube_auto_validated": false,
     "event_date": "2026-12-05",
     "youtube_rejected_ids": [
-      "5h56bKeGbHw"
+      "5h56bKeGbHw",
+      "-Ymf3BMDfcY"
     ],
     "youtube_validated": false
   },
