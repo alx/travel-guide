@@ -4053,34 +4053,34 @@
     "youtube_validated": true
   },
   "COUP DROIT": {
-    "youtube_video_id": "",
+    "youtube_video_id": "v0oL_s154xg",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "youtube_candidates": [
       {
-        "id": "xue9cSVZp-U",
-        "title": "Comment réussir un coup droit ? - Tuto Tennis Technique #4 avec Paul-Henri Mathieu | FFT",
-        "channel": "Fédération Française de Tennis",
-        "views": 142214,
-        "score": 0.64,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=xue9cSVZp-U"
-      },
-      {
         "id": "4J7wZ7NTIeU",
         "title": "5 Étapes pour un Coup Droit Parfait (technique d’une pro)",
         "channel": "Pauline Payet",
-        "views": 80548,
+        "views": 81276,
         "score": 0.61,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=4J7wZ7NTIeU"
       },
       {
+        "id": "xue9cSVZp-U",
+        "title": "Comment réussir un coup droit ? - Tuto Tennis Technique #4 avec Paul-Henri Mathieu | FFT",
+        "channel": "Fédération Française de Tennis",
+        "views": 142546,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xue9cSVZp-U"
+      },
+      {
         "id": "5h56bKeGbHw",
         "title": "Comment FRAPPER le Coup Droit PARFAIT",
         "channel": "Jules Marie",
-        "views": 419799,
+        "views": 420171,
         "score": 0.7,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=5h56bKeGbHw"
@@ -4089,7 +4089,7 @@
         "id": "v0oL_s154xg",
         "title": "Comment faire un coup droit au tennis ? (4 étapes faciles)",
         "channel": "Grégoire & Vincent – Club House",
-        "views": 119832,
+        "views": 119927,
         "score": 0.63,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=v0oL_s154xg"
@@ -4098,7 +4098,7 @@
         "id": "YTZzEkzNZ5A",
         "title": "Comment faire un bon coup droit ?",
         "channel": "Pauline Payet",
-        "views": 95517,
+        "views": 96038,
         "score": 0.62,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=YTZzEkzNZ5A"
@@ -4107,7 +4107,7 @@
         "id": "-Ymf3BMDfcY",
         "title": "coup droit tennis - fondamentaux techniques pour débutants",
         "channel": "Tennis Pourcentage",
-        "views": 166652,
+        "views": 166682,
         "score": 0.65,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=-Ymf3BMDfcY"
@@ -4116,7 +4116,7 @@
         "id": "Xp_ypn9Dkuo",
         "title": "Apprendre à frapper un coup droit | Tennis",
         "channel": "SIKANA Français",
-        "views": 35240,
+        "views": 35392,
         "score": 0.57,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=Xp_ypn9Dkuo"
@@ -4125,13 +4125,13 @@
         "id": "rIzfQchuq3M",
         "title": "Exploite une balle lente pour attaquer et finir en coup droit🎾🔥💥",
         "channel": "Frédéric Petitjean ",
-        "views": 16025,
+        "views": 16076,
         "score": 0.53,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=rIzfQchuq3M"
       }
     ],
-    "youtube_score": 0.65,
+    "youtube_score": 0.63,
     "youtube_auto_validated": false,
     "event_date": "2026-12-05",
     "youtube_rejected_ids": [
@@ -35193,7 +35193,7 @@
     "event_date": "2026-11-06"
   },
   "KLUB2CŒUR": {
-    "youtube_video_id": "KwaU-SYMBpw",
+    "youtube_video_id": "_pYPthFgFSE",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43588,7 +43588,8 @@
     "event_date": "2026-12-06",
     "youtube_rejected_ids": [
       "7wKyL5hqR1s",
-      "Fg1jJ1V7l58"
+      "Fg1jJ1V7l58",
+      "HVrf7BE6SJc"
     ],
     "youtube_validated": false
   },
@@ -43860,7 +43861,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Tombola du Kiosk": {
-    "youtube_video_id": "Ra0Vx5Fpt-M",
+    "youtube_video_id": "wZ8vHymad_s",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -45972,5 +45973,885 @@
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-20"
+  },
+  "DJ sets – House, Funk, Disco & Electro : POMPOT": {
+    "youtube_candidates": [
+      {
+        "id": "d77gTBvX0K8",
+        "title": "Pump It",
+        "channel": "The Black Eyed Peas - Topic",
+        "views": 189661515,
+        "score": 1.03,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=d77gTBvX0K8"
+      }
+    ],
+    "youtube_score": 1.03,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "d77gTBvX0K8",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-04"
+  },
+  "MONKEY LÉO": {
+    "youtube_candidates": [
+      {
+        "id": "rl9FFZZnWWo",
+        "title": "Dance Monkey (metal cover by Leo Moracchioli feat. Rabea &amp; Hannah)",
+        "channel": "Frog Leap Studios",
+        "views": 50418182,
+        "score": 0.96,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rl9FFZZnWWo"
+      },
+      {
+        "id": "d75ZFREKNS0",
+        "title": "#leo #monkey #wildlife #cute #babymonkey",
+        "channel": "Snootlings TV",
+        "views": 41204,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=d75ZFREKNS0"
+      },
+      {
+        "id": "ZNGlFK3VfWY",
+        "title": "Leo Monkey ! #monkeyrainbow #animals #monkey #monkeybab",
+        "channel": "Short Monkey 2024",
+        "views": 26339,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ZNGlFK3VfWY"
+      },
+      {
+        "id": "y60ZEv6Ot5o",
+        "title": "Leo very cute #leo #animals #monkey",
+        "channel": "Monkey Daily A",
+        "views": 13589,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=y60ZEv6Ot5o"
+      },
+      {
+        "id": "6yZQ8VOlhFo",
+        "title": "Leo and Family!! Amber and King !!!!#short#monkeys#rainbowmonke",
+        "channel": "Sala Wild Monkeys",
+        "views": 8672989,
+        "score": 0.87,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6yZQ8VOlhFo"
+      },
+      {
+        "id": "ZPL700hn860",
+        "title": "Learn the monkey turn! 🐒 #bodyweighttraining #movement",
+        "channel": "LeoMoves",
+        "views": 56473,
+        "score": 0.59,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ZPL700hn860"
+      },
+      {
+        "id": "X1-oslKzauo",
+        "title": "Leo drowns #monkey #animals #babymonkey #cambodia #baby #funny",
+        "channel": "Adventure with Ma",
+        "views": 600860,
+        "score": 0.72,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=X1-oslKzauo"
+      },
+      {
+        "id": "vt_ymx2lFbg",
+        "title": "Baby Monkey Looks Sleepy, Hungry, and Absolutely Adorable 🍼😴 | Leo Monkey",
+        "channel": "Leo Monkey",
+        "views": 613,
+        "score": 0.35,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=vt_ymx2lFbg"
+      }
+    ],
+    "youtube_score": 0.96,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "rl9FFZZnWWo",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-04"
+  },
+  "ANTOINE MERMET": {
+    "youtube_candidates": [
+      {
+        "id": "jmMXTn9688M",
+        "title": "Antoine Mermet | New Cal Style",
+        "channel": "Naish Kiteboarding",
+        "views": 8188,
+        "score": 0.49,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=jmMXTn9688M"
+      },
+      {
+        "id": "YkH5cpnKLYE",
+        "title": "SOLO INSOLENT - Live Concert #6 : Antoine Mermet on synth",
+        "channel": "Ouch ! Records",
+        "views": 907,
+        "score": 3.37,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=YkH5cpnKLYE"
+      },
+      {
+        "id": "4xytjWkFKJM",
+        "title": "TU L&#39;ATTENDS CETTE LETTRE",
+        "channel": "VOCODER - Topic",
+        "views": 21,
+        "score": 0.17,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=4xytjWkFKJM"
+      },
+      {
+        "id": "SXfkMpYQBRY",
+        "title": "Antoine Mermet  back in New Caledonia",
+        "channel": "Antoine Mermet",
+        "views": 946,
+        "score": 5.37,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=SXfkMpYQBRY"
+      },
+      {
+        "id": "2ETZqsCaPik",
+        "title": "Antoine Pochon et Killian Mermet : la quête d&#39;une renaissance",
+        "channel": "Spot Gym",
+        "views": 3337,
+        "score": 0.44,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2ETZqsCaPik"
+      },
+      {
+        "id": "UVWf6awg8wc",
+        "title": "Antoine Mermet Kiteboarding Mbe Kouen",
+        "channel": "Antoine Mermet",
+        "views": 408,
+        "score": 5.33,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=UVWf6awg8wc"
+      },
+      {
+        "id": "DFmsDINWus8",
+        "title": "CINÉMATIQUE VIDÉO (montre CLUSE)",
+        "channel": "Antoine Mermet",
+        "views": 499,
+        "score": 2.34,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=DFmsDINWus8"
+      },
+      {
+        "id": "N9QWJiickQM",
+        "title": "Antoine Mermet Kiteboarding.",
+        "channel": "Antoine Mermet",
+        "views": 444,
+        "score": 5.33,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=N9QWJiickQM"
+      }
+    ],
+    "youtube_score": 5.37,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "SXfkMpYQBRY",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "EDREDON SENSIBLE": {
+    "youtube_candidates": [
+      {
+        "id": "wtgrgYNKtj8",
+        "title": "Edredon Sensible - FRCX Prout",
+        "channel": "Edredon Sensible",
+        "views": 29172,
+        "score": 5.56,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=wtgrgYNKtj8"
+      },
+      {
+        "id": "dtXi0llZ5qc",
+        "title": "EDREDON SENSIBLE - Poulet Gondolé ( Chasuble ) - Live session",
+        "channel": "Edredon Sensible",
+        "views": 15994,
+        "score": 5.53,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=dtXi0llZ5qc"
+      },
+      {
+        "id": "l-GZGG8ODqY",
+        "title": "EDREDON SENSIBLE - live à Jazz Sous Les Pommiers - Poulet Gondolé ( Chasuble )",
+        "channel": "Edredon Sensible",
+        "views": 8585,
+        "score": 5.49,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=l-GZGG8ODqY"
+      },
+      {
+        "id": "EjGmSgy0Lfs",
+        "title": "Poulet gondolé (chasuble)",
+        "channel": "Edredon Sensible - Topic",
+        "views": 2855,
+        "score": 1.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EjGmSgy0Lfs"
+      },
+      {
+        "id": "H9fEnhTXzDA",
+        "title": "EDREDON SENSIBLE - Zozo ( le clip )",
+        "channel": "Edredon Sensible",
+        "views": 6134,
+        "score": 5.47,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=H9fEnhTXzDA"
+      },
+      {
+        "id": "46wPcuoDodw",
+        "title": "EDREDON SENSIBLE - live - TOULOUSE - le Metronum - BRULEZ BOUILLEZ - 30/10/2025",
+        "channel": "Edredon Sensible",
+        "views": 1366,
+        "score": 5.39,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=46wPcuoDodw"
+      },
+      {
+        "id": "6q4g1Jfex3s",
+        "title": "COCANHA feat. EDREDON SENSIBLE - Flame Folclòre - LIVE",
+        "channel": "Edredon Sensible",
+        "views": 2948,
+        "score": 5.43,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=6q4g1Jfex3s"
+      },
+      {
+        "id": "pJ6lfPCGJT8",
+        "title": "EDREDON SENSIBLE - live ARTO Festival - Just A Lovely Walk In The Sky",
+        "channel": "Edredon Sensible",
+        "views": 16816,
+        "score": 5.53,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=pJ6lfPCGJT8"
+      }
+    ],
+    "youtube_score": 5.56,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "wtgrgYNKtj8",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "LA GRANDE BEUVERIE, PIAK, BOURRASQUE": {
+    "youtube_candidates": [
+      {
+        "id": "LoGKHdbo_eA",
+        "title": "1부+2부 21권 완결, 추억의 대여점 판타지 《다크메이지》 결말까지 몰아보기",
+        "channel": "소설상영관 (Novel Cinema)",
+        "views": 44145,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=LoGKHdbo_eA"
+      }
+    ],
+    "youtube_score": 0.58,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "LoGKHdbo_eA",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "LE POULET": {
+    "youtube_candidates": [
+      {
+        "id": "F-wY-gOc3CQ",
+        "title": "il surprend son voleur de poulet en plein vol 🤣😂",
+        "channel": "Amadou",
+        "views": 55785,
+        "score": 0.59,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=F-wY-gOc3CQ"
+      },
+      {
+        "id": "G2Rn9OhSkwU",
+        "title": "600 m² POUR LE POULET LOCAL GOLIATH : J’AI DÉCOUVERT SON SYSTÈME RENTABLE  (élevage du poulet local)",
+        "channel": "Coach Emmanuel AGRONOME (Poulet Local En Afrique)",
+        "views": 41727,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=G2Rn9OhSkwU"
+      },
+      {
+        "id": "ewgWA6bt18A",
+        "title": "MAEL, THEGRIMS, LAURYN - LE POULET C’EST TROP BON - (CLIP OFFICIEL) prod by Luba",
+        "channel": "Thegrims TV",
+        "views": 10908959,
+        "score": 0.88,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ewgWA6bt18A"
+      },
+      {
+        "id": "Qi716w0NrTo",
+        "title": "Le poulet qui danse",
+        "channel": "killjoy",
+        "views": 5490305,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Qi716w0NrTo"
+      },
+      {
+        "id": "1ot4R-NzdWk",
+        "title": "RK (feat. Konieur) - Poulet rôti (Clip officiel)",
+        "channel": "RK OFFICIEL",
+        "views": 2248171,
+        "score": 0.79,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=1ot4R-NzdWk"
+      },
+      {
+        "id": "v8L9kyTUp2s",
+        "title": "Fricassée de poulet à la crème et aux champignons : facile et tellement bon !",
+        "channel": "A table Juju",
+        "views": 41506,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=v8L9kyTUp2s"
+      },
+      {
+        "id": "rfj69HOU_kY",
+        "title": "N’Achetez Pas de Poulet dans Ces 9 Supermarchés Français (Voici Pourquoi)",
+        "channel": "Ce qu’on mange",
+        "views": 117966,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rfj69HOU_kY"
+      },
+      {
+        "id": "5g_ggwstL58",
+        "title": "Mael mange le poulet magic",
+        "channel": "Thegrims TV",
+        "views": 18430121,
+        "score": 0.91,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=5g_ggwstL58"
+      }
+    ],
+    "youtube_score": 0.91,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "5g_ggwstL58",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "POU-WA": {
+    "youtube_candidates": [
+      {
+        "id": "NSYgCJ3KSqg",
+        "title": "Rann glwa pou Wa « Chorale Mixte de Beraca »",
+        "channel": "Eglise Ev Bapt Beraca UEBH",
+        "views": 25207,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=NSYgCJ3KSqg"
+      },
+      {
+        "id": "F-220-pHSWc",
+        "title": "Tout Latè Chante Pou Wa A.",
+        "channel": "Mélodies Chrétiennes Inspirées - Topic",
+        "views": 16,
+        "score": 0.15,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=F-220-pHSWc"
+      },
+      {
+        "id": "uv-AgRcWzp8",
+        "title": "OU WA PA",
+        "channel": "Pix'L - Topic",
+        "views": 1118012,
+        "score": 0.76,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uv-AgRcWzp8"
+      },
+      {
+        "id": "Vav74SDu4Gs",
+        "title": "Police spend 24 hours tracking down criminal who assaulted Officer Phu",
+        "channel": "Phu Police ",
+        "views": 11164,
+        "score": 0.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Vav74SDu4Gs"
+      },
+      {
+        "id": "n1YPAF9QSBs",
+        "title": "Lè Ou Konte Moun Ki Pou Jezi | Jou Sa Ki Jou La Ye | Louwanj | Gregory Toussaint | Shekinah.fm",
+        "channel": "Shekinah. fm",
+        "views": 23004,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=n1YPAF9QSBs"
+      },
+      {
+        "id": "XTuGeE677ug",
+        "title": "The second wife&#39;s strange request shocked everyone!!😱",
+        "channel": "PAR-2",
+        "views": 3331,
+        "score": 0.44,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=XTuGeE677ug"
+      },
+      {
+        "id": "q1oQmzj8BLg",
+        "title": "GLWA POU WA A KI GEN POU VINI AN 👑 | Haitian Gospel Music Praise and Worship Kompa 2026",
+        "channel": "Adoration et Louange Chrétiènne | Raynold Simé",
+        "views": 814,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=q1oQmzj8BLg"
+      },
+      {
+        "id": "uYzgNu3dz2w",
+        "title": "Wa de Glwa | Pasteur Samuel Robuste",
+        "channel": "Shekinah. fm",
+        "views": 11612,
+        "score": 0.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uYzgNu3dz2w"
+      }
+    ],
+    "youtube_score": 0.76,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "uv-AgRcWzp8",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "RUBY MY DEAR": {
+    "youtube_candidates": [
+      {
+        "id": "u1O9YuXNbLs",
+        "title": "Ruby, My Dear",
+        "channel": "Thelonious Monk - Topic",
+        "views": 335025,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=u1O9YuXNbLs"
+      },
+      {
+        "id": "6liAgg4SN88",
+        "title": "Thelonious Monk Quartet - Ruby, My Dear",
+        "channel": "60otaku4",
+        "views": 351065,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6liAgg4SN88"
+      },
+      {
+        "id": "oHG9WbyHKmg",
+        "title": "Igorrr &amp; Ruby My Dear - Maigre (EP)",
+        "channel": "Piggsy Vanhorn",
+        "views": 879676,
+        "score": 0.74,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oHG9WbyHKmg"
+      },
+      {
+        "id": "g6JQvIkgrZM",
+        "title": "Calx",
+        "channel": "Ruby My Dear - Topic",
+        "views": 29429,
+        "score": 1.56,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=g6JQvIkgrZM"
+      },
+      {
+        "id": "mJp1ZpFDI14",
+        "title": "Igorrr &amp; Ruby My Dear - Maigre [FULL ALBUM]",
+        "channel": "binboda",
+        "views": 166368,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=mJp1ZpFDI14"
+      },
+      {
+        "id": "yLbhEQCeHj4",
+        "title": "Ruby My Dear - The Dreaming Tree",
+        "channel": "Ruby My Dear",
+        "views": 25675,
+        "score": 5.55,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=yLbhEQCeHj4"
+      },
+      {
+        "id": "HFE6GiMcL7g",
+        "title": "Dear Ruby (Remastered)",
+        "channel": "Carmen McRae - Topic",
+        "views": 59152,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=HFE6GiMcL7g"
+      },
+      {
+        "id": "I3hlf8fsiYk",
+        "title": "Igorrr &amp; Ruby My Dear - Biquette",
+        "channel": "amigito",
+        "views": 339562,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=I3hlf8fsiYk"
+      }
+    ],
+    "youtube_score": 5.55,
+    "youtube_validated": true,
+    "youtube_auto_validated": true,
+    "youtube_video_id": "yLbhEQCeHj4",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "SEC": {
+    "youtube_candidates": [
+      {
+        "id": "6_azqKgg6FY",
+        "title": "SEC",
+        "channel": "Josman - Topic",
+        "views": 4996449,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6_azqKgg6FY"
+      },
+      {
+        "id": "k0kbNmQkeA8",
+        "title": "SEC Shorts - Auburn Is Finally Allowed to Be Happy",
+        "channel": "SEC Shorts",
+        "views": 547982,
+        "score": 1.72,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=k0kbNmQkeA8"
+      },
+      {
+        "id": "OQY7Jno6saQ",
+        "title": "SEC Roll Call - Week 13 (2026)",
+        "channel": "Matt Mitchell",
+        "views": 322103,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OQY7Jno6saQ"
+      },
+      {
+        "id": "jJSqtmCjkI8",
+        "title": "Top Plays of Week 13 | 2026 SEC Football",
+        "channel": "SEC",
+        "views": 15210,
+        "score": 5.52,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=jJSqtmCjkI8"
+      },
+      {
+        "id": "Qn_q-FA1PjM",
+        "title": "New Mercedes SEC: ‘80s Super-Coupe Reborn! | 4K",
+        "channel": "Top Gear",
+        "views": 3536000,
+        "score": 0.82,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Qn_q-FA1PjM"
+      },
+      {
+        "id": "DNpImLcDEl4",
+        "title": "Take a look at the chaos that is the 2026 Big Ten and SEC Circle of Parity #collegefootball",
+        "channel": "CFB ON FOX",
+        "views": 34174,
+        "score": 0.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=DNpImLcDEl4"
+      },
+      {
+        "id": "yb54BEp7LSM",
+        "title": "When you stop giving yo girl AFFECTION for 3 sec 😬🙄 #shorts",
+        "channel": "Devon & Jazz",
+        "views": 15264512,
+        "score": 0.9,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=yb54BEp7LSM"
+      },
+      {
+        "id": "y9uSyICrtow",
+        "title": "Thirty Seconds To Mars - Up In The Air",
+        "channel": "ThirtySecondsToMarsVEVO",
+        "views": 76502335,
+        "score": 1.99,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=y9uSyICrtow"
+      }
+    ],
+    "youtube_score": 5.52,
+    "youtube_validated": true,
+    "youtube_auto_validated": true,
+    "youtube_video_id": "jJSqtmCjkI8",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "X-OR": {
+    "youtube_candidates": [
+      {
+        "id": "-l3EGGfxIz0",
+        "title": "X-OR : générique début HD",
+        "channel": "Nissarto",
+        "views": 3049730,
+        "score": 0.81,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-l3EGGfxIz0"
+      },
+      {
+        "id": "LmPvSx5IaM0",
+        "title": "X-OR Transmutation.flv",
+        "channel": "hadaway72",
+        "views": 265258,
+        "score": 0.68,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=LmPvSx5IaM0"
+      },
+      {
+        "id": "0VlWEjS6A2Q",
+        "title": "X-OR Générique HD",
+        "channel": "AMB Production TV",
+        "views": 610750,
+        "score": 0.72,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0VlWEjS6A2Q"
+      },
+      {
+        "id": "7iqk3hlk2ZM",
+        "title": "ADIEU KENJI ŌBA - Le légendaire X-OR nous a quittés…",
+        "channel": "Pukkawa Manga",
+        "views": 637,
+        "score": 0.35,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7iqk3hlk2ZM"
+      },
+      {
+        "id": "gJSys21vSKw",
+        "title": "X-or le film 2012 VO sous titré français",
+        "channel": "alain bereau",
+        "views": 19355,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=gJSys21vSKw"
+      },
+      {
+        "id": "AgSxbWVXoVQ",
+        "title": "X-or épisode 3 , une étrange disparition.",
+        "channel": "Blaire GANGA",
+        "views": 36166,
+        "score": 0.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=AgSxbWVXoVQ"
+      },
+      {
+        "id": "rHzI56c0crg",
+        "title": "Sérieprez #2.1 - X-Or et les shérifs de l’espace - Rétrospective - 1ère partie",
+        "channel": "Inaman Decovery",
+        "views": 50785,
+        "score": 0.59,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rHzI56c0crg"
+      },
+      {
+        "id": "Cn7FV3vOz38",
+        "title": "X Or générique intégral",
+        "channel": "Récré 70's-80's",
+        "views": 1795,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Cn7FV3vOz38"
+      }
+    ],
+    "youtube_score": 0.81,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "-l3EGGfxIz0",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-05"
+  },
+  "AMELIA TABEI": {
+    "youtube_candidates": [
+      {
+        "id": "J6XRBAFzXSw",
+        "title": "Amelia Tabeï - Sho",
+        "channel": "Amelia Tabei",
+        "views": 373,
+        "score": 2.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=J6XRBAFzXSw"
+      },
+      {
+        "id": "-dv1A-v4Bcg",
+        "title": "Amelia Tabeï | La Hutte",
+        "channel": "Faune Records",
+        "views": 1204,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-dv1A-v4Bcg"
+      },
+      {
+        "id": "Vn_BgmeAlME",
+        "title": "Amelia Tabei - Par temps de rage",
+        "channel": "Amelia Tabei",
+        "views": 462,
+        "score": 5.33,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=Vn_BgmeAlME"
+      },
+      {
+        "id": "LfBiPMwfL_U",
+        "title": "Amelia Tabeï - Brucia la neve Album",
+        "channel": "Amelia Tabei",
+        "views": 105,
+        "score": 2.25,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=LfBiPMwfL_U"
+      },
+      {
+        "id": "Rgx6xis8WIo",
+        "title": "Amelia Tabeï - Titre - À la Pépinière",
+        "channel": "Amelia Tabei",
+        "views": 3042,
+        "score": 2.44,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Rgx6xis8WIo"
+      },
+      {
+        "id": "0Vl-kKEXm5o",
+        "title": "Amelia Tabeï - Cheval",
+        "channel": "Amelia Tabei",
+        "views": 266,
+        "score": 2.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0Vl-kKEXm5o"
+      },
+      {
+        "id": "TJbFdm08Hj4",
+        "title": "Amelia Tabeï - La Meije",
+        "channel": "Foray Artist Residency",
+        "views": 779,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=TJbFdm08Hj4"
+      },
+      {
+        "id": "rMKbnrKJ1CM",
+        "title": "Amelia Tabei - Elema - Le Moelleux Concert #2 - Toulouse - 21/02/20",
+        "channel": "Amelia Tabei",
+        "views": 418,
+        "score": 5.33,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=rMKbnrKJ1CM"
+      }
+    ],
+    "youtube_score": 5.33,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "Vn_BgmeAlME",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-09"
+  },
+  "IGOR HUIT": {
+    "youtube_candidates": [
+      {
+        "id": "rxCu1W5bBUE",
+        "title": "Teaser - Igor Huit",
+        "channel": "Igor Huit",
+        "views": 34,
+        "score": 5.19,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=rxCu1W5bBUE"
+      },
+      {
+        "id": "3PSCLc6qK40",
+        "title": "Igor Kannário - Da Linha 8 Pro Mundo (Ao Vivo)",
+        "channel": "Macaco Gordo",
+        "views": 1638797,
+        "score": 0.78,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=3PSCLc6qK40"
+      },
+      {
+        "id": "-IEevSykbOg",
+        "title": "HIGOR PODE TER SIDO AGREDIDO ANTES DE MORRER: PERÍCIA INVESTIGA MARCAS NO CORPO ACHADO EM GUARULHOS",
+        "channel": "Bacci Notícias ",
+        "views": 145064,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-IEevSykbOg"
+      },
+      {
+        "id": "w0p4ha1j2Bg",
+        "title": "Caso Higor: corpo de estudante desaparecido é encontrado sem vida em área de mata em SP",
+        "channel": "Balanço Geral",
+        "views": 1662616,
+        "score": 0.78,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=w0p4ha1j2Bg"
+      },
+      {
+        "id": "OXWQOXAunFs",
+        "title": "Igor Miranda: O caso que não fecha e as novas pistas do crime",
+        "channel": "Comportamento Criminal",
+        "views": 556388,
+        "score": 0.72,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OXWQOXAunFs"
+      },
+      {
+        "id": "NTUgFH2erFA",
+        "title": "Pavê de Raffaelo / 6 dias 6 pavês",
+        "channel": "Igor Rocha",
+        "views": 69957,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=NTUgFH2erFA"
+      },
+      {
+        "id": "JFOyLuLZahk",
+        "title": "PAIS EM NEGAÇÃO OU EMBOSCADA AINDA NÃO DESCOBERTA? CASO HIGOR FRONTELLI",
+        "channel": "LER ATÉ AMANHECER",
+        "views": 325450,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=JFOyLuLZahk"
+      },
+      {
+        "id": "SCYglYBmZz4",
+        "title": "CASO HIGOR FRONTELLI: ele foi encontrado próximo ao local da moto elétrica. Todos os detalhes!",
+        "channel": "MARCONDI MARQUES - CANAL OFICIAL",
+        "views": 110756,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SCYglYBmZz4"
+      }
+    ],
+    "youtube_score": 5.19,
+    "youtube_validated": true,
+    "youtube_auto_validated": true,
+    "youtube_video_id": "rxCu1W5bBUE",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-09"
+  },
+  "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
+    "youtube_video_id": "eHXFuN0xy08",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-19"
   }
 }
