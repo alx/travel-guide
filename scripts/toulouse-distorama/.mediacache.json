@@ -42882,11 +42882,15 @@
     ],
     "youtube_score": 3.6,
     "youtube_auto_validated": false,
-    "youtube_video_id": "WzBW7Cd-5Bw",
+    "youtube_video_id": "",
     "bandcamp_url": "https://lessoucoupesviolentes.bandcamp.com/track/seven-days",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1714698791/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-17"
+    "event_date": "2026-12-17",
+    "youtube_rejected_ids": [
+      "WzBW7Cd-5Bw"
+    ],
+    "youtube_validated": false
   },
   "ROSIE": {
     "youtube_candidates": [
