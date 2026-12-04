@@ -9488,7 +9488,7 @@
     "bandcamp_searched": false
   },
   "MIXSOUP": {
-    "youtube_video_id": "Mvad6JaLVbc",
+    "youtube_video_id": "",
     "bandcamp_url": "https://bandcamp.com/fabmixsoup",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=709917578/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
@@ -9568,7 +9568,11 @@
     ],
     "youtube_score": 0.88,
     "youtube_auto_validated": false,
-    "event_date": "2026-12-17"
+    "event_date": "2026-12-17",
+    "youtube_rejected_ids": [
+      "Mvad6JaLVbc"
+    ],
+    "youtube_validated": false
   },
   "JEUNE SORCIER X EMERGENE.S": {
     "youtube_video_id": "p8gpWp32f9k",
