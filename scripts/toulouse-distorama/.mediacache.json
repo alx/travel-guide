@@ -43060,11 +43060,15 @@
     ],
     "youtube_score": 3.9,
     "youtube_auto_validated": false,
-    "youtube_video_id": "Y_ooaWy_-vk",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
-    "event_date": "2026-12-17"
+    "event_date": "2026-12-17",
+    "youtube_rejected_ids": [
+      "Y_ooaWy_-vk"
+    ],
+    "youtube_validated": false
   },
   "N:OR": {
     "youtube_candidates": [
