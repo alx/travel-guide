@@ -35193,7 +35193,7 @@
     "event_date": "2026-11-06"
   },
   "KLUB2CŒUR": {
-    "youtube_video_id": "_pYPthFgFSE",
+    "youtube_video_id": "6-xAbUlF4cA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -39924,7 +39924,7 @@
     "event_date": "2026-11-21"
   },
   "Fanfares 100 % meufs et minorités de genre -> Dimanche Intense": {
-    "youtube_video_id": "6Vy6Sv92DV4",
+    "youtube_video_id": "m3ldnWsShhk",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -42795,11 +42795,15 @@
     ],
     "youtube_score": 3.92,
     "youtube_auto_validated": false,
-    "youtube_video_id": "eQ-OVsdK-hM",
+    "youtube_video_id": "",
     "bandcamp_url": "https://mouseatouille.bandcamp.com/album/dj-set",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=645880715/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-17"
+    "event_date": "2026-12-17",
+    "youtube_rejected_ids": [
+      "eQ-OVsdK-hM"
+    ],
+    "youtube_validated": false
   },
   "J'IRAI SEP LIVE": {
     "youtube_candidates": [
@@ -43486,7 +43490,7 @@
     "youtube_validated": false
   },
   "Soutien à Autonomie : AESTAS": {
-    "youtube_video_id": "tCuu5svODO8",
+    "youtube_video_id": "fDFX7iKXXdA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43861,7 +43865,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Tombola du Kiosk": {
-    "youtube_video_id": "wZ8vHymad_s",
+    "youtube_video_id": "G00ILi8l5gY",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -46848,10 +46852,17 @@
     "event_date": "2026-12-09"
   },
   "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
-    "youtube_video_id": "eHXFuN0xy08",
+    "youtube_video_id": "h8htSF9X5sE",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-19"
+  },
+  "EDIT -> ERREUR C'EST EN JANVIER !!!Release party : MINITELLE XEROXE": {
+    "youtube_video_id": "s00Y81cbgRM",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-16"
   }
 }
