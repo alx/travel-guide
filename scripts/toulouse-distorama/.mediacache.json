@@ -42973,11 +42973,15 @@
     ],
     "youtube_score": 3.68,
     "youtube_auto_validated": false,
-    "youtube_video_id": "nL-zj7leEfA",
+    "youtube_video_id": "",
     "bandcamp_url": "https://roughhouserosiee.bandcamp.com/",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4093071800/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-17"
+    "event_date": "2026-12-17",
+    "youtube_rejected_ids": [
+      "nL-zj7leEfA"
+    ],
+    "youtube_validated": false
   },
   "VJing : JEUNE SORCIER": {
     "youtube_candidates": [
