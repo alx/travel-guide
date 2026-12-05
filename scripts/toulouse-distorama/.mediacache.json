@@ -9488,10 +9488,10 @@
     "bandcamp_searched": false
   },
   "MIXSOUP": {
-    "youtube_video_id": "",
-    "bandcamp_url": "https://bandcamp.com/fabmixsoup",
-    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=709917578/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
-    "bandcamp_searched": true,
+    "youtube_video_id": "K5E_klCoyxI",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
     "youtube_candidates": [
       {
         "id": "i7_XzKXQUQg",
@@ -9503,40 +9503,49 @@
         "url": "https://www.youtube.com/watch?v=i7_XzKXQUQg"
       },
       {
-        "id": "wEl_nK3bowk",
-        "title": "Mix Soup – Healthy &amp; Tasty 😋.MixSoup #VegSoup #HealthyRecipe #SoupRecipe #Cooking #IndianFood",
-        "channel": "CHOCOLATE AND FOOD TV",
-        "views": 728,
-        "score": 0.36,
+        "id": "hiHCszjNM5I",
+        "title": "Quick &amp; Easy Mix Vegetable Soup",
+        "channel": "Aarti Madan",
+        "views": 3391333,
+        "score": 0.82,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=wEl_nK3bowk"
+        "url": "https://www.youtube.com/watch?v=hiHCszjNM5I"
       },
       {
-        "id": "ZYHHXYN9R84",
-        "title": "Knorr Mixed Vegetable Soup Recipe | Knorr Soup Recipe #food #knorrsoup",
-        "channel": "Flavors of Farha",
-        "views": 5314715,
-        "score": 0.84,
+        "id": "z1LmYhQc77U",
+        "title": "Mix Dal Soup | Healthy Recipe | Winters special #foodshorts #newyearrecipes",
+        "channel": "Sukhi's Indian Kitchen",
+        "views": 588583,
+        "score": 0.72,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=ZYHHXYN9R84"
+        "url": "https://www.youtube.com/watch?v=z1LmYhQc77U"
       },
       {
         "id": "Mvad6JaLVbc",
         "title": "Healthy Soup for Winter ❄️ Low Calorie Soup",
         "channel": "Bowl To Soul",
-        "views": 11722346,
-        "score": 0.88,
+        "views": 12321657,
+        "score": 0.89,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=Mvad6JaLVbc"
       },
       {
-        "id": "fH5xEUKdo00",
-        "title": "Hot Chicken Vegetable Soup | Perfect for Cold Cosy Winter Nights",
-        "channel": "Shehrbano Cooks",
-        "views": 2786022,
-        "score": 0.81,
+        "id": "MN4DISn8MSU",
+        "title": "Lentil  Premix Soup 🌿| viral Soup | Simply Julie #viralrecipe #ytshorts #simplyjulie",
+        "channel": "Simply Julie",
+        "views": 240731,
+        "score": 0.67,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=fH5xEUKdo00"
+        "url": "https://www.youtube.com/watch?v=MN4DISn8MSU"
+      },
+      {
+        "id": "xSlkU4aDJ0g",
+        "title": "Jowar Veggie Soup 🌾 Soup-er Tales - Episode 8⃣ #jowarsoup",
+        "channel": "SanjanaRaj Creates",
+        "views": 1476365,
+        "score": 0.77,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xSlkU4aDJ0g"
       },
       {
         "id": "kbgX3ZjMX9s",
@@ -9548,25 +9557,16 @@
         "url": "https://www.youtube.com/watch?v=kbgX3ZjMX9s"
       },
       {
-        "id": "hiHCszjNM5I",
-        "title": "Quick &amp; Easy Mix Vegetable Soup",
-        "channel": "Aarti Madan",
-        "views": 3309664,
-        "score": 0.81,
+        "id": "K5E_klCoyxI",
+        "title": "😱 ₹50/- Veggie Soup 🥵 #shorts #viralvideo #trending #youtubeshorts #shortvideo #short #youtube",
+        "channel": "BIG TIME FOOD",
+        "views": 40729242,
+        "score": 0.95,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=hiHCszjNM5I"
-      },
-      {
-        "id": "9VDAl31358I",
-        "title": "shalini passi favourite soup 🥣 #shalinipassi #soup #souprecipe #vagetablesoup #mixsoup #mixsalad",
-        "channel": "Cooking with beauty by Neetu",
-        "views": 15225,
-        "score": 0.52,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=9VDAl31358I"
+        "url": "https://www.youtube.com/watch?v=K5E_klCoyxI"
       }
     ],
-    "youtube_score": 0.88,
+    "youtube_score": 0.95,
     "youtube_auto_validated": false,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
@@ -32752,7 +32752,7 @@
     "event_date": "2026-11-03"
   },
   "Pédales & Vandales #2 « Queervember » : RUM3UR": {
-    "youtube_video_id": "1G3zlvWKaJw",
+    "youtube_video_id": "tWwPT1EZvno",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -39928,7 +39928,7 @@
     "event_date": "2026-11-21"
   },
   "Fanfares 100 % meufs et minorités de genre -> Dimanche Intense": {
-    "youtube_video_id": "m3ldnWsShhk",
+    "youtube_video_id": "BfXjISOx8t4",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -42725,87 +42725,88 @@
   "DJ sets : M!A": {
     "youtube_candidates": [
       {
-        "id": "eQ-OVsdK-hM",
-        "title": "RÜFÜS DU SOL (DJ SET) - Mayan Warrior - Burning Man 2024",
-        "channel": "MayanWarrior",
-        "views": 22792573,
-        "score": 3.92,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=eQ-OVsdK-hM"
-      },
-      {
-        "id": "LA2Z9Kspsqc",
-        "title": "Music Mix 2026 | Party Club Dance 2026 | Best Remixes Of Popular Songs 2026 MEGAMIX (DJ Silviu M)",
-        "channel": "Dj Silviu M Official",
-        "views": 238699,
-        "score": 0.67,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=LA2Z9Kspsqc"
-      },
-      {
         "id": "0mlnJ7Ic7TM",
         "title": "MAU P @OfficialClubSpace | Miami - Dj Set presented by Link Miami Rebels.",
         "channel": "Club Space",
-        "views": 1672778,
+        "views": 1683432,
         "score": 3.78,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=0mlnJ7Ic7TM"
       },
       {
+        "id": "eQ-OVsdK-hM",
+        "title": "RÜFÜS DU SOL (DJ SET) - Mayan Warrior - Burning Man 2024",
+        "channel": "MayanWarrior",
+        "views": 23003753,
+        "score": 3.92,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=eQ-OVsdK-hM"
+      },
+      {
         "id": "R3q-K4Kmpr0",
         "title": "DJ THE M live at FESTIVALAND 2024",
         "channel": "FESTIVALAND TV",
-        "views": 517126,
+        "views": 517934,
         "score": 3.71,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=R3q-K4Kmpr0"
       },
       {
-        "id": "PA0_C6C5dbs",
-        "title": "HOME ALONE LIVE SET | DJ STA | AMAPIANO | JUNGLE EDITION",
-        "channel": "Home Alone",
-        "views": 4483180,
-        "score": 3.83,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=PA0_C6C5dbs"
-      },
-      {
-        "id": "pRnr9hRooAM",
-        "title": "Kaytranada (DJ Set) - Elevator Music",
-        "channel": "Elevator Music",
-        "views": 3411600,
-        "score": 3.82,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=pRnr9hRooAM"
-      },
-      {
         "id": "Kvsm8pH4awA",
         "title": "Max Dean B2B Locky B2B Luke Dean Secret Ibiza Villa DJ Set",
         "channel": "DJ Mag",
-        "views": 242649,
+        "views": 247245,
         "score": 3.67,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=Kvsm8pH4awA"
       },
       {
-        "id": "aOuS9tivBL0",
-        "title": "RÜFÜS DU SOL (DJ set) | Mixmag Lab London",
-        "channel": "Mixmag",
-        "views": 1342965,
-        "score": 3.77,
+        "id": "PA0_C6C5dbs",
+        "title": "HOME ALONE LIVE SET | DJ STA | AMAPIANO | JUNGLE EDITION",
+        "channel": "Home Alone",
+        "views": 4501397,
+        "score": 3.83,
         "live": 1,
-        "url": "https://www.youtube.com/watch?v=aOuS9tivBL0"
+        "url": "https://www.youtube.com/watch?v=PA0_C6C5dbs"
+      },
+      {
+        "id": "nmHXps8cdcI",
+        "title": "2 TECHNICS TURNTABLES &amp; TRANCE CLASSICS SESSION! 🔥 100% VINYL. Any haters still here? 👀😂🔥",
+        "channel": "dj_Gabi",
+        "views": 46001,
+        "score": 3.58,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=nmHXps8cdcI"
+      },
+      {
+        "id": "bFehguB4WFI",
+        "title": "Selected Sessions Aaron Hibell Iceland DJ Set",
+        "channel": "Selected.",
+        "views": 1918289,
+        "score": 3.79,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=bFehguB4WFI"
+      },
+      {
+        "id": "TU7ETT5HQs8",
+        "title": "Joseph Capriati 3.5-Hour DJ Set Live From Metamorfosi at Amnesia Ibiza 2026",
+        "channel": "DJ Mag",
+        "views": 247972,
+        "score": 3.67,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=TU7ETT5HQs8"
       }
     ],
-    "youtube_score": 3.92,
+    "youtube_score": 3.83,
     "youtube_auto_validated": false,
     "youtube_video_id": "",
-    "bandcamp_url": "https://mouseatouille.bandcamp.com/album/dj-set",
-    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=645880715/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
-    "bandcamp_searched": true,
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
-      "eQ-OVsdK-hM"
+      "eQ-OVsdK-hM",
+      "PA0_C6C5dbs"
     ],
     "youtube_validated": false
   },
@@ -42815,81 +42816,81 @@
         "id": "sZ0JYn7IPCs",
         "title": "J’irai où tu iras interpréter par Céline Dion à la plénitude Arena à Paris",
         "channel": "jérémy Allard",
-        "views": 16055,
+        "views": 16244,
         "score": 0.53,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=sZ0JYn7IPCs"
       },
       {
-        "id": "K8JWOKc1jSc",
-        "title": "Céline Dion - J&#39;irai où tu iras (ASL Video)",
-        "channel": "CelineDionVEVO",
-        "views": 1846914,
-        "score": 0.78,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=K8JWOKc1jSc"
-      },
-      {
-        "id": "Wp4osZeF9jI",
-        "title": "J&#39;irai sep - Dent (Longue vs)",
-        "channel": "LAUNDRYMIX YO!SOMASSiv J'IRAI SEP",
-        "views": 167,
-        "score": 0.28,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=Wp4osZeF9jI"
-      },
-      {
-        "id": "KPFKJlOpiDY",
-        "title": "104 Live and Dirty Reggaeton - J&#39;IRAI SEP",
-        "channel": "LAUNDRYMIX YO!SOMASSiv J'IRAI SEP",
-        "views": 80,
-        "score": 3.24,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=KPFKJlOpiDY"
-      },
-      {
-        "id": "cdV4MdZ73s4",
-        "title": "&quot;J&#39;irai où tu iras&quot;... mais avec le casting de Plus belle la vie !",
-        "channel": "Voici",
-        "views": 349,
-        "score": 0.32,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=cdV4MdZ73s4"
-      },
-      {
         "id": "WzBW7Cd-5Bw",
         "title": "Céline Dion chante &quot;J&#39;irai où tu iras&quot; pour son grand retour sur scène",
         "channel": "Journal L'Indépendant",
-        "views": 62724,
+        "views": 63014,
         "score": 3.6,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=WzBW7Cd-5Bw"
       },
       {
-        "id": "ACkdDuMmHMs",
-        "title": "Céline Dion - Dans un autre monde (extrait du DVD de 1999 &quot;Au coeur du stade&quot;)",
+        "id": "KPFKJlOpiDY",
+        "title": "104 Live and Dirty Reggaeton - J&#39;IRAI SEP",
+        "channel": "LAUNDRYMIX YO!SOMASSiv J'IRAI SEP",
+        "views": 81,
+        "score": 3.24,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=KPFKJlOpiDY"
+      },
+      {
+        "id": "K8JWOKc1jSc",
+        "title": "Céline Dion - J&#39;irai où tu iras (ASL Video)",
         "channel": "CelineDionVEVO",
-        "views": 869005,
-        "score": 0.74,
+        "views": 1875118,
+        "score": 0.78,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=ACkdDuMmHMs"
+        "url": "https://www.youtube.com/watch?v=K8JWOKc1jSc"
+      },
+      {
+        "id": "cdV4MdZ73s4",
+        "title": "&quot;J&#39;irai où tu iras&quot;... mais avec le casting de Plus belle la vie !",
+        "channel": "Voici",
+        "views": 360,
+        "score": 0.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=cdV4MdZ73s4"
       },
       {
         "id": "nt79RQZe2Fc",
         "title": "Céline Dion interprète « J’irai où tu iras » pour son 1er concert à Paris depuis 9 ans !",
         "channel": "HugoDécrypte - Actus du jour",
-        "views": 54438,
+        "views": 54520,
         "score": 3.59,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=nt79RQZe2Fc"
+      },
+      {
+        "id": "P7FlWvoFXk8",
+        "title": "Celine Dion sings &#39;J&#39;irai où tu iras&#39; as duet at Paris return concert | Daily Sun",
+        "channel": "Daily Sun",
+        "views": 62419,
+        "score": 3.6,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=P7FlWvoFXk8"
+      },
+      {
+        "id": "vUrMxK_xdN4",
+        "title": "Live / &quot;J&#39;irai où tu iras&quot; avec Good Vibes Band ! (05 septembre 2026) #bass #live",
+        "channel": "Nivel / Bass",
+        "views": 540,
+        "score": 3.34,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=vUrMxK_xdN4"
       }
     ],
     "youtube_score": 3.6,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
-    "bandcamp_url": "https://lessoucoupesviolentes.bandcamp.com/track/seven-days",
-    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1714698791/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
-    "bandcamp_searched": true,
+    "youtube_video_id": "P7FlWvoFXk8",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "WzBW7Cd-5Bw"
@@ -42902,81 +42903,81 @@
         "id": "FG1vjp2BVIw",
         "title": "Rosie",
         "channel": "Francis Cabrel - Topic",
-        "views": 2653832,
+        "views": 2669681,
         "score": 0.8,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=FG1vjp2BVIw"
       },
       {
-        "id": "nL-zj7leEfA",
-        "title": "Francis Cabrel - Rosie (Live La Tournée des Bodegas - 2004)",
-        "channel": "franciscabrelVEVO",
-        "views": 282198,
-        "score": 3.68,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=nL-zj7leEfA"
-      },
-      {
-        "id": "5cvDXlGsweU",
-        "title": "Rosie (Remastered)",
-        "channel": "Francis Cabrel - Topic",
-        "views": 2281390,
-        "score": 0.79,
+        "id": "pJaJmYBnjR8",
+        "title": "Rosie RESPONDS to Chantal",
+        "channel": "bbq chillin",
+        "views": 14384,
+        "score": 0.52,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=5cvDXlGsweU"
+        "url": "https://www.youtube.com/watch?v=pJaJmYBnjR8"
       },
       {
         "id": "OB6uJOKjBPo",
         "title": "Rosie - COMPILATION de 30 minutes !",
         "channel": "Rosie [Officiel]",
-        "views": 51296,
+        "views": 51480,
         "score": 1.59,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=OB6uJOKjBPo"
       },
       {
-        "id": "bdBd1fLJSnk",
-        "title": "ROSÉ performs &quot;number one girl&quot; at the LACMA Art+Film Gala ✨",
-        "channel": "𝖆𝖒𝖔𝖚𝖗 𝖘𝖆𝖓𝖘 𝖋𝖎𝖓",
-        "views": 71983,
-        "score": 0.61,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=bdBd1fLJSnk"
-      },
-      {
         "id": "Lufa9QAFFeY",
         "title": "ROSÉ - new trick (OFFICIAL MUSIC VIDEO)",
         "channel": "ROSÉ",
-        "views": 57297544,
+        "views": 57865444,
         "score": 0.97,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=Lufa9QAFFeY"
       },
       {
+        "id": "bdBd1fLJSnk",
+        "title": "ROSÉ performs &quot;number one girl&quot; at the LACMA Art+Film Gala ✨",
+        "channel": "𝖆𝖒𝖔𝖚𝖗 𝖘𝖆𝖓𝖘 𝖋𝖎𝖓",
+        "views": 75441,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=bdBd1fLJSnk"
+      },
+      {
+        "id": "Np7A1bT3lrg",
+        "title": "John Mayer - Rosie (Audio)",
+        "channel": "johnmayerVEVO",
+        "views": 11846569,
+        "score": 0.88,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Np7A1bT3lrg"
+      },
+      {
         "id": "ekr2nIex040",
         "title": "ROSÉ &amp; Bruno Mars - APT. (Official Music Video)",
         "channel": "ROSÉ",
-        "views": 2772282662,
+        "views": 2789142801,
         "score": 1.18,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=ekr2nIex040"
       },
       {
-        "id": "9GMVg-XIJLQ",
-        "title": "Rosie got humbled by a traffic cop 😭💀 #rose #로제 #blackpink #블랙핑크",
-        "channel": "Blink-_-Monster",
-        "views": 9707,
-        "score": 0.5,
+        "id": "YKXjfrDw7bo",
+        "title": "Quirky Love Rosie Hoards Emergency Food | Highlights",
+        "channel": "bbq chillin",
+        "views": 31881,
+        "score": 0.56,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=9GMVg-XIJLQ"
+        "url": "https://www.youtube.com/watch?v=YKXjfrDw7bo"
       }
     ],
-    "youtube_score": 3.68,
+    "youtube_score": 1.59,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
-    "bandcamp_url": "https://roughhouserosiee.bandcamp.com/",
-    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4093071800/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
-    "bandcamp_searched": true,
+    "youtube_video_id": "OB6uJOKjBPo",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "nL-zj7leEfA"
@@ -42989,81 +42990,81 @@
         "id": "NTK7MBOHChE",
         "title": "Le Sorcier et le Serpent Blanc | Film Complet | Jet Li | Action &amp; Arts Martiaux | ACE",
         "channel": "CINE PULSE",
-        "views": 1018699,
-        "score": 0.75,
+        "views": 1230884,
+        "score": 0.76,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=NTK7MBOHChE"
       },
       {
-        "id": "Y_ooaWy_-vk",
-        "title": "Roald Dahl&#39;s The Witches | Witches Reveal Wig Scene | ClipZone: Horrorscapes",
-        "channel": "ClipZone: Horrorscapes",
-        "views": 16821762,
-        "score": 3.9,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=Y_ooaWy_-vk"
+        "id": "aqF1PyK11cw",
+        "title": "meilleur élève belge",
+        "channel": "pedrodasilveira08",
+        "views": 91,
+        "score": 0.25,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=aqF1PyK11cw"
       },
       {
-        "id": "JmyE_EeoVqw",
-        "title": "LES GBADDIES - ELLE S’EN FOUT",
-        "channel": "WILLY DUMBO OFFICIEL",
-        "views": 8404246,
-        "score": 0.87,
+        "id": "KGZn-5WWV4s",
+        "title": "Ce Film Vous Fera Pleurer Mais, Ne Le Regardez Pas Seul Pour éviter Le Cauchemar 2 : film nigerian",
+        "channel": "AFOREVO Galerie",
+        "views": 3850953,
+        "score": 0.82,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=JmyE_EeoVqw"
+        "url": "https://www.youtube.com/watch?v=KGZn-5WWV4s"
       },
       {
-        "id": "LyswXjl7d50",
-        "title": "Amira s’est fait mal partout￼😩",
-        "channel": "Amira et maman ",
-        "views": 5036687,
-        "score": 0.84,
+        "id": "a5Du1TdgaOA",
+        "title": "Un fantôme￼ est rentré chez nous pour manger du chocolat 🍫 ￼",
+        "channel": "Sami adel amira gaming",
+        "views": 7476548,
+        "score": 0.86,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=LyswXjl7d50"
+        "url": "https://www.youtube.com/watch?v=a5Du1TdgaOA"
       },
       {
-        "id": "4CuGlDgrIGc",
-        "title": "C&#39;est Comme Ça Qu&#39;On s&#39;Habille | Chanter avec Bebefinn | Bebefinn en français👶Chansons pour Enfants",
-        "channel": "Bebefinn français - Chansons pour Enfants",
-        "views": 16600600,
-        "score": 0.9,
+        "id": "AGS5gbCcpsE",
+        "title": "3 ÉTUDIANTS DÉMONIAQUES | LE SECRET SOMBRE DERRIÈRE LA DISPARITION D’UN ÉTUDIANT À L’ÉCOLE | FILM TV",
+        "channel": " CŒUR DU DRAME TV",
+        "views": 384457,
+        "score": 0.7,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=4CuGlDgrIGc"
-      },
-      {
-        "id": "Tk7Bx0-b0b8",
-        "title": "DJ Jacob - Réconciliation (feat Erickson le Zulu ) Clip Officiel",
-        "channel": "DJ Jacob",
-        "views": 4645505,
-        "score": 0.83,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=Tk7Bx0-b0b8"
+        "url": "https://www.youtube.com/watch?v=AGS5gbCcpsE"
       },
       {
         "id": "XoZkv4IT65U",
         "title": "Combien sur /10 ? 🔥🔥🔥 #dance #creative challenge Donne moi 🔥",
         "channel": "Tma Crush",
-        "views": 5043561,
+        "views": 5062525,
         "score": 0.84,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=XoZkv4IT65U"
       },
       {
-        "id": "B8znT7qx17E",
-        "title": "J’étais musulman… puis j’ai vu Jésus 😳 (histoire vraie)",
-        "channel": "Holy Production ",
-        "views": 1493578,
-        "score": 0.77,
+        "id": "3LQOfQOiaFw",
+        "title": "VERY BAD CAT Film Complet en Français (Comédie, Action)",
+        "channel": "Boxoffice | ACTION | Films Complets",
+        "views": 5161169,
+        "score": 0.84,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=B8znT7qx17E"
+        "url": "https://www.youtube.com/watch?v=3LQOfQOiaFw"
+      },
+      {
+        "id": "4CuGlDgrIGc",
+        "title": "C&#39;est Comme Ça Qu&#39;On s&#39;Habille | Chanter avec Bebefinn | Bebefinn en français👶Chansons pour Enfants",
+        "channel": "Bebefinn français - Chansons pour Enfants",
+        "views": 16648996,
+        "score": 0.9,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=4CuGlDgrIGc"
       }
     ],
-    "youtube_score": 3.9,
+    "youtube_score": 0.9,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "4CuGlDgrIGc",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": true,
+    "bandcamp_searched": false,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "Y_ooaWy_-vk"
@@ -43506,7 +43507,7 @@
     "youtube_validated": false
   },
   "Soutien à Autonomie : AESTAS": {
-    "youtube_video_id": "fDFX7iKXXdA",
+    "youtube_video_id": "nWh9ABfJOpo",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43601,7 +43602,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Présentation du livre « Crever le silence »": {
-    "youtube_video_id": "",
+    "youtube_video_id": "6DA-uEA-xWA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43881,7 +43882,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Tombola du Kiosk": {
-    "youtube_video_id": "G00ILi8l5gY",
+    "youtube_video_id": "ffARVX1LgAw",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -46868,7 +46869,7 @@
     "event_date": "2026-12-09"
   },
   "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
-    "youtube_video_id": "h8htSF9X5sE",
+    "youtube_video_id": "eHXFuN0xy08",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
