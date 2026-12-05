@@ -43152,11 +43152,15 @@
     ],
     "youtube_score": 0.73,
     "youtube_auto_validated": false,
-    "youtube_video_id": "SZGSigx54UY",
+    "youtube_video_id": "",
     "bandcamp_url": "https://opaltapes.bandcamp.com/track/is-it-the-n-or-the-o",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=293171401/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-18"
+    "event_date": "2026-12-18",
+    "youtube_rejected_ids": [
+      "SZGSigx54UY"
+    ],
+    "youtube_validated": false
   },
   "Antiform by NUL EN TEKNO PRODUCTION": {
     "youtube_video_id": "kfyAWJ1o_fA",
