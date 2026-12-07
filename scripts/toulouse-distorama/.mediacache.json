@@ -45289,7 +45289,7 @@
     "event_date": "2026-12-17"
   },
   "Fondue Fest : DJ ZORRO DU CUL": {
-    "youtube_video_id": "VnYOy9z5jQs",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
@@ -45306,7 +45306,11 @@
       }
     ],
     "youtube_score": 0.04,
-    "youtube_auto_validated": false
+    "youtube_auto_validated": false,
+    "youtube_rejected_ids": [
+      "VnYOy9z5jQs"
+    ],
+    "youtube_validated": false
   },
   "CABOT BAFON": {
     "youtube_candidates": [
