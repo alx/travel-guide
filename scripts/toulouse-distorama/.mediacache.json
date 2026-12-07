@@ -43172,7 +43172,11 @@
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-19"
+    "event_date": "2026-12-19",
+    "youtube_rejected_ids": [
+      "xvtLy9KTyp4"
+    ],
+    "youtube_validated": false
   },
   "FEU": {
     "youtube_candidates": [
