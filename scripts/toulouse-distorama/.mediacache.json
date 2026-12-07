@@ -46015,11 +46015,15 @@
     ],
     "youtube_score": 1.7,
     "youtube_auto_validated": false,
-    "youtube_video_id": "_5nN52n2LhA",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-20"
+    "event_date": "2026-12-20",
+    "youtube_rejected_ids": [
+      "_5nN52n2LhA"
+    ],
+    "youtube_validated": false
   },
   "DJ sets – House, Funk, Disco & Electro : POMPOT": {
     "youtube_candidates": [
