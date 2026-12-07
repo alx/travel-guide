@@ -46894,11 +46894,15 @@
     "event_date": "2026-12-09"
   },
   "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
-    "youtube_video_id": "eHXFuN0xy08",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-19"
+    "event_date": "2026-12-19",
+    "youtube_rejected_ids": [
+      "eHXFuN0xy08"
+    ],
+    "youtube_validated": false
   },
   "EDIT -> ERREUR C'EST EN JANVIER !!!Release party : MINITELLE XEROXE": {
     "youtube_video_id": "s00Y81cbgRM",
