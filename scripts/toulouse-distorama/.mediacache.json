@@ -9488,7 +9488,7 @@
     "bandcamp_searched": false
   },
   "MIXSOUP": {
-    "youtube_video_id": "Ty4IJKwNCEg",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -9571,7 +9571,8 @@
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "Mvad6JaLVbc",
-      "K5E_klCoyxI"
+      "K5E_klCoyxI",
+      "Ty4IJKwNCEg"
     ],
     "youtube_validated": false
   },
