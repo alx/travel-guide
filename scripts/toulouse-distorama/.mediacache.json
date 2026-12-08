@@ -47306,11 +47306,15 @@
     ],
     "youtube_score": 0.61,
     "youtube_auto_validated": false,
-    "youtube_video_id": "7MT91q2IGVI",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-12"
+    "event_date": "2026-12-12",
+    "youtube_rejected_ids": [
+      "7MT91q2IGVI"
+    ],
+    "youtube_validated": false
   },
   "VAURIEN": {
     "youtube_candidates": [
