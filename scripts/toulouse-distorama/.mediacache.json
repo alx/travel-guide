@@ -47397,11 +47397,15 @@
     ],
     "youtube_score": 0.79,
     "youtube_auto_validated": false,
-    "youtube_video_id": "6T_BkN1v75A",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-12"
+    "event_date": "2026-12-12",
+    "youtube_rejected_ids": [
+      "6T_BkN1v75A"
+    ],
+    "youtube_validated": false
   },
   "VELUMIUM": {
     "youtube_candidates": [
