@@ -10644,7 +10644,7 @@
     "bandcamp_searched": false
   },
   "NO DRAMA": {
-    "youtube_video_id": "qZjfDbu6hnE",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -10727,7 +10727,8 @@
     "event_date": "2026-12-19",
     "youtube_rejected_ids": [
       "sAAXGAkjxiE",
-      "em328ua_Lo8"
+      "em328ua_Lo8",
+      "qZjfDbu6hnE"
     ],
     "youtube_validated": false
   },
