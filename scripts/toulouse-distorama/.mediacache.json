@@ -47223,11 +47223,15 @@
     ],
     "youtube_score": 3.32,
     "youtube_auto_validated": false,
-    "youtube_video_id": "77lSmSy2WvY",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-12"
+    "event_date": "2026-12-12",
+    "youtube_rejected_ids": [
+      "77lSmSy2WvY"
+    ],
+    "youtube_validated": false
   },
   "ROTOTOM POCHETTE": {
     "youtube_candidates": [
