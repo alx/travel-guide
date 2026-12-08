@@ -4376,7 +4376,8 @@
     "youtube_rejected_ids": [
       "MCmJmaHiTIs"
     ],
-    "youtube_validated": true
+    "youtube_validated": true,
+    "event_date": "2026-12-12"
   },
   "JÉRÔME SAGE": {
     "youtube_video_id": "xfyiSfA7alk",
@@ -5656,10 +5657,91 @@
     "youtube_validated": true
   },
   "ORGANES EN SOLDES": {
-    "youtube_video_id": "BjXDhk-XE4g",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false
+    "bandcamp_searched": false,
+    "youtube_candidates": [
+      {
+        "id": "6w134WjFf18",
+        "title": "🛍️ Soldes d’hiver 2026 : attention, les dates ne sont pas les mêmes partout !",
+        "channel": "WIZBII",
+        "views": 3328,
+        "score": 0.44,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6w134WjFf18"
+      },
+      {
+        "id": "pCQlwFTfP_0",
+        "title": "13 surgeries due to what I thought was just endometriosis nope it was also Lyme Parasites and Mold",
+        "channel": "MrsRogersHood",
+        "views": 1177,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=pCQlwFTfP_0"
+      },
+      {
+        "id": "Cmtk0kPIA-E",
+        "title": "Infos 22/06/2022 : don d’organes, Commissaire de justice, amendes, soldes, brasseries à visiter",
+        "channel": "bemediatv",
+        "views": 6,
+        "score": 0.11,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Cmtk0kPIA-E"
+      },
+      {
+        "id": "OyWS4jYWKsg",
+        "title": "Algérie Alerte : enlèvement de bébés Probabilité de trafic d’organes ou d’êtres humains",
+        "channel": "Saladin Moorish II",
+        "views": 1866,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OyWS4jYWKsg"
+      },
+      {
+        "id": "8rm2tyvnrDs",
+        "title": "Why You Should Get Bloodwork",
+        "channel": "More Plates More Dates",
+        "views": 15754,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=8rm2tyvnrDs"
+      },
+      {
+        "id": "PN8zI2TO3JY",
+        "title": "Sickle Cell Anemia: Medical Surgical SHORT | @LevelUpRN",
+        "channel": "Level Up RN",
+        "views": 10561,
+        "score": 0.5,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=PN8zI2TO3JY"
+      },
+      {
+        "id": "NfaHC5-I-yI",
+        "title": "My Venus Flytrap Is Producing TWO Flowers! Here’s Why!",
+        "channel": "Growin' With Uncle Ben",
+        "views": 2146,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=NfaHC5-I-yI"
+      },
+      {
+        "id": "ltXl6DZrf9U",
+        "title": "Six Trauma Modalities Practitioner Training..",
+        "channel": "The Centre for Healing",
+        "views": 61,
+        "score": 0.22,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ltXl6DZrf9U"
+      }
+    ],
+    "youtube_score": 0.52,
+    "youtube_auto_validated": false,
+    "event_date": "2026-12-12",
+    "youtube_rejected_ids": [
+      "8rm2tyvnrDs"
+    ],
+    "youtube_validated": false
   },
   "UMRA": {
     "youtube_video_id": "",
@@ -9488,7 +9570,7 @@
     "bandcamp_searched": false
   },
   "MIXSOUP": {
-    "youtube_video_id": "",
+    "youtube_video_id": "hiHCszjNM5I",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -9506,46 +9588,55 @@
         "id": "hiHCszjNM5I",
         "title": "Quick &amp; Easy Mix Vegetable Soup",
         "channel": "Aarti Madan",
-        "views": 3399464,
+        "views": 3414533,
         "score": 0.82,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=hiHCszjNM5I"
       },
       {
+        "id": "3RuVv9Rbdi4",
+        "title": "Healthy &amp; Delicious Vegetable Mix Soup With Egg | Perfect Winter Special Soup | Khursheed Soup",
+        "channel": "FoodiesX",
+        "views": 21617,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=3RuVv9Rbdi4"
+      },
+      {
         "id": "Mvad6JaLVbc",
         "title": "Healthy Soup for Winter ❄️ Low Calorie Soup",
         "channel": "Bowl To Soul",
-        "views": 12378499,
+        "views": 12487471,
         "score": 0.89,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=Mvad6JaLVbc"
       },
       {
-        "id": "z1LmYhQc77U",
-        "title": "Mix Dal Soup | Healthy Recipe | Winters special #foodshorts #newyearrecipes",
-        "channel": "Sukhi's Indian Kitchen",
-        "views": 588963,
-        "score": 0.72,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=z1LmYhQc77U"
-      },
-      {
         "id": "MN4DISn8MSU",
         "title": "Lentil  Premix Soup 🌿| viral Soup | Simply Julie #viralrecipe #ytshorts #simplyjulie",
         "channel": "Simply Julie",
-        "views": 241758,
+        "views": 244414,
         "score": 0.67,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=MN4DISn8MSU"
       },
       {
-        "id": "xSlkU4aDJ0g",
-        "title": "Jowar Veggie Soup 🌾 Soup-er Tales - Episode 8⃣ #jowarsoup",
-        "channel": "SanjanaRaj Creates",
-        "views": 1496345,
-        "score": 0.77,
+        "id": "z1LmYhQc77U",
+        "title": "Mix Dal Soup | Healthy Recipe | Winters special #foodshorts #newyearrecipes",
+        "channel": "Sukhi's Indian Kitchen",
+        "views": 589694,
+        "score": 0.72,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=xSlkU4aDJ0g"
+        "url": "https://www.youtube.com/watch?v=z1LmYhQc77U"
+      },
+      {
+        "id": "HgpCW08Nw1s",
+        "title": "Chicken hot and sour soup #soup #cookwithshumaila #shorts #food #shortsfeed #chinesefoodrecipe #new",
+        "channel": "Cook With Shumaila",
+        "views": 3583939,
+        "score": 0.82,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=HgpCW08Nw1s"
       },
       {
         "id": "kbgX3ZjMX9s",
@@ -9555,18 +9646,9 @@
         "score": 0.2,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=kbgX3ZjMX9s"
-      },
-      {
-        "id": "Ty4IJKwNCEg",
-        "title": "My Family goes crazy over this soup. Easiest Chicken Soup Recipe 😋",
-        "channel": "Bowl To Soul",
-        "views": 6479687,
-        "score": 0.85,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=Ty4IJKwNCEg"
       }
     ],
-    "youtube_score": 0.85,
+    "youtube_score": 0.82,
     "youtube_auto_validated": false,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
@@ -10562,87 +10644,87 @@
     "bandcamp_searched": false
   },
   "NO DRAMA": {
-    "youtube_video_id": "",
-    "bandcamp_url": "https://nodrama.bandcamp.com/album/no-drama",
-    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3226586391/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
-    "bandcamp_searched": true,
+    "youtube_video_id": "qZjfDbu6hnE",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
     "youtube_candidates": [
-      {
-        "id": "sAAXGAkjxiE",
-        "title": "KreyolLa - No Drama",
-        "channel": "Kreyol La Official",
-        "views": 15225552,
-        "score": 0.9,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=sAAXGAkjxiE"
-      },
       {
         "id": "vAh7jTAkCKc",
         "title": "Tinashe - No Drama (Official Video) ft. Offset",
         "channel": "TinasheOfficialVEVO",
-        "views": 39503322,
+        "views": 39624362,
         "score": 0.95,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=vAh7jTAkCKc"
       },
       {
-        "id": "zDHcQGG3GPQ",
-        "title": "James Hype - No Drama (feat. Craig David) [Official Video]",
-        "channel": "James Hype",
-        "views": 7754859,
-        "score": 0.86,
+        "id": "sAAXGAkjxiE",
+        "title": "KreyolLa - No Drama",
+        "channel": "Kreyol La Official",
+        "views": 15674749,
+        "score": 0.9,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=zDHcQGG3GPQ"
+        "url": "https://www.youtube.com/watch?v=sAAXGAkjxiE"
       },
       {
         "id": "qZjfDbu6hnE",
         "title": "Becky G, Ozuna - No Drama (Official Video)",
         "channel": "BeckyGVEVO",
-        "views": 47258251,
+        "views": 47389753,
         "score": 0.96,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=qZjfDbu6hnE"
       },
       {
-        "id": "em328ua_Lo8",
-        "title": "Mary J. Blige - No More Drama (Official Music Video)",
-        "channel": "MaryJBligeVEVO",
-        "views": 59290022,
-        "score": 0.97,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=em328ua_Lo8"
-      },
-      {
         "id": "QCI_Mt_jqqU",
         "title": "Iyanya - No Drama (Official Video)",
         "channel": "IyanyaVEVO",
-        "views": 883735,
+        "views": 889637,
         "score": 0.74,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=QCI_Mt_jqqU"
       },
       {
-        "id": "HyqPTnbedZQ",
-        "title": "PASKA Feat NJERAE - NO MORE DRAMA [Official Music Video]",
-        "channel": "Paska",
-        "views": 35077,
-        "score": 0.57,
+        "id": "4aqPl2OGwxM",
+        "title": "Kreyol la__ No Drama video Lyrics",
+        "channel": "ALLKontniTV",
+        "views": 59566,
+        "score": 0.6,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=HyqPTnbedZQ"
+        "url": "https://www.youtube.com/watch?v=4aqPl2OGwxM"
       },
       {
-        "id": "5-RzuRkzcIU",
-        "title": "No Drama",
-        "channel": "B Young - Topic",
-        "views": 494174,
-        "score": 0.71,
+        "id": "em328ua_Lo8",
+        "title": "Mary J. Blige - No More Drama (Official Music Video)",
+        "channel": "MaryJBligeVEVO",
+        "views": 59647579,
+        "score": 0.97,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=5-RzuRkzcIU"
+        "url": "https://www.youtube.com/watch?v=em328ua_Lo8"
+      },
+      {
+        "id": "AMR0OCflrvo",
+        "title": "Becky G - No Drama (Cumbia Version (Audio))",
+        "channel": "BeckyGVEVO",
+        "views": 2374002,
+        "score": 0.8,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=AMR0OCflrvo"
+      },
+      {
+        "id": "zDHcQGG3GPQ",
+        "title": "James Hype - No Drama (feat. Craig David) [Official Video]",
+        "channel": "James Hype",
+        "views": 7776879,
+        "score": 0.86,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=zDHcQGG3GPQ"
       }
     ],
-    "youtube_score": 0.97,
+    "youtube_score": 0.96,
     "youtube_auto_validated": false,
-    "event_date": "2026-10-20",
+    "event_date": "2026-12-19",
     "youtube_rejected_ids": [
       "sAAXGAkjxiE",
       "em328ua_Lo8"
@@ -32755,7 +32837,7 @@
     "event_date": "2026-11-03"
   },
   "Pédales & Vandales #2 « Queervember » : RUM3UR": {
-    "youtube_video_id": "1G3zlvWKaJw",
+    "youtube_video_id": "TgTk6AUTsyU",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -35200,7 +35282,7 @@
     "event_date": "2026-11-06"
   },
   "KLUB2CŒUR": {
-    "youtube_video_id": "6we4YEm9HH0",
+    "youtube_video_id": "2TC0HB30ILs",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -42728,81 +42810,81 @@
   "DJ sets : M!A": {
     "youtube_candidates": [
       {
-        "id": "c75K3nVFhzA",
-        "title": "Music Mix 2026 | Party Club Dance 2026 | Best Remixes Of Popular Songs 2026 MEGAMIX (DJ Silviu M)",
-        "channel": "Dj Silviu M Official",
-        "views": 44383,
-        "score": 0.58,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=c75K3nVFhzA"
-      },
-      {
         "id": "0mlnJ7Ic7TM",
         "title": "MAU P @OfficialClubSpace | Miami - Dj Set presented by Link Miami Rebels.",
         "channel": "Club Space",
-        "views": 1684577,
+        "views": 1686401,
         "score": 3.78,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=0mlnJ7Ic7TM"
       },
       {
-        "id": "R3q-K4Kmpr0",
-        "title": "DJ THE M live at FESTIVALAND 2024",
-        "channel": "FESTIVALAND TV",
-        "views": 518032,
-        "score": 3.71,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=R3q-K4Kmpr0"
-      },
-      {
-        "id": "nmHXps8cdcI",
-        "title": "2 TECHNICS TURNTABLES &amp; TRANCE CLASSICS SESSION! 🔥 100% VINYL. Any haters still here? 👀😂🔥",
-        "channel": "dj_Gabi",
-        "views": 115450,
-        "score": 3.63,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=nmHXps8cdcI"
+        "id": "c75K3nVFhzA",
+        "title": "Music Mix 2026 | Party Club Dance 2026 | Best Remixes Of Popular Songs 2026 MEGAMIX (DJ Silviu M)",
+        "channel": "Dj Silviu M Official",
+        "views": 176297,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=c75K3nVFhzA"
       },
       {
         "id": "eQ-OVsdK-hM",
         "title": "RÜFÜS DU SOL (DJ SET) - Mayan Warrior - Burning Man 2024",
         "channel": "MayanWarrior",
-        "views": 23031393,
+        "views": 23068433,
         "score": 3.92,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=eQ-OVsdK-hM"
       },
       {
-        "id": "Ho9PisYTdQ8",
-        "title": "MUSIC IS THE ANSWER... ALWAYS!! 🔥🎧 tell me i&#39;m not the only one who LOVES this one?!",
-        "channel": "dj_Gabi",
-        "views": 124232,
-        "score": 0.64,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=Ho9PisYTdQ8"
-      },
-      {
         "id": "Kvsm8pH4awA",
         "title": "Max Dean B2B Locky B2B Luke Dean Secret Ibiza Villa DJ Set",
         "channel": "DJ Mag",
-        "views": 247732,
+        "views": 248605,
         "score": 3.67,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=Kvsm8pH4awA"
       },
       {
-        "id": "LBIDZhfy6aM",
-        "title": "Music Mix 2026 | Party Club Dance 2026 | Best Remixes Of Popular Songs 2026 MEGAMIX (DJ Silviu M)",
-        "channel": "Dj Silviu M Official",
-        "views": 108009,
-        "score": 0.63,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=LBIDZhfy6aM"
+        "id": "R3q-K4Kmpr0",
+        "title": "DJ THE M live at FESTIVALAND 2024",
+        "channel": "FESTIVALAND TV",
+        "views": 518170,
+        "score": 3.71,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=R3q-K4Kmpr0"
+      },
+      {
+        "id": "bFehguB4WFI",
+        "title": "Selected Sessions Aaron Hibell Iceland DJ Set",
+        "channel": "Selected.",
+        "views": 1919688,
+        "score": 3.79,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=bFehguB4WFI"
+      },
+      {
+        "id": "PA0_C6C5dbs",
+        "title": "HOME ALONE LIVE SET | DJ STA | AMAPIANO | JUNGLE EDITION",
+        "channel": "Home Alone",
+        "views": 4506708,
+        "score": 3.83,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=PA0_C6C5dbs"
+      },
+      {
+        "id": "Fbmr0_2m6zA",
+        "title": "Easy Morning Brunch House Music Mix - Chill Jazzy &amp; Latin DJ Set In Barcelona | Cooking Playlist",
+        "channel": "Flavour Trip",
+        "views": 1477261,
+        "score": 3.77,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=Fbmr0_2m6zA"
       }
     ],
-    "youtube_score": 3.78,
+    "youtube_score": 3.79,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "bFehguB4WFI",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -42820,28 +42902,37 @@
         "id": "sZ0JYn7IPCs",
         "title": "J’irai où tu iras interpréter par Céline Dion à la plénitude Arena à Paris",
         "channel": "jérémy Allard",
-        "views": 16284,
+        "views": 16315,
         "score": 0.53,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=sZ0JYn7IPCs"
       },
       {
+        "id": "WzBW7Cd-5Bw",
+        "title": "Céline Dion chante &quot;J&#39;irai où tu iras&quot; pour son grand retour sur scène",
+        "channel": "Journal L'Indépendant",
+        "views": 63104,
+        "score": 3.6,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=WzBW7Cd-5Bw"
+      },
+      {
         "id": "K8JWOKc1jSc",
         "title": "Céline Dion - J&#39;irai où tu iras (ASL Video)",
         "channel": "CelineDionVEVO",
-        "views": 1879243,
+        "views": 1885050,
         "score": 0.78,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=K8JWOKc1jSc"
       },
       {
-        "id": "WzBW7Cd-5Bw",
-        "title": "Céline Dion chante &quot;J&#39;irai où tu iras&quot; pour son grand retour sur scène",
-        "channel": "Journal L'Indépendant",
-        "views": 63047,
-        "score": 3.6,
+        "id": "nt79RQZe2Fc",
+        "title": "Céline Dion interprète « J’irai où tu iras » pour son 1er concert à Paris depuis 9 ans !",
+        "channel": "HugoDécrypte - Actus du jour",
+        "views": 54550,
+        "score": 3.59,
         "live": 1,
-        "url": "https://www.youtube.com/watch?v=WzBW7Cd-5Bw"
+        "url": "https://www.youtube.com/watch?v=nt79RQZe2Fc"
       },
       {
         "id": "KPFKJlOpiDY",
@@ -42856,42 +42947,33 @@
         "id": "cdV4MdZ73s4",
         "title": "&quot;J&#39;irai où tu iras&quot;... mais avec le casting de Plus belle la vie !",
         "channel": "Voici",
-        "views": 362,
+        "views": 363,
         "score": 0.32,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=cdV4MdZ73s4"
       },
       {
-        "id": "nt79RQZe2Fc",
-        "title": "Céline Dion interprète « J’irai où tu iras » pour son 1er concert à Paris depuis 9 ans !",
-        "channel": "HugoDécrypte - Actus du jour",
-        "views": 54532,
-        "score": 3.59,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=nt79RQZe2Fc"
-      },
-      {
         "id": "P7FlWvoFXk8",
         "title": "Celine Dion sings &#39;J&#39;irai où tu iras&#39; as duet at Paris return concert | Daily Sun",
         "channel": "Daily Sun",
-        "views": 62486,
+        "views": 62569,
         "score": 3.6,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=P7FlWvoFXk8"
       },
       {
-        "id": "sWeC-iL4Sw4",
-        "title": "#CÉLINE DION fait le show pour ses fans devant son hôtel 🫶❤️",
-        "channel": "ICÔNE Monochrome ",
-        "views": 1150,
-        "score": 3.38,
+        "id": "GsMaoJQkTHs",
+        "title": "🇫🇷 Celine Dion in Paris LIVE | 26 Sept: Incredible Vocals Left 40,000 People Speechless",
+        "channel": "Hiking Around The World",
+        "views": 180141,
+        "score": 3.66,
         "live": 1,
-        "url": "https://www.youtube.com/watch?v=sWeC-iL4Sw4"
+        "url": "https://www.youtube.com/watch?v=GsMaoJQkTHs"
       }
     ],
-    "youtube_score": 3.59,
+    "youtube_score": 3.66,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "GsMaoJQkTHs",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -42906,81 +42988,81 @@
   "ROSIE": {
     "youtube_candidates": [
       {
+        "id": "yEM4UeQz154",
+        "title": "ROSÉ - two years (official lyric video)",
+        "channel": "ROSÉ",
+        "views": 1021724,
+        "score": 0.75,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=yEM4UeQz154"
+      },
+      {
         "id": "FG1vjp2BVIw",
         "title": "Rosie",
         "channel": "Francis Cabrel - Topic",
-        "views": 2671395,
+        "views": 2674127,
         "score": 0.8,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=FG1vjp2BVIw"
       },
       {
-        "id": "pJaJmYBnjR8",
-        "title": "Rosie RESPONDS to Chantal",
-        "channel": "bbq chillin",
-        "views": 14426,
-        "score": 0.52,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=pJaJmYBnjR8"
-      },
-      {
-        "id": "OB6uJOKjBPo",
-        "title": "Rosie - COMPILATION de 30 minutes !",
-        "channel": "Rosie [Officiel]",
-        "views": 51499,
-        "score": 1.59,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=OB6uJOKjBPo"
-      },
-      {
         "id": "Lufa9QAFFeY",
         "title": "ROSÉ - new trick (OFFICIAL MUSIC VIDEO)",
         "channel": "ROSÉ",
-        "views": 57920172,
+        "views": 58020233,
         "score": 0.97,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=Lufa9QAFFeY"
       },
       {
-        "id": "bdBd1fLJSnk",
-        "title": "ROSÉ performs &quot;number one girl&quot; at the LACMA Art+Film Gala ✨",
-        "channel": "𝖆𝖒𝖔𝖚𝖗 𝖘𝖆𝖓𝖘 𝖋𝖎𝖓",
-        "views": 75728,
-        "score": 0.61,
+        "id": "5cvDXlGsweU",
+        "title": "Rosie (Remastered)",
+        "channel": "Francis Cabrel - Topic",
+        "views": 2301086,
+        "score": 0.8,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=bdBd1fLJSnk"
+        "url": "https://www.youtube.com/watch?v=5cvDXlGsweU"
       },
       {
-        "id": "Np7A1bT3lrg",
-        "title": "John Mayer - Rosie (Audio)",
-        "channel": "johnmayerVEVO",
-        "views": 11848294,
-        "score": 0.88,
+        "id": "DRbCbFg97uk",
+        "title": "Como COMPLETAR las MISIONES de *ROSIE* en FORTNITE - Como DESBLOQUEAR TODOS los COLORES/ESTILOS",
+        "channel": "RoEssYT",
+        "views": 6675,
+        "score": 0.48,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=Np7A1bT3lrg"
+        "url": "https://www.youtube.com/watch?v=DRbCbFg97uk"
       },
       {
-        "id": "ekr2nIex040",
-        "title": "ROSÉ &amp; Bruno Mars - APT. (Official Music Video)",
+        "id": "eA0lHNZ1KCA",
+        "title": "ROSÉ - toxic till the end (OFFICIAL MUSIC VIDEO)",
         "channel": "ROSÉ",
-        "views": 2790857142,
-        "score": 1.18,
+        "views": 147001874,
+        "score": 1.02,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=ekr2nIex040"
+        "url": "https://www.youtube.com/watch?v=eA0lHNZ1KCA"
       },
       {
-        "id": "YKXjfrDw7bo",
-        "title": "Quirky Love Rosie Hoards Emergency Food | Highlights",
-        "channel": "bbq chillin",
-        "views": 32032,
-        "score": 0.56,
+        "id": "nL-zj7leEfA",
+        "title": "Francis Cabrel - Rosie (La Tournée des Bodegas - Live 2004)",
+        "channel": "franciscabrelVEVO",
+        "views": 291698,
+        "score": 3.68,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=nL-zj7leEfA"
+      },
+      {
+        "id": "E7MVM9eGn6M",
+        "title": "Francis Cabrel - Rosie",
+        "channel": "JuStine BirOté",
+        "views": 2502008,
+        "score": 0.8,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=YKXjfrDw7bo"
+        "url": "https://www.youtube.com/watch?v=E7MVM9eGn6M"
       }
     ],
-    "youtube_score": 1.18,
+    "youtube_score": 1.02,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "eA0lHNZ1KCA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43086,7 +43168,7 @@
         "id": "GKO7JDxiMgo",
         "title": "🎥 NOR – &quot;Mon Itinéraire&quot; (Clip Officiel) | Un Choix, Une Vie",
         "channel": "NOR",
-        "views": 240922,
+        "views": 240929,
         "score": 0.67,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=GKO7JDxiMgo"
@@ -43095,28 +43177,10 @@
         "id": "bbQxovqNrdQ",
         "title": "N&#39;Or - Massacre",
         "channel": "FRAP-ON channel",
-        "views": 8176,
+        "views": 8178,
         "score": 0.49,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=bbQxovqNrdQ"
-      },
-      {
-        "id": "pp15sbonr4s",
-        "title": "Tout ce qui brille n&#39;est pas d&#39;or – Partie 2 | Film africain",
-        "channel": "Les histoires de Nana",
-        "views": 248772,
-        "score": 0.67,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=pp15sbonr4s"
-      },
-      {
-        "id": "fU1cpCAOsRE",
-        "title": "Sultanto pe n ora",
-        "channel": "Vincenzo Junior - Topic",
-        "views": 450469,
-        "score": 0.71,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=fU1cpCAOsRE"
       },
       {
         "id": "15z0mXcVUaQ",
@@ -43128,36 +43192,54 @@
         "url": "https://www.youtube.com/watch?v=15z0mXcVUaQ"
       },
       {
-        "id": "cgT6XXbQQzU",
-        "title": "GIOVANNI GALLETTA Ft. STEFANIA LAY - E&#39; n&#39;ora - (V.D&#39;Agostino-G.Fiorellino) video ufficiale",
-        "channel": "Zeus Record ",
-        "views": 3335310,
-        "score": 0.82,
+        "id": "fU1cpCAOsRE",
+        "title": "Sultanto pe n ora",
+        "channel": "Vincenzo Junior - Topic",
+        "views": 450704,
+        "score": 0.71,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=cgT6XXbQQzU"
+        "url": "https://www.youtube.com/watch?v=fU1cpCAOsRE"
       },
       {
-        "id": "bn68hZXrGBw",
-        "title": "N&#39;Or - Generation Madoff (2013)",
-        "channel": "Rap Exclus",
-        "views": 927,
-        "score": 0.37,
+        "id": "pp15sbonr4s",
+        "title": "Tout ce qui brille n&#39;est pas d&#39;or – Partie 2 | Film africain",
+        "channel": "Les histoires de Nana",
+        "views": 322771,
+        "score": 0.69,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=bn68hZXrGBw"
+        "url": "https://www.youtube.com/watch?v=pp15sbonr4s"
       },
       {
         "id": "SZGSigx54UY",
         "title": "NOR - TROP D&#39;ENNEMIS",
         "channel": "NOR",
-        "views": 715934,
+        "views": 715945,
         "score": 0.73,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=SZGSigx54UY"
+      },
+      {
+        "id": "BR5j3bha3AY",
+        "title": "NOR - Ça en dit long ( Game Of Sound S1 E2 )",
+        "channel": "NOR",
+        "views": 206217,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=BR5j3bha3AY"
+      },
+      {
+        "id": "rahJZ2ll3V0",
+        "title": "11 millions d&#39;électeurs, et pourtant personne n&#39;a jamais voté pour eux",
+        "channel": "Haroun",
+        "views": 529274,
+        "score": 0.72,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rahJZ2ll3V0"
       }
     ],
-    "youtube_score": 0.82,
+    "youtube_score": 0.72,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "rahJZ2ll3V0",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43169,7 +43251,7 @@
     "youtube_validated": false
   },
   "Antiform by NUL EN TEKNO PRODUCTION": {
-    "youtube_video_id": "kfyAWJ1o_fA",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43182,10 +43264,28 @@
   "FEU": {
     "youtube_candidates": [
       {
+        "id": "Wp6uvcAnQyQ",
+        "title": "FEU vs NU | FULL GAME HIGHLIGHTS | UAAP SEASON 89 MEN&#39;S BASKETBALL FINAL FOUR | DEC 6, 2026",
+        "channel": "One Sports",
+        "views": 84934,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Wp6uvcAnQyQ"
+      },
+      {
+        "id": "0JGTnFqAvs8",
+        "title": "FEU FANTASTIC FINISH 🔥 vs NU in 4Q | UAAP Season 89 Men&#39;s Basketball Final Four",
+        "channel": "One Sports",
+        "views": 94215,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0JGTnFqAvs8"
+      },
+      {
         "id": "JwCz1TaRSpQ",
         "title": "Kendji Girac - Le Feu ft @vianneymusique (Clip Officiel)",
         "channel": "Kendji Girac",
-        "views": 43262674,
+        "views": 43404313,
         "score": 0.95,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=JwCz1TaRSpQ"
@@ -43194,72 +43294,54 @@
         "id": "iUCJhD_2zmA",
         "title": "Soprano - En feu (Clip officiel)",
         "channel": "Soprano Officiel",
-        "views": 227770295,
+        "views": 227955160,
         "score": 1.04,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=iUCJhD_2zmA"
       },
       {
-        "id": "H_AE1RRTwXU",
-        "title": "FEU vs. SAVOUGE - Full Match | Semifinals | 2026 Spikers&#39; Turf Invitational Conference",
-        "channel": "Spikers' Turf",
-        "views": 87534,
+        "id": "xX56Iq_JAnY",
+        "title": "Un mort et quatre blessés : Un feu sauvage tourne au drame à Marseille",
+        "channel": "franceinfo",
+        "views": 95392,
         "score": 0.62,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=H_AE1RRTwXU"
+        "url": "https://www.youtube.com/watch?v=xX56Iq_JAnY"
       },
       {
         "id": "Xp8EAn4SEd4",
         "title": "Les &quot;sautes de feu&quot;, ce phénomène qui complique la tâche des pompiers face aux incendies",
         "channel": "LeHuffPost",
-        "views": 32628,
+        "views": 32694,
         "score": 0.56,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=Xp8EAn4SEd4"
       },
       {
-        "id": "XSA4WdqyGpE",
-        "title": "FEU CHEERING SQUAD’S FULL ROUTINE 🔰 | UAAP SEASON 89 CHEERDANCE COMPETITION",
-        "channel": "One Sports",
-        "views": 160423,
-        "score": 0.65,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=XSA4WdqyGpE"
-      },
-      {
-        "id": "_5vSRZ3kAgo",
-        "title": "FEU vs NU | FULL GAME HIGHLIGHTS | UAAP SEASON 89 MEN&#39;S BASKETBALL | NOV 22, 2026",
-        "channel": "One Sports",
-        "views": 50581,
-        "score": 0.59,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=_5vSRZ3kAgo"
-      },
-      {
-        "id": "MB4Xh3_nYfo",
-        "title": "Feu de cheminée",
-        "channel": "Benoit Hutin",
-        "views": 2773298,
+        "id": "kddtHCTLGgs",
+        "title": "Là dans le feu | Hillsong En Français",
+        "channel": "Hillsong en Français",
+        "views": 3270248,
         "score": 0.81,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=MB4Xh3_nYfo"
+        "url": "https://www.youtube.com/watch?v=kddtHCTLGgs"
       },
       {
-        "id": "SWIJPrmEgBY",
-        "title": "Incendie du Var : reprise spectaculaire du feu et nouvelles évacuations",
-        "channel": "France TV - ICI Provence-Alpes-Côte d'Azur",
-        "views": 73310,
-        "score": 0.61,
+        "id": "T6rZ75TC7nU",
+        "title": "MAURANE VOYER -  FEU (Paroles)",
+        "channel": "Afro Tropic Lyrics",
+        "views": 38820,
+        "score": 0.57,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=SWIJPrmEgBY"
+        "url": "https://www.youtube.com/watch?v=T6rZ75TC7nU"
       }
     ],
-    "youtube_score": 1.04,
+    "youtube_score": 0.95,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
-    "bandcamp_url": "https://feufeufeu.bandcamp.com/album/l-dessous-il-ne-pleut-pas",
-    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1187634341/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
-    "bandcamp_searched": true,
+    "youtube_video_id": "JwCz1TaRSpQ",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
     "event_date": "2026-12-19",
     "youtube_rejected_ids": [
       "iUCJhD_2zmA"
@@ -45290,23 +45372,50 @@
     "event_date": "2026-12-17"
   },
   "Fondue Fest : DJ ZORRO DU CUL": {
-    "youtube_video_id": "",
+    "youtube_video_id": "InIiRyc1Zo8",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": true,
+    "bandcamp_searched": false,
     "event_date": "2026-12-19",
     "youtube_candidates": [
       {
-        "id": "VnYOy9z5jQs",
-        "title": "The Ladies&#39; Paradise by Émile Zola - Full Audiobook (Part 1 of 2)",
-        "channel": "Supreme Audiobooks",
-        "views": 1,
-        "score": 0.04,
+        "id": "InIiRyc1Zo8",
+        "title": "TED 2 (2015) Mom &amp; Daughter Reaction | Is The Sequel Better? | First Time Watching",
+        "channel": "Mama's Geeky",
+        "views": 22326,
+        "score": 0.54,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=VnYOy9z5jQs"
+        "url": "https://www.youtube.com/watch?v=InIiRyc1Zo8"
+      },
+      {
+        "id": "ObwSFhbJy1U",
+        "title": "Smoke Bellew by Jack London - Full Audiobook",
+        "channel": "Supreme Audiobooks",
+        "views": 771,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ObwSFhbJy1U"
+      },
+      {
+        "id": "oeUw2pr_6QQ",
+        "title": "Essays of Travel by Robert Louis Stevenson - Full Audiobook",
+        "channel": "Supreme Audiobooks",
+        "views": 2256,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oeUw2pr_6QQ"
+      },
+      {
+        "id": "ZNK5hCDyzzc",
+        "title": "Shakespeare&#39;s Ovid, Being Arthur Golding&#39;s… by William Shakespeare - Full Audiobook (Part 1 of 2)",
+        "channel": "Supreme Audiobooks",
+        "views": 506,
+        "score": 0.34,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ZNK5hCDyzzc"
       }
     ],
-    "youtube_score": 0.04,
+    "youtube_score": 0.54,
     "youtube_auto_validated": false,
     "youtube_rejected_ids": [
       "VnYOy9z5jQs"
@@ -45944,78 +46053,78 @@
         "id": "iW3NGzslPik",
         "title": "theDOGS",
         "channel": "Hiroyuki SAWANO - Topic",
-        "views": 14290463,
+        "views": 14386810,
         "score": 0.89,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=iW3NGzslPik"
       },
       {
-        "id": "0m_pIIDU61E",
-        "title": "The Dogs Trailer #1 (2025)",
-        "channel": "Rotten Tomatoes Indie",
-        "views": 436077,
-        "score": 0.7,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=0m_pIIDU61E"
-      },
-      {
-        "id": "_5nN52n2LhA",
-        "title": "I Don&#39;t Let Dogs Do This...Except For This Girl",
-        "channel": "Girl With The Dogs 2",
-        "views": 372462,
-        "score": 1.7,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=_5nN52n2LhA"
-      },
-      {
-        "id": "uE0-WqBBG9w",
-        "title": "THE DOGS - (Donovan Colan, Kathleen Munroe, Stuart Hughes) OFFICIAL TRAILER (2025)",
-        "channel": "Eagle Films",
-        "views": 35606,
-        "score": 0.57,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=uE0-WqBBG9w"
-      },
-      {
         "id": "iYZOfagafnQ",
         "title": "The DOGS (Anime Version) - Attack on Titan The Final Season Part 4 OST",
         "channel": "Twel Jaeger",
-        "views": 3346841,
+        "views": 3365727,
         "score": 0.82,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=iYZOfagafnQ"
       },
       {
-        "id": "t5g4uMLLhp8",
-        "title": "Meet The Dogs You Saved This Year",
-        "channel": "WeRateDogs",
-        "views": 42365,
-        "score": 0.58,
+        "id": "0m_pIIDU61E",
+        "title": "The Dogs Trailer #1 (2025)",
+        "channel": "Rotten Tomatoes Indie",
+        "views": 437017,
+        "score": 0.71,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=t5g4uMLLhp8"
+        "url": "https://www.youtube.com/watch?v=0m_pIIDU61E"
       },
       {
-        "id": "5EX7nXkNYYo",
-        "title": "THE DOGS Official Trailer (2025) Horror Movie HD",
-        "channel": "Trailer Feed",
-        "views": 58008,
-        "score": 0.6,
+        "id": "KusUE7_ATx4",
+        "title": "THE DOGS (2025) Official Trailer (HD) SUPERNATURAL",
+        "channel": "UHM - Upcoming Horror Movies",
+        "views": 174004,
+        "score": 0.66,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=5EX7nXkNYYo"
+        "url": "https://www.youtube.com/watch?v=KusUE7_ATx4"
       },
       {
-        "id": "Kn_H3nwRYow",
-        "title": "The Dogs Tried to Stop the Arrow From Choosing Him!",
-        "channel": " Beesoft Bd",
-        "views": 24113,
-        "score": 0.55,
+        "id": "V3fZoj_OO9I",
+        "title": "Pink Floyd - Dogs (Early Version Rough Mix - Official Video)",
+        "channel": "PinkFloydVEVO",
+        "views": 635622,
+        "score": 0.73,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=Kn_H3nwRYow"
+        "url": "https://www.youtube.com/watch?v=V3fZoj_OO9I"
+      },
+      {
+        "id": "q9b42LGwRqM",
+        "title": "The World&#39;s LOUDEST Kitten Has Arrived 😂🥺",
+        "channel": "Girl With The Dogs",
+        "views": 824792,
+        "score": 1.74,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=q9b42LGwRqM"
+      },
+      {
+        "id": "yD0rG7prFgU",
+        "title": "Attack on Titan - &#39;theDOGS&#39; with Lyrics",
+        "channel": "heldenhaftig",
+        "views": 4424686,
+        "score": 0.83,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=yD0rG7prFgU"
+      },
+      {
+        "id": "2WQb3j_umEw",
+        "title": "【完結紀念MAD】『 進撃的巨人』×『theDOGS』 ︳繁體中文翻譯【歌詞付き】",
+        "channel": "SiuMan MAD",
+        "views": 2900293,
+        "score": 0.81,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2WQb3j_umEw"
       }
     ],
-    "youtube_score": 1.7,
+    "youtube_score": 1.74,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "q9b42LGwRqM",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -46910,10 +47019,470 @@
     "youtube_validated": false
   },
   "EDIT -> ERREUR C'EST EN JANVIER !!!Release party : MINITELLE XEROXE": {
-    "youtube_video_id": "s00Y81cbgRM",
+    "youtube_video_id": "1KydFca6ssY",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-16"
+  },
+  "ABAB Party ->LE NEZ DANS LE RUISSEAU": {
+    "youtube_candidates": [
+      {
+        "id": "4D6h2i1d3Jk",
+        "title": "Concert de L2B aux Halles : un policier frappé au sol lors des débordements",
+        "channel": "Le Parisien",
+        "views": 373198,
+        "score": 3.7,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=4D6h2i1d3Jk"
+      },
+      {
+        "id": "NPuLDXbZkdM",
+        "title": "Elie Kakou - Madame Sarfati (Live au Point-Virgule 1993)",
+        "channel": "ElieKakouVEVO",
+        "views": 8342450,
+        "score": 3.87,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=NPuLDXbZkdM"
+      },
+      {
+        "id": "HGM-TTag47U",
+        "title": "🎂 JOYEUX ANNIVERSAIRE À TOI 👶🎶 | Chanté par un tout-petit !",
+        "channel": "AyiTube",
+        "views": 445310,
+        "score": 0.71,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=HGM-TTag47U"
+      },
+      {
+        "id": "oeUw2pr_6QQ",
+        "title": "Essays of Travel by Robert Louis Stevenson - Full Audiobook",
+        "channel": "Supreme Audiobooks",
+        "views": 2256,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oeUw2pr_6QQ"
+      },
+      {
+        "id": "FlqJOAMWOs4",
+        "title": "गांव के गुंडे ने उसे कायर कहा, पर एक्स-रे दृष्टि पाकर वह रत्नों से अरबपति और नंबर 1 जौहरी बन गया!",
+        "channel": "खाली जेब का वारिस",
+        "views": 23511,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=FlqJOAMWOs4"
+      }
+    ],
+    "youtube_score": 3.87,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "NPuLDXbZkdM",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-12"
+  },
+  "BULL$HIT": {
+    "youtube_candidates": [
+      {
+        "id": "uRXqVOnhqqQ",
+        "title": "Bull&#39;s Hit (Official Audio) | The Lekhak | EP Lekhak&#39;s Chaos | Haryanvi Song 2024 | Gaane",
+        "channel": "White Hill Dhaakad",
+        "views": 55222,
+        "score": 0.59,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uRXqVOnhqqQ"
+      },
+      {
+        "id": "_P3FLOUwmP0",
+        "title": "You can&#39;t look away from this wreck...",
+        "channel": "PBR",
+        "views": 11158333,
+        "score": 0.88,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=_P3FLOUwmP0"
+      },
+      {
+        "id": "-gJsd0ZOCNY",
+        "title": "When a Bull Hits a Dog - You Won&#39;t Believe What Happens Next!",
+        "channel": "Aarav Singh",
+        "views": 42212,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-gJsd0ZOCNY"
+      },
+      {
+        "id": "Cr9SpC33qWw",
+        "title": "HAHACREW / SAMEY - BULL$HIT",
+        "channel": "samey",
+        "views": 558157,
+        "score": 0.72,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Cr9SpC33qWw"
+      },
+      {
+        "id": "f_otR45eLZw",
+        "title": "REAL - JUVENTUS (Subeme la radio) | BULLHIT ANTENE ZAGREB",
+        "channel": "Luka Bulić",
+        "views": 5849867,
+        "score": 0.85,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=f_otR45eLZw"
+      },
+      {
+        "id": "BIAfEWJLnSk",
+        "title": "Women attacked by bull 😱 #shorts",
+        "channel": "mohammed Asif",
+        "views": 188988,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=BIAfEWJLnSk"
+      },
+      {
+        "id": "fF6XGWL_sqw",
+        "title": "Tsunami",
+        "channel": "Bull$hit - Topic",
+        "views": 40,
+        "score": 1.2,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=fF6XGWL_sqw"
+      },
+      {
+        "id": "gYBhxt2iVTg",
+        "title": "Bull hit rhino 🦏",
+        "channel": "Anmol Kumar",
+        "views": 679752,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=gYBhxt2iVTg"
+      }
+    ],
+    "youtube_score": 1.2,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "fF6XGWL_sqw",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-12"
+  },
+  "QRËVEUH": {
+    "youtube_candidates": [
+      {
+        "id": "FFq5odO8GTA",
+        "title": "qrëveuh &amp; porc : Complete Show Live In Paris (22/10/2025 @ Le Klub)",
+        "channel": "Frankie Snow",
+        "views": 127,
+        "score": 3.26,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=FFq5odO8GTA"
+      },
+      {
+        "id": "D6B9EwcCcZ8",
+        "title": "Qrëveuh x Paul Michel x Thomas Lyn - BROKEN IMPRO #57 - Chair de poule, Paris",
+        "channel": "porc1989",
+        "views": 115,
+        "score": 0.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=D6B9EwcCcZ8"
+      },
+      {
+        "id": "2-tZCGbmHhk",
+        "title": "GOLEM MÉCANIQUE &amp; INSELBERG - TOURNÉE 2026",
+        "channel": "Baghdad_1991",
+        "views": 8,
+        "score": 0.12,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2-tZCGbmHhk"
+      },
+      {
+        "id": "PMnNtjS-cw0",
+        "title": "DØDSFORAKT - Towards A Landscape of Fright (A Blaze in the Parisian Sky - Live @ Le Klub - 10/22/25)",
+        "channel": "Dødsforakt",
+        "views": 130,
+        "score": 3.26,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=PMnNtjS-cw0"
+      },
+      {
+        "id": "edIHHFRaHlU",
+        "title": "Raumer : Complete Show Live In Paris (22/10/2025 @ Le Klub)",
+        "channel": "Frankie Snow",
+        "views": 199,
+        "score": 3.29,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=edIHHFRaHlU"
+      },
+      {
+        "id": "77lSmSy2WvY",
+        "title": "Dødsforakt  : Complete Show Live In Paris (22/10/2025 @ Le Klub)",
+        "channel": "Frankie Snow",
+        "views": 382,
+        "score": 3.32,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=77lSmSy2WvY"
+      }
+    ],
+    "youtube_score": 3.32,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "77lSmSy2WvY",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-12"
+  },
+  "ROTOTOM POCHETTE": {
+    "youtube_candidates": [
+      {
+        "id": "4-VM5GRc1xw",
+        "title": "Roots Reggae (1977) [Unreleased Album] Zion Man - Rototom reggae Vibez | roots culture &amp; Sunsplash",
+        "channel": "Babylon Has Fallen",
+        "views": 22448,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=4-VM5GRc1xw"
+      },
+      {
+        "id": "SnmugeVcro8",
+        "title": "Peter Tosh 🇯🇲 OUT NOW. The Legalize It 50th Anniversary Gold Vinyl has arrived. Released in 1976!",
+        "channel": "Dubwise Costa Rica",
+        "views": 9568,
+        "score": 0.5,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SnmugeVcro8"
+      },
+      {
+        "id": "oDiCmtgtqTc",
+        "title": "Sly Dunbar (1949–2026) | Tribute to a Reggae Icon | R.I.P.",
+        "channel": "The Vinyl Digest",
+        "views": 2523,
+        "score": 0.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oDiCmtgtqTc"
+      },
+      {
+        "id": "xg5t_TMBJdE",
+        "title": "The Skatalites - Guns of Navarone (1965) #TheBeatOfJamaica",
+        "channel": "One Drop Collective ",
+        "views": 1773,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xg5t_TMBJdE"
+      },
+      {
+        "id": "xW0gzoeOdwI",
+        "title": "THE WAILERS ARE COMING TO SANTA FE!",
+        "channel": "AMP Concerts",
+        "views": 16,
+        "score": 0.15,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xW0gzoeOdwI"
+      },
+      {
+        "id": "abLZGLj_Gl4",
+        "title": "🎶 The Skatalites: Kingston&#39;s Legendary Ska Band, 1964 🎶 | #Shorts",
+        "channel": "Cool & Deadly Reggae",
+        "views": 765,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=abLZGLj_Gl4"
+      },
+      {
+        "id": "7MT91q2IGVI",
+        "title": "Steel Pulse “True Democracy” - Limited reissue of the legendary 1982 album - shop.law-records.com",
+        "channel": "LAW Records",
+        "views": 81952,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7MT91q2IGVI"
+      },
+      {
+        "id": "wGuOE9mNBrY",
+        "title": "The Reggae Band That Took the World by Storm – Third World’s Untold Story! #thirdworld  #shorts",
+        "channel": "JAH ONYI ",
+        "views": 776,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wGuOE9mNBrY"
+      }
+    ],
+    "youtube_score": 0.61,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "7MT91q2IGVI",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-12"
+  },
+  "VAURIEN": {
+    "youtube_candidates": [
+      {
+        "id": "6T_BkN1v75A",
+        "title": "DJ Quick x @TKIMPGEEOFFICIEL - Vaurien (Clip Officiel)",
+        "channel": "DJ Quick",
+        "views": 2188414,
+        "score": 0.79,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6T_BkN1v75A"
+      },
+      {
+        "id": "srV_gb43y3U",
+        "title": "Vaurien",
+        "channel": "Les Amis D'ta Femme - Topic",
+        "views": 127475,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=srV_gb43y3U"
+      },
+      {
+        "id": "t2t5MgipS74",
+        "title": "Le Vaurien",
+        "channel": "Au P'Tit Bonheur - Topic",
+        "views": 24297,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=t2t5MgipS74"
+      },
+      {
+        "id": "50_8LWqjvdk",
+        "title": "Vaurien (France) - Mystique Rudimentaire (EP 2025)",
+        "channel": "Rites of Pestilence",
+        "views": 1223,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=50_8LWqjvdk"
+      },
+      {
+        "id": "huTyAubCj1I",
+        "title": "Bande annonce officielle de Vaurien de Peter Dourountzis",
+        "channel": "Rezo Films",
+        "views": 6633,
+        "score": 0.48,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=huTyAubCj1I"
+      },
+      {
+        "id": "hS2vO_v1o5U",
+        "title": "Vaurien",
+        "channel": "YouTube Movies",
+        "views": 0,
+        "score": 0.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hS2vO_v1o5U"
+      },
+      {
+        "id": "wAk1-C1brrM",
+        "title": "Les Fatals Picards - J&#39;suis un vaurien",
+        "channel": "Chanson Française",
+        "views": 31132,
+        "score": 0.56,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wAk1-C1brrM"
+      },
+      {
+        "id": "-gnznPdizY4",
+        "title": "VAURIEN Bande Annonce",
+        "channel": "ONE Media France",
+        "views": 15041,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-gnznPdizY4"
+      }
+    ],
+    "youtube_score": 0.79,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "6T_BkN1v75A",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-12"
+  },
+  "VELUMIUM": {
+    "youtube_candidates": [
+      {
+        "id": "y6eEuApXj7o",
+        "title": "Velumium - Live in Paris (full tape)",
+        "channel": "Lila Starless",
+        "views": 84,
+        "score": 3.24,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=y6eEuApXj7o"
+      },
+      {
+        "id": "2rZAlYzjFWU",
+        "title": "Velumium - Discipline and Immortality (full EP 2025) black metal",
+        "channel": "Lila Starless",
+        "views": 382,
+        "score": 0.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2rZAlYzjFWU"
+      },
+      {
+        "id": "YZtnpFPtihA",
+        "title": "Velumium : 18 Minutes Live In Paris (28/05/2026 @ Le Klub)",
+        "channel": "Frankie Snow",
+        "views": 104,
+        "score": 3.25,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=YZtnpFPtihA"
+      },
+      {
+        "id": "okaPyxTZyrw",
+        "title": "Velumium - Promo 2026 (full tape)",
+        "channel": "Lila Starless",
+        "views": 252,
+        "score": 0.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=okaPyxTZyrw"
+      },
+      {
+        "id": "ZsMAq72aexc",
+        "title": "28 May 26 - Le Klub / Paris - Velumium / Vaurien / Vespéral",
+        "channel": "Nagache",
+        "views": 130,
+        "score": 0.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ZsMAq72aexc"
+      },
+      {
+        "id": "PteaKC0K34A",
+        "title": "Vespérale : Complete Show Live In Paris (28/05/2026 @ Le Klub)",
+        "channel": "Frankie Snow",
+        "views": 213,
+        "score": 3.29,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=PteaKC0K34A"
+      },
+      {
+        "id": "nwJ1bqfemVI",
+        "title": "[hate5six] Envision - January 06, 2024 (FYA 2024)",
+        "channel": "hate5six",
+        "views": 4437,
+        "score": 0.46,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=nwJ1bqfemVI"
+      },
+      {
+        "id": "U9wlbxGBXP4",
+        "title": "KHLORE 01.11.26 NANTES @ LUNE FROIDE",
+        "channel": "Urticaria",
+        "views": 12,
+        "score": 0.14,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=U9wlbxGBXP4"
+      }
+    ],
+    "youtube_score": 3.29,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "PteaKC0K34A",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-12"
+  },
+  "VÉRO DELACOMPTA (DJ set Trésoreries musicales) - 19h - Prix Libre)": {
+    "youtube_video_id": "Ijr5tcSQHuE",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": false,
+    "event_date": "2026-12-12"
   }
 }
