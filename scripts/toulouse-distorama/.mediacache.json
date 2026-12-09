@@ -45543,7 +45543,10 @@
     "bandcamp_url": "https://lenfantpneu.bandcamp.com/album/say-yes-to-the-devil",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=935766452/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-22"
+    "event_date": "2026-12-22",
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-12-09"
   },
   "LADY MISS PENELOPE (DJset riot grrrls": {
     "youtube_video_id": "",
