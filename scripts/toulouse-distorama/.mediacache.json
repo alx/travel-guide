@@ -5663,22 +5663,22 @@
     "bandcamp_searched": false,
     "youtube_candidates": [
       {
+        "id": "OyWS4jYWKsg",
+        "title": "Algérie Alerte : enlèvement de bébés Probabilité de trafic d’organes ou d’êtres humains",
+        "channel": "Saladin Moorish II",
+        "views": 1877,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OyWS4jYWKsg"
+      },
+      {
         "id": "6w134WjFf18",
         "title": "🛍️ Soldes d’hiver 2026 : attention, les dates ne sont pas les mêmes partout !",
         "channel": "WIZBII",
-        "views": 3328,
+        "views": 3331,
         "score": 0.44,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=6w134WjFf18"
-      },
-      {
-        "id": "pCQlwFTfP_0",
-        "title": "13 surgeries due to what I thought was just endometriosis nope it was also Lyme Parasites and Mold",
-        "channel": "MrsRogersHood",
-        "views": 1177,
-        "score": 0.38,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=pCQlwFTfP_0"
       },
       {
         "id": "Cmtk0kPIA-E",
@@ -5690,56 +5690,57 @@
         "url": "https://www.youtube.com/watch?v=Cmtk0kPIA-E"
       },
       {
-        "id": "OyWS4jYWKsg",
-        "title": "Algérie Alerte : enlèvement de bébés Probabilité de trafic d’organes ou d’êtres humains",
-        "channel": "Saladin Moorish II",
-        "views": 1866,
-        "score": 0.41,
+        "id": "ltV1sF6q4Z8",
+        "title": "Dépose courroie accessoire #automobile #mecanique #mecanica #humour #moteur",
+        "channel": "Le Mécanicien Brésilien",
+        "views": 1071185,
+        "score": 0.75,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=OyWS4jYWKsg"
+        "url": "https://www.youtube.com/watch?v=ltV1sF6q4Z8"
       },
       {
-        "id": "8rm2tyvnrDs",
-        "title": "Why You Should Get Bloodwork",
-        "channel": "More Plates More Dates",
-        "views": 15754,
-        "score": 0.52,
+        "id": "51GSEseCmhE",
+        "title": "exercice Muscu #maison #musculation #salles #pecs #biceps #fitness #exercice #exercices #abdos",
+        "channel": "Exercice musculation ",
+        "views": 2038685,
+        "score": 0.79,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=8rm2tyvnrDs"
+        "url": "https://www.youtube.com/watch?v=51GSEseCmhE"
       },
       {
-        "id": "PN8zI2TO3JY",
-        "title": "Sickle Cell Anemia: Medical Surgical SHORT | @LevelUpRN",
-        "channel": "Level Up RN",
-        "views": 10561,
-        "score": 0.5,
+        "id": "pCQlwFTfP_0",
+        "title": "13 surgeries due to what I thought was just endometriosis nope it was also Lyme Parasites and Mold",
+        "channel": "MrsRogersHood",
+        "views": 1177,
+        "score": 0.38,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=PN8zI2TO3JY"
+        "url": "https://www.youtube.com/watch?v=pCQlwFTfP_0"
       },
       {
-        "id": "NfaHC5-I-yI",
-        "title": "My Venus Flytrap Is Producing TWO Flowers! Here’s Why!",
-        "channel": "Growin' With Uncle Ben",
-        "views": 2146,
-        "score": 0.42,
+        "id": "st9YSgXIosk",
+        "title": "Un seul verre d&#39;EAU AVEC DU BICARBONATE DE SOUDE fera CECI à ton CORPS",
+        "channel": "Vitalité après 60",
+        "views": 363745,
+        "score": 0.7,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=NfaHC5-I-yI"
+        "url": "https://www.youtube.com/watch?v=st9YSgXIosk"
       },
       {
-        "id": "ltXl6DZrf9U",
-        "title": "Six Trauma Modalities Practitioner Training..",
-        "channel": "The Centre for Healing",
-        "views": 61,
-        "score": 0.22,
+        "id": "NLpTSGP9Q5Q",
+        "title": "C’est 1 sonde urinaire ! On l’insère par le méat, le ballonnet sert à la fixer ! #youtubehealth",
+        "channel": "le coeur net",
+        "views": 107894,
+        "score": 0.63,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=ltXl6DZrf9U"
+        "url": "https://www.youtube.com/watch?v=NLpTSGP9Q5Q"
       }
     ],
-    "youtube_score": 0.52,
+    "youtube_score": 0.79,
     "youtube_auto_validated": false,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
-      "8rm2tyvnrDs"
+      "8rm2tyvnrDs",
+      "51GSEseCmhE"
     ],
     "youtube_validated": false
   },
@@ -10644,7 +10645,7 @@
     "bandcamp_searched": false
   },
   "NO DRAMA": {
-    "youtube_video_id": "",
+    "youtube_video_id": "vAh7jTAkCKc",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -10653,7 +10654,7 @@
         "id": "vAh7jTAkCKc",
         "title": "Tinashe - No Drama (Official Video) ft. Offset",
         "channel": "TinasheOfficialVEVO",
-        "views": 39624362,
+        "views": 39626721,
         "score": 0.95,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=vAh7jTAkCKc"
@@ -10662,25 +10663,16 @@
         "id": "sAAXGAkjxiE",
         "title": "KreyolLa - No Drama",
         "channel": "Kreyol La Official",
-        "views": 15674749,
+        "views": 15683797,
         "score": 0.9,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=sAAXGAkjxiE"
       },
       {
-        "id": "qZjfDbu6hnE",
-        "title": "Becky G, Ozuna - No Drama (Official Video)",
-        "channel": "BeckyGVEVO",
-        "views": 47389753,
-        "score": 0.96,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=qZjfDbu6hnE"
-      },
-      {
         "id": "QCI_Mt_jqqU",
         "title": "Iyanya - No Drama (Official Video)",
         "channel": "IyanyaVEVO",
-        "views": 889637,
+        "views": 889743,
         "score": 0.74,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=QCI_Mt_jqqU"
@@ -10689,40 +10681,49 @@
         "id": "4aqPl2OGwxM",
         "title": "Kreyol la__ No Drama video Lyrics",
         "channel": "ALLKontniTV",
-        "views": 59566,
+        "views": 59610,
         "score": 0.6,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=4aqPl2OGwxM"
       },
       {
+        "id": "qZjfDbu6hnE",
+        "title": "Becky G, Ozuna - No Drama (Official Video)",
+        "channel": "BeckyGVEVO",
+        "views": 47392450,
+        "score": 0.96,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=qZjfDbu6hnE"
+      },
+      {
+        "id": "YACCb7ZsFs8",
+        "title": "I HATE my own company. But we made friends… kinda 😉 #alone #eveningroutine #healing #addiction",
+        "channel": "SJ | Drama Free Diaries 🕊️",
+        "views": 504441,
+        "score": 0.71,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=YACCb7ZsFs8"
+      },
+      {
         "id": "em328ua_Lo8",
         "title": "Mary J. Blige - No More Drama (Official Music Video)",
         "channel": "MaryJBligeVEVO",
-        "views": 59647579,
+        "views": 59654461,
         "score": 0.97,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=em328ua_Lo8"
       },
       {
-        "id": "AMR0OCflrvo",
-        "title": "Becky G - No Drama (Cumbia Version (Audio))",
-        "channel": "BeckyGVEVO",
-        "views": 2374002,
-        "score": 0.8,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=AMR0OCflrvo"
-      },
-      {
         "id": "zDHcQGG3GPQ",
         "title": "James Hype - No Drama (feat. Craig David) [Official Video]",
         "channel": "James Hype",
-        "views": 7776879,
+        "views": 7777300,
         "score": 0.86,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=zDHcQGG3GPQ"
       }
     ],
-    "youtube_score": 0.96,
+    "youtube_score": 0.95,
     "youtube_auto_validated": false,
     "event_date": "2026-12-19",
     "youtube_rejected_ids": [
@@ -32838,7 +32839,7 @@
     "event_date": "2026-11-03"
   },
   "Pédales & Vandales #2 « Queervember » : RUM3UR": {
-    "youtube_video_id": "TgTk6AUTsyU",
+    "youtube_video_id": "tWwPT1EZvno",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -35283,7 +35284,7 @@
     "event_date": "2026-11-06"
   },
   "KLUB2CŒUR": {
-    "youtube_video_id": "2TC0HB30ILs",
+    "youtube_video_id": "aHjFBwjrN0E",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43169,7 +43170,7 @@
         "id": "GKO7JDxiMgo",
         "title": "🎥 NOR – &quot;Mon Itinéraire&quot; (Clip Officiel) | Un Choix, Une Vie",
         "channel": "NOR",
-        "views": 240929,
+        "views": 240934,
         "score": 0.67,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=GKO7JDxiMgo"
@@ -43178,10 +43179,19 @@
         "id": "bbQxovqNrdQ",
         "title": "N&#39;Or - Massacre",
         "channel": "FRAP-ON channel",
-        "views": 8178,
+        "views": 8180,
         "score": 0.49,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=bbQxovqNrdQ"
+      },
+      {
+        "id": "WI5Z1wCxP5U",
+        "title": "Tout ce qui brille n&#39;est pas d&#39;or – Partie 3 (FIN)",
+        "channel": "Les histoires de Nana",
+        "views": 241103,
+        "score": 0.67,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WI5Z1wCxP5U"
       },
       {
         "id": "15z0mXcVUaQ",
@@ -43193,10 +43203,28 @@
         "url": "https://www.youtube.com/watch?v=15z0mXcVUaQ"
       },
       {
+        "id": "SZGSigx54UY",
+        "title": "NOR - TROP D&#39;ENNEMIS",
+        "channel": "NOR",
+        "views": 715957,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SZGSigx54UY"
+      },
+      {
+        "id": "bn68hZXrGBw",
+        "title": "N&#39;Or - Generation Madoff (2013)",
+        "channel": "Rap Exclus",
+        "views": 927,
+        "score": 0.37,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=bn68hZXrGBw"
+      },
+      {
         "id": "fU1cpCAOsRE",
         "title": "Sultanto pe n ora",
         "channel": "Vincenzo Junior - Topic",
-        "views": 450704,
+        "views": 450795,
         "score": 0.71,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=fU1cpCAOsRE"
@@ -43205,42 +43233,15 @@
         "id": "pp15sbonr4s",
         "title": "Tout ce qui brille n&#39;est pas d&#39;or – Partie 2 | Film africain",
         "channel": "Les histoires de Nana",
-        "views": 322771,
+        "views": 337921,
         "score": 0.69,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=pp15sbonr4s"
-      },
-      {
-        "id": "SZGSigx54UY",
-        "title": "NOR - TROP D&#39;ENNEMIS",
-        "channel": "NOR",
-        "views": 715945,
-        "score": 0.73,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=SZGSigx54UY"
-      },
-      {
-        "id": "BR5j3bha3AY",
-        "title": "NOR - Ça en dit long ( Game Of Sound S1 E2 )",
-        "channel": "NOR",
-        "views": 206217,
-        "score": 0.66,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=BR5j3bha3AY"
-      },
-      {
-        "id": "rahJZ2ll3V0",
-        "title": "11 millions d&#39;électeurs, et pourtant personne n&#39;a jamais voté pour eux",
-        "channel": "Haroun",
-        "views": 529274,
-        "score": 0.72,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=rahJZ2ll3V0"
       }
     ],
-    "youtube_score": 0.72,
+    "youtube_score": 0.71,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "fU1cpCAOsRE",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43253,7 +43254,7 @@
     "youtube_validated": false
   },
   "Antiform by NUL EN TEKNO PRODUCTION": {
-    "youtube_video_id": "",
+    "youtube_video_id": "z0nCnJ7UlR8",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43266,81 +43267,81 @@
   "FEU": {
     "youtube_candidates": [
       {
-        "id": "Wp6uvcAnQyQ",
-        "title": "FEU vs NU | FULL GAME HIGHLIGHTS | UAAP SEASON 89 MEN&#39;S BASKETBALL FINAL FOUR | DEC 6, 2026",
-        "channel": "One Sports",
-        "views": 84934,
-        "score": 0.62,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=Wp6uvcAnQyQ"
-      },
-      {
-        "id": "0JGTnFqAvs8",
-        "title": "FEU FANTASTIC FINISH 🔥 vs NU in 4Q | UAAP Season 89 Men&#39;s Basketball Final Four",
-        "channel": "One Sports",
-        "views": 94215,
-        "score": 0.62,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=0JGTnFqAvs8"
-      },
-      {
         "id": "JwCz1TaRSpQ",
         "title": "Kendji Girac - Le Feu ft @vianneymusique (Clip Officiel)",
         "channel": "Kendji Girac",
-        "views": 43404313,
+        "views": 43413415,
         "score": 0.95,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=JwCz1TaRSpQ"
       },
       {
-        "id": "iUCJhD_2zmA",
-        "title": "Soprano - En feu (Clip officiel)",
-        "channel": "Soprano Officiel",
-        "views": 227955160,
-        "score": 1.04,
+        "id": "T6rZ75TC7nU",
+        "title": "MAURANE VOYER -  FEU (Paroles)",
+        "channel": "Afro Tropic Lyrics",
+        "views": 38984,
+        "score": 0.57,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=iUCJhD_2zmA"
-      },
-      {
-        "id": "xX56Iq_JAnY",
-        "title": "Un mort et quatre blessés : Un feu sauvage tourne au drame à Marseille",
-        "channel": "franceinfo",
-        "views": 95392,
-        "score": 0.62,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=xX56Iq_JAnY"
+        "url": "https://www.youtube.com/watch?v=T6rZ75TC7nU"
       },
       {
         "id": "Xp8EAn4SEd4",
         "title": "Les &quot;sautes de feu&quot;, ce phénomène qui complique la tâche des pompiers face aux incendies",
         "channel": "LeHuffPost",
-        "views": 32694,
+        "views": 32697,
         "score": 0.56,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=Xp8EAn4SEd4"
       },
       {
+        "id": "iUCJhD_2zmA",
+        "title": "Soprano - En feu (Clip officiel)",
+        "channel": "Soprano Officiel",
+        "views": 227965734,
+        "score": 1.04,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=iUCJhD_2zmA"
+      },
+      {
         "id": "kddtHCTLGgs",
         "title": "Là dans le feu | Hillsong En Français",
         "channel": "Hillsong en Français",
-        "views": 3270248,
+        "views": 3271449,
         "score": 0.81,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=kddtHCTLGgs"
       },
       {
-        "id": "T6rZ75TC7nU",
-        "title": "MAURANE VOYER -  FEU (Paroles)",
-        "channel": "Afro Tropic Lyrics",
-        "views": 38820,
-        "score": 0.57,
+        "id": "XSA4WdqyGpE",
+        "title": "FEU CHEERING SQUAD’S FULL ROUTINE 🔰 | UAAP SEASON 89 CHEERDANCE COMPETITION",
+        "channel": "One Sports",
+        "views": 185830,
+        "score": 0.66,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=T6rZ75TC7nU"
+        "url": "https://www.youtube.com/watch?v=XSA4WdqyGpE"
+      },
+      {
+        "id": "Wp6uvcAnQyQ",
+        "title": "FEU vs NU | FULL GAME HIGHLIGHTS | UAAP SEASON 89 MEN&#39;S BASKETBALL FINAL FOUR | DEC 6, 2026",
+        "channel": "One Sports",
+        "views": 97261,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Wp6uvcAnQyQ"
+      },
+      {
+        "id": "SWIJPrmEgBY",
+        "title": "Incendie du Var : reprise spectaculaire du feu et nouvelles évacuations",
+        "channel": "France TV - ICI Provence-Alpes-Côte d'Azur",
+        "views": 73385,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SWIJPrmEgBY"
       }
     ],
-    "youtube_score": 0.95,
+    "youtube_score": 0.81,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "kddtHCTLGgs",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43614,7 +43615,7 @@
     "youtube_validated": false
   },
   "Soutien à Autonomie : AESTAS": {
-    "youtube_video_id": "tCuu5svODO8",
+    "youtube_video_id": "nNN8YbBsvJU",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43709,7 +43710,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Présentation du livre « Crever le silence »": {
-    "youtube_video_id": "",
+    "youtube_video_id": "RzzvQbAstHQ",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43989,7 +43990,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Tombola du Kiosk": {
-    "youtube_video_id": "SdbZlqJWdd8",
+    "youtube_video_id": "Yc6lUyucWt4",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -45375,27 +45376,36 @@
     "event_date": "2026-12-17"
   },
   "Fondue Fest : DJ ZORRO DU CUL": {
-    "youtube_video_id": "",
+    "youtube_video_id": "oeUw2pr_6QQ",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-19",
     "youtube_candidates": [
       {
-        "id": "InIiRyc1Zo8",
-        "title": "TED 2 (2015) Mom &amp; Daughter Reaction | Is The Sequel Better? | First Time Watching",
-        "channel": "Mama's Geeky",
-        "views": 22326,
-        "score": 0.54,
+        "id": "QI7R6-3lqIU",
+        "title": "She marries an icy CEO to escape her creepy brother-in-law, then discovers he&#39;s a devoted husband!",
+        "channel": "A.L Drama",
+        "views": 1088,
+        "score": 0.38,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=InIiRyc1Zo8"
+        "url": "https://www.youtube.com/watch?v=QI7R6-3lqIU"
+      },
+      {
+        "id": "goLBAOxRPm4",
+        "title": "Clarel by Herman Melville - Full Audiobook (Part 2 of 2)",
+        "channel": "Supreme Audiobooks",
+        "views": 338,
+        "score": 0.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=goLBAOxRPm4"
       },
       {
         "id": "ObwSFhbJy1U",
         "title": "Smoke Bellew by Jack London - Full Audiobook",
         "channel": "Supreme Audiobooks",
-        "views": 771,
-        "score": 0.36,
+        "views": 2349,
+        "score": 0.42,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=ObwSFhbJy1U"
       },
@@ -45403,8 +45413,8 @@
         "id": "oeUw2pr_6QQ",
         "title": "Essays of Travel by Robert Louis Stevenson - Full Audiobook",
         "channel": "Supreme Audiobooks",
-        "views": 2256,
-        "score": 0.42,
+        "views": 2832,
+        "score": 0.43,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=oeUw2pr_6QQ"
       },
@@ -45412,13 +45422,13 @@
         "id": "ZNK5hCDyzzc",
         "title": "Shakespeare&#39;s Ovid, Being Arthur Golding&#39;s… by William Shakespeare - Full Audiobook (Part 1 of 2)",
         "channel": "Supreme Audiobooks",
-        "views": 506,
-        "score": 0.34,
+        "views": 981,
+        "score": 0.37,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=ZNK5hCDyzzc"
       }
     ],
-    "youtube_score": 0.54,
+    "youtube_score": 0.43,
     "youtube_auto_validated": false,
     "youtube_rejected_ids": [
       "VnYOy9z5jQs",
@@ -47013,7 +47023,7 @@
     "event_date": "2026-12-09"
   },
   "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
-    "youtube_video_id": "",
+    "youtube_video_id": "PhIJKl_IIYc",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47024,7 +47034,7 @@
     "youtube_validated": false
   },
   "EDIT -> ERREUR C'EST EN JANVIER !!!Release party : MINITELLE XEROXE": {
-    "youtube_video_id": "1KydFca6ssY",
+    "youtube_video_id": "s00Y81cbgRM",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47226,9 +47236,9 @@
         "url": "https://www.youtube.com/watch?v=77lSmSy2WvY"
       }
     ],
-    "youtube_score": 3.32,
+    "youtube_score": 3.29,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "edIHHFRaHlU",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47244,7 +47254,7 @@
         "id": "4-VM5GRc1xw",
         "title": "Roots Reggae (1977) [Unreleased Album] Zion Man - Rototom reggae Vibez | roots culture &amp; Sunsplash",
         "channel": "Babylon Has Fallen",
-        "views": 22448,
+        "views": 22455,
         "score": 0.54,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=4-VM5GRc1xw"
@@ -47259,51 +47269,6 @@
         "url": "https://www.youtube.com/watch?v=SnmugeVcro8"
       },
       {
-        "id": "oDiCmtgtqTc",
-        "title": "Sly Dunbar (1949–2026) | Tribute to a Reggae Icon | R.I.P.",
-        "channel": "The Vinyl Digest",
-        "views": 2523,
-        "score": 0.43,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=oDiCmtgtqTc"
-      },
-      {
-        "id": "xg5t_TMBJdE",
-        "title": "The Skatalites - Guns of Navarone (1965) #TheBeatOfJamaica",
-        "channel": "One Drop Collective ",
-        "views": 1773,
-        "score": 0.41,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=xg5t_TMBJdE"
-      },
-      {
-        "id": "xW0gzoeOdwI",
-        "title": "THE WAILERS ARE COMING TO SANTA FE!",
-        "channel": "AMP Concerts",
-        "views": 16,
-        "score": 0.15,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=xW0gzoeOdwI"
-      },
-      {
-        "id": "abLZGLj_Gl4",
-        "title": "🎶 The Skatalites: Kingston&#39;s Legendary Ska Band, 1964 🎶 | #Shorts",
-        "channel": "Cool & Deadly Reggae",
-        "views": 765,
-        "score": 0.36,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=abLZGLj_Gl4"
-      },
-      {
-        "id": "7MT91q2IGVI",
-        "title": "Steel Pulse “True Democracy” - Limited reissue of the legendary 1982 album - shop.law-records.com",
-        "channel": "LAW Records",
-        "views": 81952,
-        "score": 0.61,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=7MT91q2IGVI"
-      },
-      {
         "id": "wGuOE9mNBrY",
         "title": "The Reggae Band That Took the World by Storm – Third World’s Untold Story! #thirdworld  #shorts",
         "channel": "JAH ONYI ",
@@ -47311,11 +47276,56 @@
         "score": 0.36,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=wGuOE9mNBrY"
+      },
+      {
+        "id": "oDiCmtgtqTc",
+        "title": "Sly Dunbar (1949–2026) | Tribute to a Reggae Icon | R.I.P.",
+        "channel": "The Vinyl Digest",
+        "views": 2528,
+        "score": 0.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oDiCmtgtqTc"
+      },
+      {
+        "id": "7MT91q2IGVI",
+        "title": "Steel Pulse “True Democracy” - Limited reissue of the legendary 1982 album - shop.law-records.com",
+        "channel": "LAW Records",
+        "views": 81990,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7MT91q2IGVI"
+      },
+      {
+        "id": "abLZGLj_Gl4",
+        "title": "🎶 The Skatalites: Kingston&#39;s Legendary Ska Band, 1964 🎶 | #Shorts",
+        "channel": "Cool & Deadly Reggae",
+        "views": 770,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=abLZGLj_Gl4"
+      },
+      {
+        "id": "WyIKccQRNhA",
+        "title": "Sensation EP coming soon #reggae #riddim  #jamaica @reggaeville @rototom",
+        "channel": "Singer jah",
+        "views": 357,
+        "score": 0.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WyIKccQRNhA"
+      },
+      {
+        "id": "bxufIhxfnzU",
+        "title": "Making of shooting Broussai by Thomas Muselet Photography",
+        "channel": "Thomas Muselet",
+        "views": 433,
+        "score": 0.33,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=bxufIhxfnzU"
       }
     ],
-    "youtube_score": 0.61,
+    "youtube_score": 0.54,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "4-VM5GRc1xw",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47331,7 +47341,7 @@
         "id": "6T_BkN1v75A",
         "title": "DJ Quick x @TKIMPGEEOFFICIEL - Vaurien (Clip Officiel)",
         "channel": "DJ Quick",
-        "views": 2188414,
+        "views": 2188763,
         "score": 0.79,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=6T_BkN1v75A"
@@ -47340,7 +47350,7 @@
         "id": "srV_gb43y3U",
         "title": "Vaurien",
         "channel": "Les Amis D'ta Femme - Topic",
-        "views": 127475,
+        "views": 127533,
         "score": 0.64,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=srV_gb43y3U"
@@ -47349,7 +47359,7 @@
         "id": "t2t5MgipS74",
         "title": "Le Vaurien",
         "channel": "Au P'Tit Bonheur - Topic",
-        "views": 24297,
+        "views": 24317,
         "score": 0.55,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=t2t5MgipS74"
@@ -47358,7 +47368,7 @@
         "id": "50_8LWqjvdk",
         "title": "Vaurien (France) - Mystique Rudimentaire (EP 2025)",
         "channel": "Rites of Pestilence",
-        "views": 1223,
+        "views": 1228,
         "score": 0.39,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=50_8LWqjvdk"
@@ -47367,28 +47377,10 @@
         "id": "huTyAubCj1I",
         "title": "Bande annonce officielle de Vaurien de Peter Dourountzis",
         "channel": "Rezo Films",
-        "views": 6633,
+        "views": 6635,
         "score": 0.48,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=huTyAubCj1I"
-      },
-      {
-        "id": "hS2vO_v1o5U",
-        "title": "Vaurien",
-        "channel": "YouTube Movies",
-        "views": 0,
-        "score": 0.0,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=hS2vO_v1o5U"
-      },
-      {
-        "id": "wAk1-C1brrM",
-        "title": "Les Fatals Picards - J&#39;suis un vaurien",
-        "channel": "Chanson Française",
-        "views": 31132,
-        "score": 0.56,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=wAk1-C1brrM"
       },
       {
         "id": "-gnznPdizY4",
@@ -47398,11 +47390,29 @@
         "score": 0.52,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=-gnznPdizY4"
+      },
+      {
+        "id": "wAk1-C1brrM",
+        "title": "Les Fatals Picards - J&#39;suis un vaurien",
+        "channel": "Chanson Française",
+        "views": 31135,
+        "score": 0.56,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wAk1-C1brrM"
+      },
+      {
+        "id": "hS2vO_v1o5U",
+        "title": "Vaurien",
+        "channel": "YouTube Movies",
+        "views": 0,
+        "score": 0.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hS2vO_v1o5U"
       }
     ],
-    "youtube_score": 0.79,
+    "youtube_score": 0.64,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "srV_gb43y3U",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47463,7 +47473,7 @@
         "id": "PteaKC0K34A",
         "title": "Vespérale : Complete Show Live In Paris (28/05/2026 @ Le Klub)",
         "channel": "Frankie Snow",
-        "views": 213,
+        "views": 217,
         "score": 3.29,
         "live": 1,
         "url": "https://www.youtube.com/watch?v=PteaKC0K34A"
@@ -47472,7 +47482,7 @@
         "id": "nwJ1bqfemVI",
         "title": "[hate5six] Envision - January 06, 2024 (FYA 2024)",
         "channel": "hate5six",
-        "views": 4437,
+        "views": 4443,
         "score": 0.46,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=nwJ1bqfemVI"
@@ -47487,9 +47497,9 @@
         "url": "https://www.youtube.com/watch?v=U9wlbxGBXP4"
       }
     ],
-    "youtube_score": 3.29,
+    "youtube_score": 3.25,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "YZtnpFPtihA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47500,7 +47510,7 @@
     "youtube_validated": false
   },
   "VÉRO DELACOMPTA (DJ set Trésoreries musicales) - 19h - Prix Libre)": {
-    "youtube_video_id": "",
+    "youtube_video_id": "jAGdH3RA1PQ",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
