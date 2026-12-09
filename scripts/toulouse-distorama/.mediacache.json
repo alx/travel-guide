@@ -45378,7 +45378,7 @@
     "event_date": "2026-12-17"
   },
   "Fondue Fest : DJ ZORRO DU CUL": {
-    "youtube_video_id": "oeUw2pr_6QQ",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -45434,7 +45434,8 @@
     "youtube_auto_validated": false,
     "youtube_rejected_ids": [
       "VnYOy9z5jQs",
-      "InIiRyc1Zo8"
+      "InIiRyc1Zo8",
+      "oeUw2pr_6QQ"
     ],
     "youtube_validated": false
   },
