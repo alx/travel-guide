@@ -47026,13 +47026,14 @@
     "event_date": "2026-12-09"
   },
   "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
-    "youtube_video_id": "PhIJKl_IIYc",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-19",
     "youtube_rejected_ids": [
-      "eHXFuN0xy08"
+      "eHXFuN0xy08",
+      "PhIJKl_IIYc"
     ],
     "youtube_validated": false
   },
