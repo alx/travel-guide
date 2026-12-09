@@ -46141,14 +46141,15 @@
     ],
     "youtube_score": 1.74,
     "youtube_auto_validated": false,
-    "youtube_video_id": "q9b42LGwRqM",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-20",
     "youtube_rejected_ids": [
       "_5nN52n2LhA",
-      "iW3NGzslPik"
+      "iW3NGzslPik",
+      "q9b42LGwRqM"
     ],
     "youtube_validated": false
   },
