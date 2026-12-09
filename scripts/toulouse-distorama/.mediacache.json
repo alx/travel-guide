@@ -43342,14 +43342,15 @@
     ],
     "youtube_score": 0.81,
     "youtube_auto_validated": false,
-    "youtube_video_id": "kddtHCTLGgs",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-19",
     "youtube_rejected_ids": [
       "iUCJhD_2zmA",
-      "JwCz1TaRSpQ"
+      "JwCz1TaRSpQ",
+      "kddtHCTLGgs"
     ],
     "youtube_validated": false
   },
