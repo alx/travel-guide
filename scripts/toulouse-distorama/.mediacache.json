@@ -47622,14 +47622,15 @@
     "youtube_validated_at": "2026-12-09"
   },
   "VÉRO DELACOMPTA (DJ set Trésoreries musicales) - 19h - Prix Libre)": {
-    "youtube_video_id": "7Alb0ndffT0",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "Ijr5tcSQHuE",
-      "jAGdH3RA1PQ"
+      "jAGdH3RA1PQ",
+      "7Alb0ndffT0"
     ],
     "youtube_validated": false
   },
