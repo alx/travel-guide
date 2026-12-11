@@ -22278,7 +22278,10 @@
     ],
     "youtube_score": 5.45,
     "youtube_auto_validated": false,
-    "event_date": "2026-12-29"
+    "event_date": "2026-12-19",
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-12-11"
   },
   "COMPAGNIE MUERTO COCO": {
     "youtube_video_id": "LWPGqhY8Y0E",
@@ -32916,7 +32919,7 @@
     "event_date": "2026-11-03"
   },
   "Pédales & Vandales #2 « Queervember » : RUM3UR": {
-    "youtube_video_id": "cDHI0UbvJvQ",
+    "youtube_video_id": "tWwPT1EZvno",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -35361,7 +35364,7 @@
     "event_date": "2026-11-06"
   },
   "KLUB2CŒUR": {
-    "youtube_video_id": "xyCKvyiHJWo",
+    "youtube_video_id": "Sshes8zoQyM",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43695,7 +43698,7 @@
     "youtube_validated": false
   },
   "Soutien à Autonomie : AESTAS": {
-    "youtube_video_id": "nNN8YbBsvJU",
+    "youtube_video_id": "ibmHNf6TA4s",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -43790,7 +43793,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Présentation du livre « Crever le silence »": {
-    "youtube_video_id": "K8Or_A6pf_E",
+    "youtube_video_id": "RzzvQbAstHQ",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -44070,7 +44073,7 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Tombola du Kiosk": {
-    "youtube_video_id": "oAlrq0Lrs9E",
+    "youtube_video_id": "ffARVX1LgAw",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47129,7 +47132,7 @@
     "event_date": "2026-12-09"
   },
   "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
-    "youtube_video_id": "",
+    "youtube_video_id": "HoQ-4QdoKOE",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47362,10 +47365,64 @@
         "id": "4-VM5GRc1xw",
         "title": "Roots Reggae (1977) [Unreleased Album] Zion Man - Rototom reggae Vibez | roots culture &amp; Sunsplash",
         "channel": "Babylon Has Fallen",
-        "views": 22458,
+        "views": 22462,
         "score": 0.54,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=4-VM5GRc1xw"
+      },
+      {
+        "id": "jHKlstC5aN8",
+        "title": "Israel Vibration – The Same Song (1978) #TheBeatOfJamaica",
+        "channel": "One Drop Collective ",
+        "views": 1252,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=jHKlstC5aN8"
+      },
+      {
+        "id": "SnmugeVcro8",
+        "title": "Peter Tosh 🇯🇲 OUT NOW. The Legalize It 50th Anniversary Gold Vinyl has arrived. Released in 1976!",
+        "channel": "Dubwise Costa Rica",
+        "views": 9568,
+        "score": 0.5,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SnmugeVcro8"
+      },
+      {
+        "id": "oDiCmtgtqTc",
+        "title": "Sly Dunbar (1949–2026) | Tribute to a Reggae Icon | R.I.P.",
+        "channel": "The Vinyl Digest",
+        "views": 2529,
+        "score": 0.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oDiCmtgtqTc"
+      },
+      {
+        "id": "wGuOE9mNBrY",
+        "title": "The Reggae Band That Took the World by Storm – Third World’s Untold Story! #thirdworld  #shorts",
+        "channel": "JAH ONYI ",
+        "views": 788,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wGuOE9mNBrY"
+      },
+      {
+        "id": "7MT91q2IGVI",
+        "title": "Steel Pulse “True Democracy” - Limited reissue of the legendary 1982 album - shop.law-records.com",
+        "channel": "LAW Records",
+        "views": 82053,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7MT91q2IGVI"
+      },
+      {
+        "id": "abLZGLj_Gl4",
+        "title": "🎶 The Skatalites: Kingston&#39;s Legendary Ska Band, 1964 🎶 | #Shorts",
+        "channel": "Cool & Deadly Reggae",
+        "views": 780,
+        "score": 0.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=abLZGLj_Gl4"
       },
       {
         "id": "WyIKccQRNhA",
@@ -47375,65 +47432,11 @@
         "score": 0.32,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=WyIKccQRNhA"
-      },
-      {
-        "id": "JU4KWCfa7xw",
-        "title": "ECHOES OF THE ROOTS [Unreleased 1979 Album] Roots Reggae | DUB | Rastafari | Lost Tapes",
-        "channel": "REGGAE ROOTS CLASSICA",
-        "views": 568,
-        "score": 0.34,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=JU4KWCfa7xw"
-      },
-      {
-        "id": "7r_-h_GVMvM",
-        "title": "Unboxing Vinyl - Flamin&#39; Groovies - Let It Rock: Live From The San Francisco Civic Center 1980",
-        "channel": "Liberation Hall",
-        "views": 363,
-        "score": 3.32,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=7r_-h_GVMvM"
-      },
-      {
-        "id": "TKD6MRxJCJs",
-        "title": "Queen Omega celebrates the first Pablo Moses live album !",
-        "channel": "Baco Music",
-        "views": 4695,
-        "score": 3.46,
-        "live": 1,
-        "url": "https://www.youtube.com/watch?v=TKD6MRxJCJs"
-      },
-      {
-        "id": "zhlX8yEiCqk",
-        "title": "Mighty Diamonds   -  Big Man #Shorts",
-        "channel": "DREAD JOHN",
-        "views": 150,
-        "score": 0.27,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=zhlX8yEiCqk"
-      },
-      {
-        "id": "ksmDI_ODsoY",
-        "title": "They Don&#39;t Know Jah - The Wailing Souls - From the 1982 Album - &#39;Greensleeves Sampler Vol. 1 #Shorts",
-        "channel": "Rock Of London - Classic Rock to Mod to Indie",
-        "views": 223,
-        "score": 0.29,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=ksmDI_ODsoY"
-      },
-      {
-        "id": "jHKlstC5aN8",
-        "title": "Israel Vibration – The Same Song (1978) #TheBeatOfJamaica",
-        "channel": "One Drop Collective ",
-        "views": 1243,
-        "score": 0.39,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=jHKlstC5aN8"
       }
     ],
-    "youtube_score": 3.46,
+    "youtube_score": 0.5,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
+    "youtube_video_id": "SnmugeVcro8",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47623,7 +47626,7 @@
     "youtube_validated_at": "2026-12-09"
   },
   "VÉRO DELACOMPTA (DJ set Trésoreries musicales) - 19h - Prix Libre)": {
-    "youtube_video_id": "",
+    "youtube_video_id": "sBBxnnIQ-Vk",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
@@ -47716,6 +47719,6 @@
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-29"
+    "event_date": "2026-12-19"
   }
 }
