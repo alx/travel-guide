@@ -45736,11 +45736,15 @@
     ],
     "youtube_score": 0.74,
     "youtube_auto_validated": false,
-    "youtube_video_id": "TRwvcKJHxhc",
+    "youtube_video_id": "",
     "bandcamp_url": "https://luisyrosa.bandcamp.com/community",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2087258053/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2026-12-24"
+    "event_date": "2026-12-24",
+    "youtube_rejected_ids": [
+      "TRwvcKJHxhc"
+    ],
+    "youtube_validated": false
   },
   "CHRISTOPHE CLÉBARD": {
     "youtube_candidates": [
