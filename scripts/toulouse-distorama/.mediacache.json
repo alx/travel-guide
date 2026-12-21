@@ -48058,10 +48058,14 @@
     ],
     "youtube_score": 0.99,
     "youtube_auto_validated": false,
-    "youtube_video_id": "Dpdj-UwC-Rk",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": false,
-    "event_date": "2026-12-28"
+    "event_date": "2026-12-28",
+    "youtube_rejected_ids": [
+      "Dpdj-UwC-Rk"
+    ],
+    "youtube_validated": false
   }
 }
