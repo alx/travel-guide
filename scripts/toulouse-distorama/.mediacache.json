@@ -49278,13 +49278,14 @@
     ],
     "youtube_score": 0.68,
     "youtube_auto_validated": false,
-    "youtube_video_id": "Uz9TrxQZP4k",
+    "youtube_video_id": "",
     "bandcamp_url": "https://sheherazaad.bandcamp.com/album/khudgarzi",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3425412579/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
     "event_date": "2027-01-10",
     "youtube_rejected_ids": [
-      "F0XnpVMMxSE"
+      "F0XnpVMMxSE",
+      "Uz9TrxQZP4k"
     ],
     "youtube_validated": false
   },
