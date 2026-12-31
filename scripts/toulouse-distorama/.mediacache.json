@@ -3117,10 +3117,87 @@
     "bandcamp_searched": false
   },
   "PRUNG": {
-    "youtube_video_id": "23rnAs9BHkk",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false
+    "youtube_video_id": "mSLZKPIQlPg",
+    "bandcamp_url": "https://toribio.bandcamp.com/album/eye-ms-prung",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=886940854/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "youtube_candidates": [
+      {
+        "id": "OkzbsK6cuow",
+        "title": "WEEKEND WAVES #track10 : DONGTSAY",
+        "channel": "Prung Station",
+        "views": 77097,
+        "score": 1.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OkzbsK6cuow"
+      },
+      {
+        "id": "5jTVNXDogdw",
+        "title": "Prung - Live at Little O&#39;Clock 09/02/26",
+        "channel": "Prung",
+        "views": 624,
+        "score": 5.35,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=5jTVNXDogdw"
+      },
+      {
+        "id": "mSLZKPIQlPg",
+        "title": "Prung - Sunshine",
+        "channel": "Prung",
+        "views": 1353,
+        "score": 5.39,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=mSLZKPIQlPg"
+      },
+      {
+        "id": "nBb4MV2VoWk",
+        "title": "Prong - Prong (2026) | Full Album",
+        "channel": "Rock And Metal Releases II",
+        "views": 8785,
+        "score": 0.49,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=nBb4MV2VoWk"
+      },
+      {
+        "id": "cC-qRizgTLs",
+        "title": "WEEKEND WAVES #track12 : JACK &amp; JHON",
+        "channel": "Prung Station",
+        "views": 20494,
+        "score": 1.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=cC-qRizgTLs"
+      },
+      {
+        "id": "o5vw78XRpNg",
+        "title": "PRUNING an APPLE TREE??? SUCKERS (water sprouts) ARE INDICATORS OF...",
+        "channel": "Stefan Sobkowiak - The Permaculture Orchard",
+        "views": 335554,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=o5vw78XRpNg"
+      },
+      {
+        "id": "6MkY7EhZIiI",
+        "title": "I&#39;m Sprung",
+        "channel": "T-Pain - Topic",
+        "views": 26311614,
+        "score": 0.93,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6MkY7EhZIiI"
+      },
+      {
+        "id": "0uOwJB1vTas",
+        "title": "POV: Solo lunch at a struggling restaurant update",
+        "channel": "AmericanTurk",
+        "views": 2005588,
+        "score": 0.79,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0uOwJB1vTas"
+      }
+    ],
+    "youtube_score": 5.39,
+    "youtube_auto_validated": false,
+    "event_date": "2027-01-29"
   },
   "DEADBANE": {
     "youtube_video_id": "0nVBMP11bpU",
@@ -4054,9 +4131,9 @@
   },
   "COUP DROIT": {
     "youtube_video_id": "v0oL_s154xg",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://coupdroit.bandcamp.com/track/shepherd",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=609691513/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_candidates": [
       {
         "id": "4J7wZ7NTIeU",
@@ -4241,13 +4318,14 @@
   },
   "TWO SEASONS": {
     "youtube_video_id": "",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://johnbutcher1.bandcamp.com/album/two-seasons",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1250371404/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_rejected_ids": [
       "IFLb3mGdoM4"
     ],
-    "youtube_validated": true
+    "youtube_validated": true,
+    "event_date": "2027-01-14"
   },
   "LAURA BOLT": {
     "youtube_video_id": "Vc2Bu7TJgEs",
@@ -4370,9 +4448,9 @@
   },
   "TOTO SADYK": {
     "youtube_video_id": "",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://suddrecords.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1583787740/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_rejected_ids": [
       "MCmJmaHiTIs"
     ],
@@ -4506,19 +4584,97 @@
   },
   "LARME INCENDIE": {
     "youtube_video_id": "",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://isocay.bandcamp.com/track/alarme-incendie",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3450325367/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_rejected_ids": [
       "ZUBtAulYrQM"
     ],
-    "youtube_validated": true
+    "youtube_validated": true,
+    "event_date": "2027-01-08"
   },
   "INDUSTRIAL MATERIAL": {
-    "youtube_video_id": "lcGNArUVIhI",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false
+    "youtube_video_id": "ACGtjnY7C4c",
+    "bandcamp_url": "https://6ejou.bandcamp.com/album/hard-industrial-material-sample-pack",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=97532832/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "youtube_candidates": [
+      {
+        "id": "w8qNJliQ8mQ",
+        "title": "Industrial Processes: From Raw Material to Industrial and Everyday Objects",
+        "channel": "JAES Company ",
+        "views": 3530,
+        "score": 0.44,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=w8qNJliQ8mQ"
+      },
+      {
+        "id": "5k4KyoOfrzU",
+        "title": "Industrial Processing: Worker Shoveling Fibrous Material into Industrial Hopper Silo",
+        "channel": "Unique Workers",
+        "views": 32376,
+        "score": 0.56,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=5k4KyoOfrzU"
+      },
+      {
+        "id": "rtuGpg5uxLc",
+        "title": "⚙️ Industrial Automated Gas Cylinder Filling Process #engineering #cnc  #cncsoftware #automobile",
+        "channel": "MachineEmpireUSA01",
+        "views": 1280,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rtuGpg5uxLc"
+      },
+      {
+        "id": "d7O5qZ-2aDI",
+        "title": "Industrial Material Processing! Continuous Flow of Red-Brown Granular Material from a Machine.",
+        "channel": "LifeFrame Studio",
+        "views": 2109,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=d7O5qZ-2aDI"
+      },
+      {
+        "id": "gJTw_mRxycU",
+        "title": "⚙️ Industrial Shredder Destroys a Car Radiator",
+        "channel": "Gear Shred",
+        "views": 16973,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=gJTw_mRxycU"
+      },
+      {
+        "id": "Nyh49e02Cqk",
+        "title": "From Raw Bamboo to Wood Chips – How It Works",
+        "channel": "HC Work",
+        "views": 17049,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Nyh49e02Cqk"
+      },
+      {
+        "id": "ksrSEcb-Zvk",
+        "title": "SMART MACHINE turns old tires into valuable resources! 🛞⚙️♻️ #craft #engineering #manufacturing",
+        "channel": "MLN video",
+        "views": 2465,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ksrSEcb-Zvk"
+      },
+      {
+        "id": "ACGtjnY7C4c",
+        "title": "Industrial Press Machine Processes Green Plant Material",
+        "channel": "Work Skill Tech",
+        "views": 83095,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ACGtjnY7C4c"
+      }
+    ],
+    "youtube_score": 0.61,
+    "youtube_auto_validated": false,
+    "event_date": "2027-01-08"
   },
   "VEMBERLAIN": {
     "youtube_video_id": "lOyt38ooO0I",
@@ -4931,10 +5087,11 @@
   },
   "BOURDY COLLECTIF": {
     "youtube_video_id": "sYa_lxp4a1Q",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
-    "youtube_validated": true
+    "bandcamp_url": "https://collectifthoz.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=868514705/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "youtube_validated": true,
+    "event_date": "2027-01-08"
   },
   "Les 3 ans du Bistrot : LAS BOMBAS": {
     "youtube_video_id": "2-qcTvsotYw",
@@ -5061,10 +5218,11 @@
     "youtube_auto_validated": false
   },
   "NAKED NUDES": {
-    "youtube_video_id": "MDlZson_R7o",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false
+    "youtube_video_id": "",
+    "bandcamp_url": "https://broetzmannleigh.bandcamp.com/album/naked-nudes",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1245983777/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-30"
   },
   "K.A.R.L.": {
     "youtube_video_id": "cSvXPQFZz1I",
@@ -5641,13 +5799,14 @@
   },
   "LAST NITE": {
     "youtube_video_id": "",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://dogparty.bandcamp.com/track/last-nite",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4008060159/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_rejected_ids": [
       "TOypSnKFHrE"
     ],
-    "youtube_validated": true
+    "youtube_validated": true,
+    "event_date": "2027-01-30"
   },
   "SHITTY SHED": {
     "youtube_video_id": "f3ZtyBwTSyU",
@@ -5658,9 +5817,9 @@
   },
   "ORGANES EN SOLDES": {
     "youtube_video_id": "ltV1sF6q4Z8",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://organesensoldes.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2304090464/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_candidates": [
       {
         "id": "OyWS4jYWKsg",
@@ -6083,10 +6242,87 @@
     "youtube_validated": true
   },
   "Blues au coin du zinc": {
-    "youtube_video_id": "DtH8ajkSaj4",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false
+    "youtube_video_id": "K0b6rS_2eJM",
+    "bandcamp_url": "https://djparental.bandcamp.com/album/trouble",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=469264401/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "youtube_candidates": [
+      {
+        "id": "2jpsH5snULE",
+        "title": "Blues au coin du zinc / Bistrot Ducoin  - JEFF ZIMA",
+        "channel": "La Blues Family",
+        "views": 25,
+        "score": 0.18,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2jpsH5snULE"
+      },
+      {
+        "id": "8JdzaYH-ZwQ",
+        "title": "Blues au coin du zinc / Bistrot Ducoin - Pierre Berger &amp; Guest",
+        "channel": "La Blues Family",
+        "views": 7,
+        "score": 0.11,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=8JdzaYH-ZwQ"
+      },
+      {
+        "id": "tJrcQ-3Lb2U",
+        "title": "Blues au coin du zinc / Bistrot Ducoin - Jeff ZIMA",
+        "channel": "La Blues Family",
+        "views": 25,
+        "score": 0.18,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=tJrcQ-3Lb2U"
+      },
+      {
+        "id": "wJEiIvBPfW0",
+        "title": "Blues au coin du zinc / Bistrot Ducoin - JEFF ZIMA",
+        "channel": "La Blues Family",
+        "views": 23,
+        "score": 0.17,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wJEiIvBPfW0"
+      },
+      {
+        "id": "Oz4meQ45LpI",
+        "title": "Blues au coin du zinc / Bistrot Ducoin - Jeff Zima",
+        "channel": "La Blues Family",
+        "views": 15,
+        "score": 0.15,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Oz4meQ45LpI"
+      },
+      {
+        "id": "JtBiol8T_hM",
+        "title": "Blues au coin du zinc / Bistrot Ducoin - Rémi Mouillerac",
+        "channel": "La Blues Family",
+        "views": 25,
+        "score": 0.18,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=JtBiol8T_hM"
+      },
+      {
+        "id": "K0b6rS_2eJM",
+        "title": "Blues Autour Du Zinc 2019 - Laura Cox Band",
+        "channel": "Le Blues Autour du Zinc",
+        "views": 907553,
+        "score": 0.74,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=K0b6rS_2eJM"
+      },
+      {
+        "id": "f642xqtLoPc",
+        "title": "Sir Nash ouverture du Blues du Zinc 18 mars 2015 à Beauvais",
+        "channel": "Annick lem",
+        "views": 566,
+        "score": 0.34,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=f642xqtLoPc"
+      }
+    ],
+    "youtube_score": 0.74,
+    "youtube_auto_validated": false,
+    "event_date": "2027-01-28"
   },
   "ZËRO": {
     "youtube_video_id": "DIPKDEzJVpc",
@@ -6893,13 +7129,14 @@
   },
   "MUDDY": {
     "youtube_video_id": "",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://muddy1.bandcamp.com/album/in-medias-res-2",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3858923452/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_rejected_ids": [
       "TaGaPGu7wdc"
     ],
-    "youtube_validated": true
+    "youtube_validated": true,
+    "event_date": "2027-01-08"
   },
   "BOUM DES PUSSYCAT MOLLES avec HELLISHA": {
     "youtube_video_id": "wgaUJxE-0-U",
@@ -7460,10 +7697,11 @@
   },
   "TODO MATCH": {
     "youtube_video_id": "U0majRzeSjA",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
-    "youtube_validated": true
+    "bandcamp_url": "https://todomatch.bandcamp.com/album/mom-was-right",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2772375248/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "youtube_validated": true,
+    "event_date": "2027-01-09"
   },
   "LITTLE HAVANA": {
     "youtube_video_id": "",
@@ -9572,9 +9810,9 @@
   },
   "MIXSOUP": {
     "youtube_video_id": "hiHCszjNM5I",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://58918012.bandcamp.com/album/soup",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1247063529/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_candidates": [
       {
         "id": "i7_XzKXQUQg",
@@ -10646,9 +10884,9 @@
   },
   "NO DRAMA": {
     "youtube_video_id": "vAh7jTAkCKc",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://nodrama.bandcamp.com/album/isolated-areas",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1946287123/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_candidates": [
       {
         "id": "vAh7jTAkCKc",
@@ -22199,9 +22437,9 @@
   },
   "LOUIE Z": {
     "youtube_video_id": "_tLw4k7SS58",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://cartonrecords.bandcamp.com/track/la-n-u-ft-louie-z",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=561807317/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "youtube_candidates": [
       {
         "id": "_tLw4k7SS58",
@@ -32919,10 +33157,10 @@
     "event_date": "2026-11-03"
   },
   "Pédales & Vandales #2 « Queervember » : RUM3UR": {
-    "youtube_video_id": "sWyqkZLCePQ",
+    "youtube_video_id": "KbIvF_t7X3Q",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-11-04",
     "youtube_rejected_ids": [
       "4f6_X-uHulk"
@@ -35189,7 +35427,7 @@
     "youtube_video_id": "al0t9YrUzlU",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-11-01",
     "youtube_rejected_ids": [
       "6Jt1zMuioAE",
@@ -35367,7 +35605,7 @@
     "youtube_video_id": "2TC0HB30ILs",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-11-06"
   },
   "TOULOUSE HARDCORE": {
@@ -37060,7 +37298,7 @@
     "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-11-22"
   },
   "MANSION'S CELLAR": {
@@ -37491,10 +37729,10 @@
     "youtube_validated_at": "2026-11-13"
   },
   "Lancement Artzine Le Barré": {
-    "youtube_video_id": "qXUbEiyqAZE",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "youtube_video_id": "RuqiWkDIIhk",
+    "bandcamp_url": "https://bandcamp.com/label-barbe",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1053434085/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-11-26",
     "youtube_rejected_ids": [
       "cPMyICKG-1s"
@@ -38723,7 +38961,7 @@
     "youtube_video_id": "ctEaFzOEN-o",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-11-20",
     "youtube_rejected_ids": [
       "OBPmJD85Slk"
@@ -40095,11 +40333,24 @@
     "event_date": "2026-11-21"
   },
   "Fanfares 100 % meufs et minorités de genre -> Dimanche Intense": {
-    "youtube_video_id": "Csjq1A2COJo",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
-    "event_date": "2026-11-21"
+    "youtube_video_id": "n9vLbPfbtmA",
+    "bandcamp_url": "https://bandcamp.com/snuffy14",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3390844364/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2026-11-21",
+    "youtube_candidates": [
+      {
+        "id": "n9vLbPfbtmA",
+        "title": "Lee Long Épisode 89 | STORYLIFE V7 WL",
+        "channel": "Mister Dwight",
+        "views": 70,
+        "score": 0.23,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=n9vLbPfbtmA"
+      }
+    ],
+    "youtube_score": 0.23,
+    "youtube_auto_validated": false
   },
   "JOAQUIN ORTEGA": {
     "youtube_candidates": [
@@ -41729,9 +41980,9 @@
     "youtube_score": 0.54,
     "youtube_auto_validated": false,
     "youtube_video_id": "K04K4CE7dbk",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://enyor.bandcamp.com/community",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1763352982/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-10",
     "youtube_rejected_ids": [
       "RE6e_CWmai0",
@@ -41818,9 +42069,9 @@
     "youtube_score": 0.8,
     "youtube_auto_validated": false,
     "youtube_video_id": "wSa4f9Iy7_4",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://musiclovers.bandcamp.com/album/masculine-feminine",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2341615298/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-10",
     "youtube_rejected_ids": [
       "272WZTu87YI"
@@ -41905,9 +42156,9 @@
     "youtube_score": 0.91,
     "youtube_auto_validated": false,
     "youtube_video_id": "j-EXFQsHKvA",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://courderecre.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2971769844/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-10",
     "youtube_rejected_ids": [
       "9hCF63u7Xv0"
@@ -42075,9 +42326,9 @@
     "youtube_score": 1.47,
     "youtube_auto_validated": false,
     "youtube_video_id": "vuBcxBssMEI",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://executivelegs.bandcamp.com/album/leg-it",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2456104945/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-11",
     "youtube_rejected_ids": [
       "9fFjIGu9wOI",
@@ -42500,9 +42751,9 @@
     "youtube_score": 0.78,
     "youtube_auto_validated": false,
     "youtube_video_id": "UalsVVpBacw",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://bandcamp.com/flyingmojitobros",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2233860126/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "4JkA68kceCw"
@@ -42755,7 +43006,7 @@
     "youtube_video_id": "efyVQ2qTiKg",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "jXg0U01jQVg",
@@ -42788,9 +43039,9 @@
     "youtube_score": 0.36,
     "youtube_auto_validated": false,
     "youtube_video_id": "SrCswbTxgzM",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://kentnielsen.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2928724936/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "gRkWlTPvRKM",
@@ -42884,10 +43135,10 @@
   },
   "Release party : MINITELLE XEROXE": {
     "youtube_video_id": "k3eKSURUvKg",
-    "bandcamp_url": "",
+    "bandcamp_url": "https://minitellexeroxe.bandcamp.com/",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
-    "event_date": "2026-12-16"
+    "bandcamp_searched": true,
+    "event_date": "2027-01-16"
   },
   "DJ sets : M!A": {
     "youtube_candidates": [
@@ -42967,9 +43218,9 @@
     "youtube_score": 3.79,
     "youtube_auto_validated": false,
     "youtube_video_id": "bFehguB4WFI",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://djm-1.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3809777825/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "eQ-OVsdK-hM",
@@ -43056,9 +43307,9 @@
     "youtube_score": 3.66,
     "youtube_auto_validated": false,
     "youtube_video_id": "GsMaoJQkTHs",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://evidencemusic.bandcamp.com/album/jirai",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=230982817/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "WzBW7Cd-5Bw",
@@ -43145,9 +43396,9 @@
     "youtube_score": 1.02,
     "youtube_auto_validated": false,
     "youtube_video_id": "eA0lHNZ1KCA",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://rosietucker.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4089419536/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "nL-zj7leEfA",
@@ -43234,9 +43485,9 @@
     "youtube_score": 0.87,
     "youtube_auto_validated": false,
     "youtube_video_id": "m3l9jljgX4g",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://monstart.bandcamp.com/album/siding-spring-vol-2",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=305545015/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-17",
     "youtube_rejected_ids": [
       "Y_ooaWy_-vk",
@@ -43322,9 +43573,9 @@
     "youtube_score": 0.71,
     "youtube_auto_validated": false,
     "youtube_video_id": "fU1cpCAOsRE",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://not-applicable.bandcamp.com/album/n-a-an-introduction-to-not-applicable-2",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3547159526/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-18",
     "youtube_rejected_ids": [
       "SZGSigx54UY",
@@ -43335,9 +43586,9 @@
   },
   "Antiform by NUL EN TEKNO PRODUCTION": {
     "youtube_video_id": "",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://teknolandproduction.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2607285145/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-19",
     "youtube_rejected_ids": [
       "xvtLy9KTyp4",
@@ -43686,9 +43937,9 @@
     "youtube_score": 0.78,
     "youtube_auto_validated": false,
     "youtube_video_id": "0iYSfavCYXM",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://officialramblingdanfrechette.bandcamp.com/album/lucky-day-demos-2004",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2083308847/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-03",
     "youtube_rejected_ids": [
       "RR_K0L7B7RM",
@@ -43701,7 +43952,7 @@
     "youtube_video_id": "YPp-2Sg1QD4",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-12-03",
     "youtube_candidates": [
       {
@@ -43858,9 +44109,9 @@
     "youtube_score": 1.85,
     "youtube_auto_validated": false,
     "youtube_video_id": "ZQ51WJybK2k",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://hide3.bandcamp.com/album/hell-is-here",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2918355547/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05",
     "youtube_rejected_ids": [
       "-qoVeoG8XuU",
@@ -43869,10 +44120,10 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Présentation du livre « Crever le silence »": {
-    "youtube_video_id": "RzzvQbAstHQ",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "youtube_video_id": "",
+    "bandcamp_url": "https://bandcamp.com/vers-du-silence",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2500287293/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-06",
     "youtube_rejected_ids": [
       "7wKyL5hqR1s",
@@ -43959,9 +44210,9 @@
     "youtube_score": 0.78,
     "youtube_auto_validated": false,
     "youtube_video_id": "hbAmJeT6ZjQ",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://cartonsonore.bandcamp.com/album/la-b-o-de-ton-go-ter",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=878998473/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-06",
     "youtube_rejected_ids": [
       "LUtFYvfq7UM",
@@ -44048,9 +44299,9 @@
     "youtube_score": 0.85,
     "youtube_auto_validated": false,
     "youtube_video_id": "P_xi42PwCPA",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://notquitereal.bandcamp.com/album/media-club-plus-friends-at-the-table-soundtrack",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2818896843/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-06",
     "youtube_rejected_ids": [
       "WG1r8lebeLo",
@@ -44137,9 +44388,9 @@
     "youtube_score": 0.74,
     "youtube_auto_validated": false,
     "youtube_video_id": "JCVXK8rdzDw",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://mrzebre.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2518652955/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-06",
     "youtube_rejected_ids": [
       "VjXdKzUCMTY",
@@ -44149,10 +44400,10 @@
     "youtube_validated": false
   },
   "Soutien aux éditions indés ! Tombola du Kiosk": {
-    "youtube_video_id": "9NmGDZMy3G0",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "youtube_video_id": "oAlrq0Lrs9E",
+    "bandcamp_url": "https://kiosk.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=37571020/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-07",
     "youtube_rejected_ids": [
       "aLc0dOp9rh0",
@@ -44239,9 +44490,9 @@
     "youtube_score": 0.68,
     "youtube_auto_validated": false,
     "youtube_video_id": "rOl3aQaezLo",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://thediscussion.bandcamp.com/music",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=447488521/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-07",
     "youtube_rejected_ids": [
       "kgi3XOjCJUk",
@@ -44328,9 +44579,9 @@
     "youtube_score": 0.86,
     "youtube_auto_validated": false,
     "youtube_video_id": "-nt_bLCNMOc",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://bandcamp.com/gamine",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=429070826/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-07",
     "youtube_rejected_ids": [
       "3EJW7m6lplY",
@@ -44503,9 +44754,9 @@
     "youtube_score": 0.81,
     "youtube_auto_validated": false,
     "youtube_video_id": "T0slAhvMLgw",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://bandcamp.com/lilithdarkweaver",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3973710756/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-10",
     "youtube_rejected_ids": [
       "4YQ8mgzXcxU",
@@ -44930,9 +45181,9 @@
     "youtube_score": 0.84,
     "youtube_auto_validated": false,
     "youtube_video_id": "g4JJ-jTT1K8",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://icarusarchives.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=870683623/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-13",
     "youtube_rejected_ids": [
       "kCDFM_A-s1c"
@@ -45017,9 +45268,9 @@
     "youtube_score": 4.77,
     "youtube_auto_validated": false,
     "youtube_video_id": "Bml4Hb2PPUE",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://trest-parish.bandcamp.com/album/ordalium-chambre-ardente",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1726107081/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-14",
     "youtube_rejected_ids": [
       "TX025rhlDTk",
@@ -45106,9 +45357,9 @@
     "youtube_score": 0.56,
     "youtube_auto_validated": false,
     "youtube_video_id": "bQOf2zNKAiw",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://bandcamp.com/EmbeddedPlayer/album=464095200/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=464095200/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-14",
     "youtube_rejected_ids": [
       "pMptjSaLQm0",
@@ -45536,9 +45787,9 @@
   },
   "Fondue Fest : DJ ZORRO DU CUL": {
     "youtube_video_id": "ObwSFhbJy1U",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://bandcamp.com/tedmond94",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3259718687/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-19",
     "youtube_candidates": [
       {
@@ -45813,9 +46064,9 @@
     "youtube_score": 0.74,
     "youtube_auto_validated": false,
     "youtube_video_id": "XM-Zreguejw",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://aperopunx.bandcamp.com/album/dragons-eels",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2457629692/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-24",
     "youtube_rejected_ids": [
       "TRwvcKJHxhc",
@@ -45985,9 +46236,9 @@
     "youtube_score": 1.52,
     "youtube_auto_validated": false,
     "youtube_video_id": "6Tmp6y1rxbA",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://penelopeisles.bandcamp.com/track/miss-moon",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=109394969/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05",
     "youtube_rejected_ids": [
       "ckmo77-jvjo",
@@ -46074,9 +46325,9 @@
     "youtube_score": 5.54,
     "youtube_auto_validated": false,
     "youtube_video_id": "YKOVOCOr8lU",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://esthesis.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2056667902/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-11",
     "youtube_validated": true,
     "youtube_validated_via": "discord-reaction",
@@ -46160,9 +46411,9 @@
     "youtube_score": 5.52,
     "youtube_auto_validated": false,
     "youtube_video_id": "_EDb1EN7iKQ",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://solventis.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=231663639/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-11",
     "youtube_validated": true,
     "youtube_validated_via": "discord-reaction",
@@ -46246,9 +46497,9 @@
     "youtube_score": 0.6,
     "youtube_auto_validated": false,
     "youtube_video_id": "Of0uYddTD4w",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://mascararocks.bandcamp.com/album/despite-the-sound-of-sirens",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4018325754/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12"
   },
   "THE DOGS": {
@@ -46329,9 +46580,9 @@
     "youtube_score": 3.58,
     "youtube_auto_validated": false,
     "youtube_video_id": "4vyulc_fWzQ",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://thedogspunk.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3377805241/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-20",
     "youtube_rejected_ids": [
       "_5nN52n2LhA",
@@ -46355,9 +46606,9 @@
     "youtube_score": 1.03,
     "youtube_auto_validated": false,
     "youtube_video_id": "d77gTBvX0K8",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://daily.bandcamp.com/features/ghetto-house-juke-album-guide",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3293625598/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-04"
   },
   "MONKEY LÉO": {
@@ -46438,9 +46689,9 @@
     "youtube_score": 0.96,
     "youtube_auto_validated": false,
     "youtube_video_id": "rl9FFZZnWWo",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://yurble.bandcamp.com/track/item-14-encore-leos-rebellion",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2297112656/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-04"
   },
   "ANTOINE MERMET": {
@@ -46521,9 +46772,9 @@
     "youtube_score": 5.37,
     "youtube_auto_validated": false,
     "youtube_video_id": "SXfkMpYQBRY",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://antoinemermet.bandcamp.com/album/bouche-amplifi-e",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3455967520/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "EDREDON SENSIBLE": {
@@ -46604,9 +46855,9 @@
     "youtube_score": 5.56,
     "youtube_auto_validated": false,
     "youtube_video_id": "wtgrgYNKtj8",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://edredonsensible.bandcamp.com/album/vloute-panth-re",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1351649206/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "LA GRANDE BEUVERIE, PIAK, BOURRASQUE": {
@@ -46626,7 +46877,7 @@
     "youtube_video_id": "LoGKHdbo_eA",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "LE POULET": {
@@ -46707,9 +46958,9 @@
     "youtube_score": 0.91,
     "youtube_auto_validated": false,
     "youtube_video_id": "5g_ggwstL58",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://wearemasomenos.bandcamp.com/album/le-poulet-ep",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1865642947/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "POU-WA": {
@@ -46790,9 +47041,9 @@
     "youtube_score": 0.76,
     "youtube_auto_validated": false,
     "youtube_video_id": "uv-AgRcWzp8",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://tidytrax.bandcamp.com/track/gimmy-pouwa",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=922657736/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "RUBY MY DEAR": {
@@ -46874,9 +47125,9 @@
     "youtube_validated": true,
     "youtube_auto_validated": true,
     "youtube_video_id": "yLbhEQCeHj4",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://rubymydear.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2578177393/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "SEC": {
@@ -46958,9 +47209,9 @@
     "youtube_validated": true,
     "youtube_auto_validated": true,
     "youtube_video_id": "jJSqtmCjkI8",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://makeoutcityphl.bandcamp.com/track/1-sec",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3207479407/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "X-OR": {
@@ -47041,9 +47292,9 @@
     "youtube_score": 0.81,
     "youtube_auto_validated": false,
     "youtube_video_id": "-l3EGGfxIz0",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://x-or.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4180490928/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-05"
   },
   "AMELIA TABEI": {
@@ -47124,9 +47375,9 @@
     "youtube_score": 5.33,
     "youtube_auto_validated": false,
     "youtube_video_id": "Vn_BgmeAlME",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://ameliatabei.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=515809629/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-09"
   },
   "IGOR HUIT": {
@@ -47208,16 +47459,16 @@
     "youtube_validated": true,
     "youtube_auto_validated": true,
     "youtube_video_id": "rxCu1W5bBUE",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://zaneburkomusic.bandcamp.com/track/igors-theme-8-bit",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1196419423/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-09"
   },
   "MARTINA MOSCOU (duo DJs oldies & electro transborder) 18h - Gratuit": {
-    "youtube_video_id": "F_e_Da2q62A",
+    "youtube_video_id": "lcADWdyY_gg",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-12-19",
     "youtube_rejected_ids": [
       "eHXFuN0xy08",
@@ -47227,10 +47478,10 @@
     "youtube_validated": false
   },
   "EDIT -> ERREUR C'EST EN JANVIER !!!Release party : MINITELLE XEROXE": {
-    "youtube_video_id": "WCtXW6qdpD0",
-    "bandcamp_url": "",
+    "youtube_video_id": "s00Y81cbgRM",
+    "bandcamp_url": "https://fauverecords.bandcamp.com/album/ephemeral-edits-018",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-12-16"
   },
   "ABAB Party ->LE NEZ DANS LE RUISSEAU": {
@@ -47284,9 +47535,9 @@
     "youtube_score": 3.87,
     "youtube_auto_validated": false,
     "youtube_video_id": "NPuLDXbZkdM",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://bandcamp.com/EmbeddedPlayer/album=1838182030/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=none/transparent=true/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1838182030/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12"
   },
   "BULL$HIT": {
@@ -47367,9 +47618,9 @@
     "youtube_score": 1.2,
     "youtube_auto_validated": false,
     "youtube_video_id": "fF6XGWL_sqw",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://pln3tfl33kproducton.bandcamp.com/track/all-bull-hit-2",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3390025343/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12"
   },
   "QRËVEUH": {
@@ -47432,9 +47683,9 @@
     "youtube_score": 3.26,
     "youtube_auto_validated": false,
     "youtube_video_id": "FFq5odO8GTA",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://qreveuh.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=960798799/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "77lSmSy2WvY",
@@ -47520,9 +47771,9 @@
     "youtube_score": 0.5,
     "youtube_auto_validated": false,
     "youtube_video_id": "SnmugeVcro8",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://rototomrecords.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3640900989/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "7MT91q2IGVI",
@@ -47609,9 +47860,9 @@
     "youtube_score": 0.56,
     "youtube_auto_validated": false,
     "youtube_video_id": "wAk1-C1brrM",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://vaurien.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2021389946/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "6T_BkN1v75A",
@@ -47697,9 +47948,9 @@
     "youtube_score": 3.25,
     "youtube_auto_validated": false,
     "youtube_video_id": "YZtnpFPtihA",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://lilastarless.bandcamp.com/album/discipline-and-immortality-ep",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4074339943/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "PteaKC0K34A"
@@ -47709,10 +47960,10 @@
     "youtube_validated_at": "2026-12-09"
   },
   "VÉRO DELACOMPTA (DJ set Trésoreries musicales) - 19h - Prix Libre)": {
-    "youtube_video_id": "sBBxnnIQ-Vk",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_searched": true,
     "event_date": "2026-12-12",
     "youtube_rejected_ids": [
       "Ijr5tcSQHuE",
@@ -47799,9 +48050,9 @@
     "youtube_score": 1.53,
     "youtube_auto_validated": false,
     "youtube_video_id": "O8qDkM93fvc",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://thomsouyeuretlespetitsgregory.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=553998347/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-19",
     "youtube_validated": true,
     "youtube_validated_via": "discord-reaction",
@@ -47885,9 +48136,9 @@
     "youtube_score": 4.25,
     "youtube_auto_validated": false,
     "youtube_video_id": "A4MT9Al1NJk",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://climapstic.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3386639574/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-19",
     "youtube_validated": true,
     "youtube_validated_via": "discord-reaction",
@@ -47971,9 +48222,9 @@
     "youtube_score": 0.79,
     "youtube_auto_validated": false,
     "youtube_video_id": "n517uxpX1O0",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "bandcamp_url": "https://janvierlete.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2727053085/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-26",
     "youtube_rejected_ids": [
       "Dpdj-UwC-Rk",
@@ -47985,84 +48236,84 @@
   "Dernier jour pour nous donner vos dates de janvier": {
     "youtube_candidates": [
       {
-        "id": "r8jg7lI-W1E",
-        "title": "Défi de méditation · Jour 1 · Un pas à la fois, pas besoin d&#39;être bon | François Lemay",
-        "channel": "François Lemay",
-        "views": 12950,
-        "score": 0.51,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=r8jg7lI-W1E"
-      },
-      {
-        "id": "a0Ell_um7kw",
-        "title": "♌ LION JANVIER À JUIN 2027 : PLUS RIEN NE VOUS RETIENT !",
+        "id": "adS2nc6Ek6I",
+        "title": "♍ VIERGE — JANVIER, FÉVRIER ET MARS 2027",
         "channel": "Helena Coach Intuitive",
-        "views": 3761,
+        "views": 4303,
         "score": 0.45,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=a0Ell_um7kw"
+        "url": "https://www.youtube.com/watch?v=adS2nc6Ek6I"
       },
       {
-        "id": "ZGEfLR0a9iE",
-        "title": "HOROSCOPES 2027 ✨ Embarquement pour les 12 signes du zodiaque",
-        "channel": "La.Gitane.Sans.Filtre",
-        "views": 13090,
-        "score": 0.51,
-        "live": 0,
-        "url": "https://www.youtube.com/watch?v=ZGEfLR0a9iE"
-      },
-      {
-        "id": "sIDV4C97vUs",
-        "title": "La nouvelle vie de nos invités - Ça commence aujourd&#39;hui",
+        "id": "4-GAgcqK01U",
+        "title": "Le plus beau Noël de leur vie - Ça commence aujourd&#39;hui",
         "channel": "Ça commence aujourd'hui - France Télévisions",
-        "views": 60010,
-        "score": 0.6,
+        "views": 388,
+        "score": 0.32,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=sIDV4C97vUs"
+        "url": "https://www.youtube.com/watch?v=4-GAgcqK01U"
       },
       {
-        "id": "i7z1ujQEB-Q",
-        "title": "Affaires non élucidées : ces familles refusent d&#39;abandonner ! - Dans les yeux d&#39;Olivier",
-        "channel": "Dans les yeux d'Olivier - France Télévisions ",
-        "views": 18979,
-        "score": 0.53,
+        "id": "5yJDxvpVuF8",
+        "title": "🌟 LA FRANCE ENVAHIE… LA BRETAGNE SERA L’ÉGYPTE ! | Jean Stiegler",
+        "channel": "O CRUX AVE Media - Xavier Ayral & Monique T",
+        "views": 10240,
+        "score": 0.5,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=i7z1ujQEB-Q"
+        "url": "https://www.youtube.com/watch?v=5yJDxvpVuF8"
       },
       {
-        "id": "kjHEL85suDg",
-        "title": "Une sœur pour Noël - Ça commence aujourd&#39;hui",
-        "channel": "Ça commence aujourd'hui - France Télévisions",
-        "views": 18623,
-        "score": 0.53,
+        "id": "sf9W9ydHmDw",
+        "title": "♒ VERSEAU JANVIER 2027 : Le bonheur en partage ❤️ | Amour, Travail, Finances",
+        "channel": "Mondedusoleil by Cat'Zen",
+        "views": 47,
+        "score": 0.21,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=kjHEL85suDg"
+        "url": "https://www.youtube.com/watch?v=sf9W9ydHmDw"
       },
       {
-        "id": "icUwgxwQZHQ",
-        "title": "🦈 Nauctis : Upgrades des 4 decks Pré-Construits !",
-        "channel": "Mana Soup",
-        "views": 5077,
-        "score": 0.46,
+        "id": "Dpdj-UwC-Rk",
+        "title": "Les mois de l’année - Chanson éducative pour enfants #apprendre #comptines #parents #prof #berceuse",
+        "channel": "Kidi Fun",
+        "views": 83574949,
+        "score": 0.99,
         "live": 0,
-        "url": "https://www.youtube.com/watch?v=icUwgxwQZHQ"
+        "url": "https://www.youtube.com/watch?v=Dpdj-UwC-Rk"
+      },
+      {
+        "id": "eHIPO3WIgCU",
+        "title": "Ton cadeau d’anniversaire selon ton mois de naissance 🎁",
+        "channel": "Diassy",
+        "views": 263039,
+        "score": 0.68,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=eHIPO3WIgCU"
+      },
+      {
+        "id": "e4wlOOBIcgI",
+        "title": "Comment calculer la date d’ovulation,  cycle de 28 jours.  #conseilssante #menstruation #cycle",
+        "channel": "DrNevyl_Sante ",
+        "views": 227959,
+        "score": 0.67,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=e4wlOOBIcgI"
       },
       {
         "id": "J7xkxsDEDpg",
         "title": "calcul du cycle menstruel.voici un cycle menstruel déjà calculé pour toi",
         "channel": "Dr ADO",
-        "views": 100717,
+        "views": 102270,
         "score": 0.63,
         "live": 0,
         "url": "https://www.youtube.com/watch?v=J7xkxsDEDpg"
       }
     ],
-    "youtube_score": 0.63,
+    "youtube_score": 0.68,
     "youtube_auto_validated": false,
-    "youtube_video_id": "",
-    "bandcamp_url": "",
-    "bandcamp_embed_url": "",
-    "bandcamp_searched": false,
+    "youtube_video_id": "eHIPO3WIgCU",
+    "bandcamp_url": "https://janvier.bandcamp.com/album/lhiver-nest-jamais-fini-2",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1864506962/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
     "event_date": "2026-12-28",
     "youtube_rejected_ids": [
       "Dpdj-UwC-Rk",
@@ -48070,5 +48321,3907 @@
       "J7xkxsDEDpg"
     ],
     "youtube_validated": false
+  },
+  "WAX ME": {
+    "youtube_candidates": [
+      {
+        "id": "",
+        "title": "Wax Me",
+        "channel": "",
+        "views": 0,
+        "score": 0.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v="
+      },
+      {
+        "id": "ZTmyXh7A_kk",
+        "title": "Wax With Me 😯",
+        "channel": "Tress Wellness",
+        "views": 5435933,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ZTmyXh7A_kk"
+      },
+      {
+        "id": "XcVeJvzAlVs",
+        "title": "10/5 face wax with/ me using @tresswellness  #waxing #tresswellness #underarmwax #pcoswax #wax",
+        "channel": "Daquana White",
+        "views": 59561707,
+        "score": 0.97,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=XcVeJvzAlVs"
+      },
+      {
+        "id": "IPJa_tnWCLk",
+        "title": "Me",
+        "channel": "A-Wax - Topic",
+        "views": 104693,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=IPJa_tnWCLk"
+      },
+      {
+        "id": "uLsQkrlbt1A",
+        "title": "Love me a wax face mask 😊 #arab #middleeastern #arabgirl #hairy #wax",
+        "channel": "Zacry Sann",
+        "views": 4309059,
+        "score": 0.83,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uLsQkrlbt1A"
+      },
+      {
+        "id": "prBOKgV8gxE",
+        "title": "Underarm wax with/ me using @tresswellness 🫶🏾 #waxing #tresswellness #underarmwax #pcoswax #wax",
+        "channel": "Daquana White",
+        "views": 31118873,
+        "score": 0.94,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=prBOKgV8gxE"
+      },
+      {
+        "id": "zTuJJrv3KNY",
+        "title": "wax my armpits with me for the first time 😭💅🏼 #waxing #girls #trending",
+        "channel": "Kayla Ryan",
+        "views": 2683663,
+        "score": 0.8,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=zTuJJrv3KNY"
+      },
+      {
+        "id": "9MiSBQwsaVw",
+        "title": "WAX ME - Teaser",
+        "channel": "Wax Me",
+        "views": 3500,
+        "score": 5.44,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=9MiSBQwsaVw"
+      }
+    ],
+    "youtube_score": 5.44,
+    "youtube_validated": true,
+    "youtube_auto_validated": true,
+    "youtube_video_id": "9MiSBQwsaVw",
+    "bandcamp_url": "https://wakaan.bandcamp.com/track/hit-the-wax",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2575522125/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-07"
+  },
+  "ASTEL": {
+    "youtube_candidates": [
+      {
+        "id": "Bhma9CQPPPQ",
+        "title": "Elden Ring - Astel, Naturalborn of The Void Boss Fight (4K 60FPS)",
+        "channel": "Shirrako",
+        "views": 704832,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Bhma9CQPPPQ"
+      },
+      {
+        "id": "19WNca5pPWk",
+        "title": "GUIDE-TUTO ELDEN RING † Battre Astel le Rejeton du Vide facilement † FR",
+        "channel": "Playmoo",
+        "views": 87083,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=19WNca5pPWk"
+      },
+      {
+        "id": "i7sWI21ZSO8",
+        "title": "ASTEL D&#39;ELDEN RING dans la vraie vie ça serait un B*RDEL",
+        "channel": "LelvoBen",
+        "views": 20467,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=i7sWI21ZSO8"
+      },
+      {
+        "id": "a9As-uzvxGs",
+        "title": "The Returned Cursed Thing【Astel/Towa/Mimi/Hal/Noah/Lisa】【hololive JP/holostars JP/VSPO】【Eng/JP Sub】",
+        "channel": "Vtuber Universe",
+        "views": 30221,
+        "score": 0.56,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=a9As-uzvxGs"
+      },
+      {
+        "id": "SgoLFDPtxnE",
+        "title": "Astel Has a Secret Insta Kill Grab Attack💀 #eldenring #nightreign",
+        "channel": "Mr.VGaming",
+        "views": 639005,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SgoLFDPtxnE"
+      },
+      {
+        "id": "KvwO4j2Y1oU",
+        "title": "Elden Ring - How to Beat - Astel, Naturalborn of the Void BOSS",
+        "channel": "xHolmesWalkthroughsx7",
+        "views": 372407,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=KvwO4j2Y1oU"
+      },
+      {
+        "id": "3-1rfdEK5mc",
+        "title": "Astel does spicy flirt with Asumi and Ramuchi on LoL tournament to mixed results【Holostars EngSub】",
+        "channel": "Oboretai Writing ch.",
+        "views": 37902,
+        "score": 0.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=3-1rfdEK5mc"
+      },
+      {
+        "id": "PV20UhdS-lQ",
+        "title": "Astel&#39;s Randomness Makes Hinano Laugh Uncontrollable ǀ VSPO ǀ Holostars",
+        "channel": "ZoroZaki clip",
+        "views": 379260,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=PV20UhdS-lQ"
+      }
+    ],
+    "youtube_score": 0.73,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "",
+    "bandcamp_url": "https://biofieldrecords.bandcamp.com/album/astel-shards-biofield-002",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=690995353/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-08",
+    "youtube_rejected_ids": [
+      "Bhma9CQPPPQ"
+    ],
+    "youtube_validated": false
+  },
+  "GIFLE": {
+    "youtube_candidates": [
+      {
+        "id": "WbfwC6drnT8",
+        "title": "Vincent Bolloré giflé à son arrivée au tribunal",
+        "channel": "Le Parisien",
+        "views": 647459,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WbfwC6drnT8"
+      },
+      {
+        "id": "IBIAzfuJqz8",
+        "title": "Vincent Bolloré giflé : &quot;Rien de prémédité mais je ne regrette rien&quot;",
+        "channel": "RTL  ",
+        "views": 363326,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=IBIAzfuJqz8"
+      },
+      {
+        "id": "PFWie2iG8U0",
+        "title": "Gifle - Lei lo sa LIVE @EFW Crotone",
+        "channel": "Ramona Franco",
+        "views": 7652,
+        "score": 3.49,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=PFWie2iG8U0"
+      },
+      {
+        "id": "pszfbHr8gSQ",
+        "title": "Gifle - MALDITESTA Prod. Engine",
+        "channel": "Gifle Music",
+        "views": 40524,
+        "score": 1.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=pszfbHr8gSQ"
+      },
+      {
+        "id": "hGDrQh-Kd7g",
+        "title": "Bolloré giflé : 30 ans de rancune",
+        "channel": "MrDoudRocks",
+        "views": 384283,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hGDrQh-Kd7g"
+      },
+      {
+        "id": "LI1VQN_YqII",
+        "title": "Bolloré giflé lors de son procès pour corruption",
+        "channel": "Quotidien",
+        "views": 169320,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=LI1VQN_YqII"
+      },
+      {
+        "id": "-YWU_w9M1FU",
+        "title": "&quot;Je ne me suis pas levé le matin avec l’idée de gifler Bolloré&quot; : le témoignage de Michel Bosio",
+        "channel": "franceinfo",
+        "views": 332561,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-YWU_w9M1FU"
+      },
+      {
+        "id": "p6S0vumo_7Y",
+        "title": "Vincent Bolloré giflé avant son procès au tribunal",
+        "channel": "M6 Info",
+        "views": 523344,
+        "score": 0.71,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=p6S0vumo_7Y"
+      }
+    ],
+    "youtube_score": 3.49,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "PFWie2iG8U0",
+    "bandcamp_url": "https://elnegocito.bandcamp.com/track/gifle",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2607914975/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-08"
+  },
+  "LUENH": {
+    "youtube_candidates": [
+      {
+        "id": "ijR06w1CzzA",
+        "title": "Los perros - Lyric video",
+        "channel": "luènh",
+        "views": 38,
+        "score": 0.2,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ijR06w1CzzA"
+      },
+      {
+        "id": "qrP3JOkYIEM",
+        "title": "El mar. luènh ",
+        "channel": "luènh",
+        "views": 38,
+        "score": 0.2,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=qrP3JOkYIEM"
+      },
+      {
+        "id": "JCaftd6mi8o",
+        "title": "lum luenh🖤💛🧡",
+        "channel": "Luskem",
+        "views": 2536,
+        "score": 0.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=JCaftd6mi8o"
+      },
+      {
+        "id": "EazzaWom0t0",
+        "title": "[Season 21] Lum Luenh ANIMATIONS! [Dragon Adventures] ROBLOX",
+        "channel": "ShiraiTK",
+        "views": 4259,
+        "score": 0.45,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EazzaWom0t0"
+      },
+      {
+        "id": "g2v4aqozSeI",
+        "title": "i traded my lum luenh for this tsukuizan! #edit",
+        "channel": "Figure_shows",
+        "views": 358,
+        "score": 0.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=g2v4aqozSeI"
+      },
+      {
+        "id": "-i1qrXHRYXM",
+        "title": "✨Lum Luenh✨ [Season 21] in 40+ Themes! [Dragon Adventures] ROBLOX",
+        "channel": "ShiraiTK",
+        "views": 5052,
+        "score": 0.46,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-i1qrXHRYXM"
+      },
+      {
+        "id": "P2Belrf_hfQ",
+        "title": "lum luenh showcase ✨️ (dragon adventures 🐲)",
+        "channel": "Unknowner",
+        "views": 1011,
+        "score": 3.38,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=P2Belrf_hfQ"
+      },
+      {
+        "id": "Rnzje-EfncQ",
+        "title": "Season 21 Lum Luenh + Pride Event! | Dragon Adventures",
+        "channel": "Bingo",
+        "views": 268,
+        "score": 0.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Rnzje-EfncQ"
+      }
+    ],
+    "youtube_score": 3.38,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "P2Belrf_hfQ",
+    "bandcamp_url": "https://xarnege.bandcamp.com/album/musica-de-contrabanda",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2891979609/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-08"
+  },
+  "SHELLSHOCK": {
+    "youtube_candidates": [
+      {
+        "id": "BaACrT6Ydik",
+        "title": "Juicy J, Wiz Khalifa, Ty Dolla $ign - Shell Shocked feat Kill The Noise &amp; Madsonik (Official Video)",
+        "channel": "Atlantic Records",
+        "views": 234530424,
+        "score": 1.05,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=BaACrT6Ydik"
+      },
+      {
+        "id": "IWHbF5jGJY0",
+        "title": "The Effects of Shell Shock: WWI Nueroses | War Archives",
+        "channel": "War Archives",
+        "views": 7006532,
+        "score": 0.86,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=IWHbF5jGJY0"
+      },
+      {
+        "id": "YevmnzAJxbQ",
+        "title": "Roblox BANNED This Game Because... 😲",
+        "channel": "DomBlox",
+        "views": 1392395,
+        "score": 0.77,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=YevmnzAJxbQ"
+      },
+      {
+        "id": "IdQW9eXJ4yY",
+        "title": "New Order - Shellshock (Official Music Video) [HD Upgrade]",
+        "channel": "New Order",
+        "views": 914767,
+        "score": 0.75,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=IdQW9eXJ4yY"
+      },
+      {
+        "id": "EiwmfT_EykI",
+        "title": "The Brutal Terrifying Reality of WW1 Shell Shock ⚠️",
+        "channel": "Echoes of Empire",
+        "views": 392714,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EiwmfT_EykI"
+      },
+      {
+        "id": "5o2urZakZUw",
+        "title": "TMNT Shell Shocked | MUSIC VIDEO (Wiz Khalifa, Juicy J &amp; Ty Dolla $ign)",
+        "channel": "Hero Edits",
+        "views": 14193642,
+        "score": 0.89,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=5o2urZakZUw"
+      },
+      {
+        "id": "2pWZRJd4z8o",
+        "title": "Noisia - Shellshock (feat. Foreign Beggars) (Official Video)",
+        "channel": "UKF Drum & Bass",
+        "views": 6177984,
+        "score": 0.85,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2pWZRJd4z8o"
+      },
+      {
+        "id": "WJ4eu5VNwfw",
+        "title": "How Bending In The Avatar Universe Works",
+        "channel": "Shell Shock Technologies",
+        "views": 84041,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WJ4eu5VNwfw"
+      }
+    ],
+    "youtube_score": 1.05,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "BaACrT6Ydik",
+    "bandcamp_url": "https://rocknessbcc.bandcamp.com/album/shellshock-3",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1195500609/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-08"
+  },
+  "TOXINE": {
+    "youtube_candidates": [
+      {
+        "id": "IWsoxtdeaEE",
+        "title": "Toxine botulinique : la solution contre certaines maladies neurologiques",
+        "channel": "Europe 1",
+        "views": 14095,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=IWsoxtdeaEE"
+      },
+      {
+        "id": "-hr1vyfwi7k",
+        "title": "La toxine botulique pour traiter le bruxisme - Le Magazine de la santé",
+        "channel": "Allo Docteurs",
+        "views": 30042,
+        "score": 0.56,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-hr1vyfwi7k"
+      },
+      {
+        "id": "o5jWcSCrihI",
+        "title": "Injections de Botox (Toxine Botulique) Cannes : mécanisme d&#39;action",
+        "channel": "Dr. Victor MEDARD DE CHARDON",
+        "views": 16884,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=o5jWcSCrihI"
+      },
+      {
+        "id": "g7YNCqtZCu8",
+        "title": "La toxine botulique en neurologie",
+        "channel": "Hôpital de La Tour",
+        "views": 39785,
+        "score": 0.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=g7YNCqtZCu8"
+      },
+      {
+        "id": "NDxERfP2qlo",
+        "title": "Toxine botulique et vaginisme : quelle place en pathologie vaginale ? | Réponse du Pr François Haab",
+        "channel": "Pr François Haab",
+        "views": 537,
+        "score": 0.34,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=NDxERfP2qlo"
+      },
+      {
+        "id": "l-0dciDUymw",
+        "title": "Where Should I Get Botox? Here&#39;s a Guide To Different Tox Placements",
+        "channel": "Dr. Jennifer Levine",
+        "views": 482970,
+        "score": 0.71,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=l-0dciDUymw"
+      },
+      {
+        "id": "ywWGzfaRz44",
+        "title": "La toxine botulique, i.e. le Botox",
+        "channel": "Dr Christelle Santini Chirurgien Esthétique Paris",
+        "views": 7559,
+        "score": 0.48,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ywWGzfaRz44"
+      },
+      {
+        "id": "SkkF6OA89_o",
+        "title": "Ce que vous devez savoir après des injections de botox 💉",
+        "channel": "Docteur Emmanuel ELARD",
+        "views": 8805,
+        "score": 0.49,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SkkF6OA89_o"
+      }
+    ],
+    "youtube_score": 0.71,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "l-0dciDUymw",
+    "bandcamp_url": "https://t0rphy.bandcamp.com/album/toxine",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4119664316/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-08"
+  },
+  "Winger Fest : 6PHONÉS": {
+    "youtube_video_id": "I2cB0WOmYs4",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-08"
+  },
+  "BIG TIME": {
+    "youtube_candidates": [
+      {
+        "id": "",
+        "title": "BigTime",
+        "channel": "",
+        "views": 0,
+        "score": 0.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v="
+      },
+      {
+        "id": "o4_CP8mwu6s",
+        "title": "Fixing the Misfire in our Fake Toyota from China",
+        "channel": "BigTime",
+        "views": 762209,
+        "score": 0.74,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=o4_CP8mwu6s"
+      },
+      {
+        "id": "u5p6GdurpjU",
+        "title": "ODUMODUBLVCK FT. Wizkid – BIG TIME (OFFICIAL MUSIC VIDEO)",
+        "channel": "ODUMODUBLVCK",
+        "views": 5514379,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=u5p6GdurpjU"
+      },
+      {
+        "id": "oYcIj4sNsfY",
+        "title": "Building a Budget Shop Truck",
+        "channel": "BigTime",
+        "views": 1304609,
+        "score": 0.76,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oYcIj4sNsfY"
+      },
+      {
+        "id": "PBAl9cchQac",
+        "title": "Peter Gabriel - Big Time",
+        "channel": "Peter Gabriel",
+        "views": 17566629,
+        "score": 0.91,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=PBAl9cchQac"
+      },
+      {
+        "id": "TSNajxUCu5s",
+        "title": "Elhiwar BigTime S01 Episode 10 26-12-2026 Partie 03 | EMP1RE",
+        "channel": "Elhiwar Ettounsi",
+        "views": 308197,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=TSNajxUCu5s"
+      },
+      {
+        "id": "FcJhMjvimew",
+        "title": "Yvan Buravan   BigTime (Official Video)",
+        "channel": "YvanBuravan",
+        "views": 6002530,
+        "score": 0.85,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=FcJhMjvimew"
+      },
+      {
+        "id": "rAlUyaXuB9g",
+        "title": "Why It’s Almost IMPOSSIBLE to Finish this Race",
+        "channel": "BigTime",
+        "views": 1007951,
+        "score": 0.75,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rAlUyaXuB9g"
+      }
+    ],
+    "youtube_score": 0.91,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "PBAl9cchQac",
+    "bandcamp_url": "https://angelolsen.bandcamp.com/album/big-time",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2472315083/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-09"
+  },
+  "GEARGEIST COLLECTIF": {
+    "youtube_video_id": "MJz5hyQTbN4",
+    "bandcamp_url": "https://collectifmetieratisser.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1247079763/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-09"
+  },
+  "NICK HOLLOW": {
+    "youtube_candidates": [
+      {
+        "id": "LteSMj8zT6A",
+        "title": "nick hollow - migraine [Art&#39;Cade sessions #1]",
+        "channel": "nick hollow",
+        "views": 777,
+        "score": 5.36,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=LteSMj8zT6A"
+      },
+      {
+        "id": "PYNjLglV2q0",
+        "title": "Nick Hollow - roughwool&#39;s dormer (Full- length: 2023) Bitume Records",
+        "channel": "Black Metal Artists",
+        "views": 199,
+        "score": 0.29,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=PYNjLglV2q0"
+      },
+      {
+        "id": "KKec4acDcvE",
+        "title": "What Makes It Easy",
+        "channel": "Nick Hollow - Topic",
+        "views": 688,
+        "score": 1.35,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=KKec4acDcvE"
+      },
+      {
+        "id": "CtKtfUpqpdk",
+        "title": "[hums]",
+        "channel": "Nick Hollow - Topic",
+        "views": 21,
+        "score": 1.17,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=CtKtfUpqpdk"
+      },
+      {
+        "id": "Ye8bP3ykQaw",
+        "title": "NICK HOLLOW - roughwool&#39;s dormer [FULL EP - 2023]",
+        "channel": "Bitume Prods",
+        "views": 273,
+        "score": 0.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Ye8bP3ykQaw"
+      },
+      {
+        "id": "UlsEAyav6WQ",
+        "title": "nick hollow - attic (vidéo)",
+        "channel": "nick hollow",
+        "views": 567,
+        "score": 5.34,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=UlsEAyav6WQ"
+      },
+      {
+        "id": "lQT_2rjKcs8",
+        "title": "nick hollow - rough portrait (vidéo)",
+        "channel": "nick hollow",
+        "views": 257,
+        "score": 5.3,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=lQT_2rjKcs8"
+      },
+      {
+        "id": "B4tgelsp5bg",
+        "title": "May Fly (l’éphémère)",
+        "channel": "Nick Hollow - Topic",
+        "views": 3,
+        "score": 1.08,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=B4tgelsp5bg"
+      }
+    ],
+    "youtube_score": 5.36,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "LteSMj8zT6A",
+    "bandcamp_url": "https://nickhollow.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2412836008/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-09"
+  },
+  "Winger Fest : DONC": {
+    "youtube_candidates": [
+      {
+        "id": "pZW5iDnSrI4",
+        "title": "I Gave Every FM 27 Preset Its Best Formation",
+        "channel": "Last Plan Standing",
+        "views": 2094,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=pZW5iDnSrI4"
+      },
+      {
+        "id": "XB12KJaU5h4",
+        "title": "Winger interview @Download 2014 with TotalRock",
+        "channel": "TotalRock",
+        "views": 6302,
+        "score": 0.47,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=XB12KJaU5h4"
+      },
+      {
+        "id": "gkiddtYhb4Q",
+        "title": "Race to UCL...from the Championship",
+        "channel": "S2G",
+        "views": 1250120,
+        "score": 0.76,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=gkiddtYhb4Q"
+      },
+      {
+        "id": "D2MciA4YezI",
+        "title": "Đorđe Vukadinović: Vučić bi da „ubije“ Dačića! A Dodik mu radi o glavi!",
+        "channel": "SRBIN info - kanal Centar",
+        "views": 22378,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=D2MciA4YezI"
+      },
+      {
+        "id": "VN7qxdN1hDw",
+        "title": "❄️Winger Camping with My Dog &amp; Visiting Cats in a Cozy Truck Cabin | Wood Stove ASMR",
+        "channel": "[그리는연유]Drawing YeonYoo",
+        "views": 136537,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=VN7qxdN1hDw"
+      },
+      {
+        "id": "I_uo26PDOwA",
+        "title": "Why you don&#39;t see any evidence for God.",
+        "channel": "Mike Winger",
+        "views": 267232,
+        "score": 0.68,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=I_uo26PDOwA"
+      },
+      {
+        "id": "XgCY9Q4v1A0",
+        "title": "🤯 WINTER WONDERS SPECIAL OFFER &amp; DRAFT PLAYER PICK! ❄️ WIN OR SCAM? (122-124 OVR) | FC MOBILE 27",
+        "channel": "JonfQ",
+        "views": 102559,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=XgCY9Q4v1A0"
+      },
+      {
+        "id": "b1S-MFK37AM",
+        "title": "البرازيل من الداخل | كيف بنى المطاط دار أوبرا في قلب الأمازون؟",
+        "channel": "سادة العالم",
+        "views": 55,
+        "score": 0.22,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=b1S-MFK37AM"
+      }
+    ],
+    "youtube_score": 0.76,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "gkiddtYhb4Q",
+    "bandcamp_url": "https://daydreamingwinter.bandcamp.com/music",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2676751691/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-09"
+  },
+  "MELITINE": {
+    "youtube_candidates": [
+      {
+        "id": "JjOYKCNntO0",
+        "title": "Mélitine : Le venin d&#39;abeille qui tue le cancer en moins d&#39;une heure ? 🐝",
+        "channel": "Le Centre du Bien-Être",
+        "views": 4,
+        "score": 0.09,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=JjOYKCNntO0"
+      },
+      {
+        "id": "QXAtShJnS_M",
+        "title": "Melitine",
+        "channel": "Teta - Topic",
+        "views": 2002,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=QXAtShJnS_M"
+      },
+      {
+        "id": "ik_6RSpjWlk",
+        "title": "eddy et melitine",
+        "channel": "meliitine",
+        "views": 649,
+        "score": 0.35,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ik_6RSpjWlk"
+      },
+      {
+        "id": "ovoDroWNoAo",
+        "title": "Melitine Plus Gell",
+        "channel": "frederikml",
+        "views": 1107,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ovoDroWNoAo"
+      },
+      {
+        "id": "Kx2xLA1xKYs",
+        "title": "Melitine Plus Gel",
+        "channel": "Telestar Romania",
+        "views": 17383,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Kx2xLA1xKYs"
+      },
+      {
+        "id": "nj-tNSH6znI",
+        "title": "Melitine Plus Gel - PACHET PROMO: 3x Melitine Plus Gel + 1x Snail Gel Premium",
+        "channel": "Telestar Romania",
+        "views": 22889,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=nj-tNSH6znI"
+      },
+      {
+        "id": "PMZVgF_Bpkk",
+        "title": "GARINO Kévin - POULIOS-BUREL Mélitine, Final - Acrobatic, Rock &#39;n&#39; Roll-B class",
+        "channel": "rnrmovie",
+        "views": 1474,
+        "score": 0.4,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=PMZVgF_Bpkk"
+      },
+      {
+        "id": "YWTZzwMoTFU",
+        "title": "Your Skin&#39;s New Superpower. Combining bee venom melittin peptide. #beevenom #bee #serum #beevenom",
+        "channel": "Rodial Beauty",
+        "views": 270,
+        "score": 0.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=YWTZzwMoTFU"
+      }
+    ],
+    "youtube_score": 0.54,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "nj-tNSH6znI",
+    "bandcamp_url": "https://bandcamp.com/MelitaJay",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2804828422/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-10"
+  },
+  "SITAM": {
+    "youtube_candidates": [
+      {
+        "id": "Uz9TrxQZP4k",
+        "title": "Sitam /Part 52 / Kashmiri Drama",
+        "channel": "Kashmiri Back Benchers",
+        "views": 189788,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Uz9TrxQZP4k"
+      },
+      {
+        "id": "rYPsMX414BA",
+        "title": "Sitam / Part 51 / Kashmiri Drama",
+        "channel": "Kashmiri Back Benchers",
+        "views": 331409,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rYPsMX414BA"
+      },
+      {
+        "id": "H6R7g-HnDRM",
+        "title": "SITAM 😭💔 | Last Episode | Kashmiri Drama | Final Episode",
+        "channel": "Kashmiri bakbak",
+        "views": 104397,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=H6R7g-HnDRM"
+      },
+      {
+        "id": "KMl-zsWvoBA",
+        "title": "SITAM | Tu Mila Bhi Toh Bichhadne Ke Liye | Deep Urdu Rap | Heartbreak Song | MC GULKAAK",
+        "channel": "MC GULKAAK",
+        "views": 8280,
+        "score": 0.49,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=KMl-zsWvoBA"
+      },
+      {
+        "id": "pIKIWZWbBHY",
+        "title": "Sitam / Part 50 / Kashmiri Drama ",
+        "channel": "Kashmiri Back Benchers",
+        "views": 396542,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=pIKIWZWbBHY"
+      },
+      {
+        "id": "F0XnpVMMxSE",
+        "title": "Sitam ~ The Sweet Torment Of True Love For Arijit Fans ~ Yuvrith Music",
+        "channel": "Yuvrith Music",
+        "views": 1963099,
+        "score": 0.79,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=F0XnpVMMxSE"
+      },
+      {
+        "id": "k5jMUWXyTxY",
+        "title": "Sitam | Sajad Bashir | Shahid Vaakhs | Official Video | Kashmiri song 2026",
+        "channel": "Sajad Bashir",
+        "views": 25164,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=k5jMUWXyTxY"
+      },
+      {
+        "id": "ELFAkNZO6nY",
+        "title": "Sitam",
+        "channel": "ZEUS - Topic",
+        "views": 21371,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ELFAkNZO6nY"
+      }
+    ],
+    "youtube_score": 0.79,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "F0XnpVMMxSE",
+    "bandcamp_url": "https://sitsushitech.bandcamp.com/music",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3106438191/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-10"
+  },
+  "Winger Fest : JEDAM": {
+    "youtube_candidates": [
+      {
+        "id": "D2MciA4YezI",
+        "title": "Đorđe Vukadinović: Vučić bi da „ubije“ Dačića! A Dodik mu radi o glavi!",
+        "channel": "SRBIN info - kanal Centar",
+        "views": 22378,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=D2MciA4YezI"
+      },
+      {
+        "id": "JDu2K8Heynk",
+        "title": "Yap Bu İşi! / Fm27 Manchester United Kariyeri #7 / FOOTBALL MANAGER 27 #Fm27 #Gaming ",
+        "channel": "Ebubekir Yoğurtcu",
+        "views": 157,
+        "score": 0.27,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=JDu2K8Heynk"
+      },
+      {
+        "id": "J2p6pATHyQU",
+        "title": "Barca winger Yamal Lamine &amp; Brazilian legend Ronaldinho met ahead of the 2026 World Cup.",
+        "channel": "Charles Bryson",
+        "views": 32961,
+        "score": 0.56,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=J2p6pATHyQU"
+      },
+      {
+        "id": "pZW5iDnSrI4",
+        "title": "I Gave Every FM 27 Preset Its Best Formation",
+        "channel": "Last Plan Standing",
+        "views": 2094,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=pZW5iDnSrI4"
+      },
+      {
+        "id": "3ooVcuj_dqI",
+        "title": "10 Minutes of Damian Penaud Making Defenders look STUPID",
+        "channel": "RugbyVerse",
+        "views": 63925,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=3ooVcuj_dqI"
+      },
+      {
+        "id": "f-bUVOJDqyI",
+        "title": "Fortnite’s Winterfest Cabin and what’s inside all the presents! #fortnite #fortnitebr #shorts",
+        "channel": "zeussfv",
+        "views": 42236,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=f-bUVOJDqyI"
+      },
+      {
+        "id": "DHbLmr-lCnw",
+        "title": "Vanessa Tells Joey &amp; Nicole That She Can Handle Heather on Beyond the Gates (Nov. 17, 2026)",
+        "channel": "Soapcaps",
+        "views": 361,
+        "score": 0.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=DHbLmr-lCnw"
+      },
+      {
+        "id": "tzrbrVP8k6c",
+        "title": "Luton Town Power Court Construction Update 21 December 2026",
+        "channel": "Wandering Northerner ",
+        "views": 13438,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=tzrbrVP8k6c"
+      }
+    ],
+    "youtube_score": 0.6,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "3ooVcuj_dqI",
+    "bandcamp_url": "https://winterwonderbandfolk.bandcamp.com/album/joy-illimited",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=913252562/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-10"
+  },
+  "ABOVE THE TREE": {
+    "youtube_candidates": [
+      {
+        "id": "UGhjpQkB-Sk",
+        "title": "Endless Dive - Above the trees | Attic Live Session",
+        "channel": "Attic Live Sessions",
+        "views": 469815,
+        "score": 3.71,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=UGhjpQkB-Sk"
+      },
+      {
+        "id": "PqtbJ-5jTeM",
+        "title": "Above the Tree (live @Freakout, Bologna)",
+        "channel": "Vittorio Marchetti",
+        "views": 113,
+        "score": 3.26,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=PqtbJ-5jTeM"
+      },
+      {
+        "id": "igbdaEnx3y0",
+        "title": "ABOVE the TREE &amp; E-side - ON THE ROAD - &quot;Wild&quot;",
+        "channel": "LOCOMOTIVRECORDS",
+        "views": 23669,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=igbdaEnx3y0"
+      },
+      {
+        "id": "DgTW11yUeJQ",
+        "title": "Above The Tree - Rituale Per Arrivare Presto alla Fine",
+        "channel": "Rosie Windie",
+        "views": 1184,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=DgTW11yUeJQ"
+      },
+      {
+        "id": "4CQHL8-ulLk",
+        "title": "Above The Tree, full set live Barcelona 13-05-2018, Kasal Jove de Roquetes ojala este mi bici",
+        "channel": "El Arranzio",
+        "views": 163,
+        "score": 3.28,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=4CQHL8-ulLk"
+      },
+      {
+        "id": "gS-azulR1X8",
+        "title": "Riding Bikes ABOVE the Forest w/ Erik Fedko",
+        "channel": "Red Bull Bike",
+        "views": 1726175,
+        "score": 0.78,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=gS-azulR1X8"
+      },
+      {
+        "id": "hG-qrigk7hI",
+        "title": "Above The Tree - News From The End @ Au Bon Accueil",
+        "channel": "withamessyhead",
+        "views": 427,
+        "score": 0.33,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hG-qrigk7hI"
+      },
+      {
+        "id": "GCiqud6PszU",
+        "title": "Above The Tree Line",
+        "channel": "Matthew Morrow - Topic",
+        "views": 10,
+        "score": 0.13,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=GCiqud6PszU"
+      }
+    ],
+    "youtube_score": 3.71,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "UGhjpQkB-Sk",
+    "bandcamp_url": "https://abovethetree1.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=88288799/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-11"
+  },
+  "FLIESSGEWÄSSER": {
+    "youtube_candidates": [
+      {
+        "id": "K5mupflaclY",
+        "title": "Bach, Kanal, Fluß oder Strom? Fließgewässer richtig einordnen",
+        "channel": "DerUnterschied!?",
+        "views": 14622,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=K5mupflaclY"
+      },
+      {
+        "id": "jLUqlnpWVc0",
+        "title": "Trailer - Ökosystem Fließgewässer I - Biologie - Schulfilm",
+        "channel": "GIDA - Filme und Software für Schulen",
+        "views": 57706,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=jLUqlnpWVc0"
+      },
+      {
+        "id": "6APe4_kcS1o",
+        "title": "Lebensraum Fliessgewässer",
+        "channel": "Eawag - aquatic research",
+        "views": 850,
+        "score": 0.37,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6APe4_kcS1o"
+      },
+      {
+        "id": "bPsIRhGji_I",
+        "title": "Fließgewässer 9: Die Fließformel von Gauckler",
+        "channel": "Andreas Malcherek",
+        "views": 2402,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=bPsIRhGji_I"
+      },
+      {
+        "id": "uDPqSfuQEDU",
+        "title": "Lebensraum Fließgewässer",
+        "channel": "Bielefeld erleben",
+        "views": 89,
+        "score": 0.24,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uDPqSfuQEDU"
+      },
+      {
+        "id": "H74M5FIRVs8",
+        "title": "Fliessgewässer",
+        "channel": "U H",
+        "views": 93,
+        "score": 0.25,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=H74M5FIRVs8"
+      },
+      {
+        "id": "5-0lXWJsPYI",
+        "title": "Realer Irrsinn: Trockenes Fließgewässer | extra 3 | NDR",
+        "channel": "extra 3",
+        "views": 1018990,
+        "score": 0.75,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=5-0lXWJsPYI"
+      },
+      {
+        "id": "EK3Tj5ZZSEo",
+        "title": "Biologische Selbstreinigung von Fließgewässern",
+        "channel": "wfw-Film",
+        "views": 2162,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EK3Tj5ZZSEo"
+      }
+    ],
+    "youtube_score": 0.75,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "5-0lXWJsPYI",
+    "bandcamp_url": "https://fliessgewaesser.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2141194684/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-11"
+  },
+  "AKWILA": {
+    "youtube_candidates": [
+      {
+        "id": "X1ItQaQoIZI",
+        "title": "MINI ALBUM “MANTRA” - AVIWKILA (1 JAM) #MantraUang #MantraBahagia #MantraJiwa #MantraCinta",
+        "channel": "Aviwkila",
+        "views": 1729540,
+        "score": 0.78,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=X1ItQaQoIZI"
+      },
+      {
+        "id": "h1w2ISbqDHA",
+        "title": "Mantra Uang - Aviwkila (Official Music Video) | Lagu Afirmasi Pertama di Indonesia",
+        "channel": "Aviwkila",
+        "views": 7953434,
+        "score": 0.86,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=h1w2ISbqDHA"
+      },
+      {
+        "id": "vRW6njhS4_0",
+        "title": "I AM RICH - AVIWKILA (Official Lyric Video) | Lagu Afirmasi | Affirmation Song",
+        "channel": "Aviwkila",
+        "views": 1980717,
+        "score": 0.79,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=vRW6njhS4_0"
+      },
+      {
+        "id": "MNWQrwSKt2U",
+        "title": "Mantra Pulih - Aviwkila (Official Lyric Video)",
+        "channel": "Aviwkila",
+        "views": 754324,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=MNWQrwSKt2U"
+      },
+      {
+        "id": "L8tDv4MhlvE",
+        "title": "Kumpulan Lagu Afirmasi Aviwkila || Spesial Lirik",
+        "channel": "Dunia Musik",
+        "views": 522002,
+        "score": 0.71,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=L8tDv4MhlvE"
+      },
+      {
+        "id": "x80B-uyi5Mo",
+        "title": "Melayani Tanpa Harus Terkenal 🌟 - Akwila dan Priskila",
+        "channel": "Neokefir_Animasi",
+        "views": 1351,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=x80B-uyi5Mo"
+      },
+      {
+        "id": "0burp467h-M",
+        "title": "Sejarah Pertemuan Akwila-Priskila dengan Paulus #paulus #natal #reformedinjili",
+        "channel": "GRII Bandung",
+        "views": 1478,
+        "score": 0.4,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0burp467h-M"
+      },
+      {
+        "id": "bYhl7H_3Gb0",
+        "title": "PRISKILA DAN AKWILA MEMPERTARUHKAN LEHERNYA (Roma 16:3-4)",
+        "channel": "RuMus Kehidupan",
+        "views": 685,
+        "score": 0.35,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=bYhl7H_3Gb0"
+      }
+    ],
+    "youtube_score": 0.86,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "h1w2ISbqDHA",
+    "bandcamp_url": "https://allt.bandcamp.com/track/aquila-3",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3246402461/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-15"
+  },
+  "Ail n' High #4 : SELECTA KING ZOÏS AND FRIENDS": {
+    "youtube_video_id": "Yokf_eVpgSQ",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-15"
+  },
+  "FRONT MASCHINE": {
+    "youtube_candidates": [
+      {
+        "id": "-FchPlaxcJw",
+        "title": "Goitzsche Front - Was bleibt feat. Maschine (Offizielles Video)",
+        "channel": "Goitzsche Front",
+        "views": 2255151,
+        "score": 0.79,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-FchPlaxcJw"
+      },
+      {
+        "id": "oCpVxhMfDio",
+        "title": "Jahresabschlusskonzert GOITZSCHE FRONT mit MASCHINE - Was bleibt...",
+        "channel": "DIE UNKOMPLIZIERTEN - Die Band",
+        "views": 39435,
+        "score": 0.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oCpVxhMfDio"
+      },
+      {
+        "id": "tZOyrfFsUNM",
+        "title": "Goitzsche Front feat. Maschine - Unboxing OSTGOLD",
+        "channel": "Goitzsche Front",
+        "views": 11407,
+        "score": 0.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=tZOyrfFsUNM"
+      },
+      {
+        "id": "yIIhKc2AHJM",
+        "title": "Der Osten rockt - GOITZSCHE FRONT und Dieter MASCHINE Birr",
+        "channel": "Rosi Fant",
+        "views": 1782,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=yIIhKc2AHJM"
+      },
+      {
+        "id": "6v4nrRVySj0",
+        "title": "✅ The PERFECT Machine Shoulder Press!",
+        "channel": "Andrew Kwong (DeltaBolic)",
+        "views": 6045069,
+        "score": 0.85,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6v4nrRVySj0"
+      },
+      {
+        "id": "-DA3LrSl95c",
+        "title": "FAV - Beat Making on Maschine mk1 Ep.2",
+        "channel": "FAV FAVORYT",
+        "views": 857,
+        "score": 0.37,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-DA3LrSl95c"
+      },
+      {
+        "id": "Gkk-6q7Rq-s",
+        "title": "How to Perform the Machine Shoulder Press",
+        "channel": "Andrew Kwong (DeltaBolic)",
+        "views": 2247358,
+        "score": 0.79,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Gkk-6q7Rq-s"
+      },
+      {
+        "id": "a9vQ_hwIksU",
+        "title": "✅ The PERFECT Pec Dec Fly",
+        "channel": "Andrew Kwong (DeltaBolic)",
+        "views": 8755927,
+        "score": 0.87,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=a9vQ_hwIksU"
+      }
+    ],
+    "youtube_score": 0.87,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "a9vQ_hwIksU",
+    "bandcamp_url": "https://oraculorecords.bandcamp.com/album/frontmaschine-wrong-fate",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=567537879/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-15"
+  },
+  "INCENDIE": {
+    "youtube_candidates": [
+      {
+        "id": "CjNyoWtBkmU",
+        "title": "ILS ONT SURVÉCU AU MÊME INCENDIE ! Elle découvre l’infidélité de son mari à l’hôpital | Film complet",
+        "channel": "Passion & Destin",
+        "views": 12639,
+        "score": 0.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=CjNyoWtBkmU"
+      },
+      {
+        "id": "mh353p3mM-o",
+        "title": "Incendie de Crans-Montana : ce qui s’est vraiment passé en 92 secondes, le 1er janvier 2026",
+        "channel": "Le Dauphiné Libéré",
+        "views": 9691,
+        "score": 0.5,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=mh353p3mM-o"
+      },
+      {
+        "id": "15lmrj7nl0g",
+        "title": "Comment marche un SSI ? L&#39;alarme incendie en 3D, et un client qui se trahit",
+        "channel": "Detecto FR",
+        "views": 1427,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=15lmrj7nl0g"
+      },
+      {
+        "id": "cDYg9Sy5gZM",
+        "title": "Allumer un feu pour maîtriser un incendie ?!",
+        "channel": "Numerama",
+        "views": 135051,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=cDYg9Sy5gZM"
+      },
+      {
+        "id": "VUqKARHCJIo",
+        "title": "Incendie de BATTERIES au lithium : pourquoi c&#39;est un CAUCHEMAR pour les pompiers ?",
+        "channel": "Vincent Firelife",
+        "views": 424,
+        "score": 0.33,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=VUqKARHCJIo"
+      },
+      {
+        "id": "8ir8-tmr5Es",
+        "title": "Incendie de Crans-Montana, en Suisse : le témoignage d&#39;un survivant de 20 ans • FRANCE 24",
+        "channel": "FRANCE 24",
+        "views": 74536,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=8ir8-tmr5Es"
+      },
+      {
+        "id": "tZCImozyHFU",
+        "title": "INCENDIE dans le sud : piègé par le feu ! 😱",
+        "channel": "SPICA LIFE",
+        "views": 112432,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=tZCImozyHFU"
+      },
+      {
+        "id": "0_dgAiImOuE",
+        "title": "INCENDIE : il crée des ORAGES DE FEU ! 🔥(Pyrocumulonimbus)",
+        "channel": "Chloé Nabédian",
+        "views": 143430,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0_dgAiImOuE"
+      }
+    ],
+    "youtube_score": 0.64,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "cDYg9Sy5gZM",
+    "bandcamp_url": "https://aufnahmeundwiedergabe.bandcamp.com/album/one-cursed-dance",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2193034139/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-15"
+  },
+  "Vide dressing solidaire": {
+    "youtube_candidates": [
+      {
+        "id": "nh8OffYVGpk",
+        "title": "Vide-Dressing Solidaire",
+        "channel": "Videdressing .com",
+        "views": 958,
+        "score": 0.37,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=nh8OffYVGpk"
+      },
+      {
+        "id": "SoZnQzEiYmg",
+        "title": "Une idée à la minute France 2 : Présentation du Dressing Solidaire en ligne",
+        "channel": "Dressing solidaire en ligne",
+        "views": 92,
+        "score": 0.25,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SoZnQzEiYmg"
+      },
+      {
+        "id": "n6RJFdhQeZQ",
+        "title": "Vide dressing solidaire à l&#39;espace culturel  - 28 mars 2022",
+        "channel": "Rombas Télévision",
+        "views": 97,
+        "score": 0.25,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=n6RJFdhQeZQ"
+      },
+      {
+        "id": "K137k4sHL6o",
+        "title": "Dressing solidaire en ligne",
+        "channel": "Dressing solidaire en ligne",
+        "views": 958,
+        "score": 0.37,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=K137k4sHL6o"
+      },
+      {
+        "id": "ok1V8mTCsPI",
+        "title": "Mon 1er Vide Dressing Solidaire !",
+        "channel": "Dépêches Mode",
+        "views": 521,
+        "score": 0.34,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ok1V8mTCsPI"
+      },
+      {
+        "id": "muILEYz89jo",
+        "title": "Vide dressing solidaire : Interview de Dominique Desarthe",
+        "channel": "LMtv Sarthe",
+        "views": 16,
+        "score": 0.15,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=muILEYz89jo"
+      },
+      {
+        "id": "wdXp_EuIQAc",
+        "title": "À l&#39;approche des fêtes, la famille Fabre organise un vide dressing solidaire",
+        "channel": "Journal L'Indépendant",
+        "views": 643,
+        "score": 0.35,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wdXp_EuIQAc"
+      },
+      {
+        "id": "2YDToEMOApk",
+        "title": "Vide dressing solidaire",
+        "channel": "rooooooooobert",
+        "views": 38,
+        "score": 0.2,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2YDToEMOApk"
+      }
+    ],
+    "youtube_score": 0.37,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "nh8OffYVGpk",
+    "bandcamp_url": "https://adev.bandcamp.com/album/vestibulaire-solidaire",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1386240698/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-15"
+  },
+  "ENDOCARDITIS": {
+    "youtube_candidates": [
+      {
+        "id": "8YSfsHjTMx8",
+        "title": "Endocarditis Pathophysiology, signs and symptoms for nursing students   NCLEX review",
+        "channel": "SimpleNursing",
+        "views": 353692,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=8YSfsHjTMx8"
+      },
+      {
+        "id": "iaO8110iSzI",
+        "title": "Infective Endocarditis | Clinical Medicine",
+        "channel": "Ninja Nerd",
+        "views": 492308,
+        "score": 0.71,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=iaO8110iSzI"
+      },
+      {
+        "id": "d59tT6o3SIU",
+        "title": "Infective Endocarditis",
+        "channel": "Dirty Medicine",
+        "views": 55501,
+        "score": 0.59,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=d59tT6o3SIU"
+      },
+      {
+        "id": "SCwm5k8ULGk",
+        "title": "Infective Endocarditis, Animation",
+        "channel": "Alila Medical Media",
+        "views": 356704,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SCwm5k8ULGk"
+      },
+      {
+        "id": "7YekHr3U-Bg",
+        "title": "Infective Endocarditis (Acute vs Subacute) Treatment, Symptoms, Medicine Lecture USMLE/NCLEX",
+        "channel": "MedNerd - Dr. Waqas Fazal",
+        "views": 114453,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7YekHr3U-Bg"
+      },
+      {
+        "id": "10RaKBTTyeo",
+        "title": "Infective Endocarditis (With Duke Criteria &amp; Pathophysiology)",
+        "channel": "Rhesus Medicine",
+        "views": 336319,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=10RaKBTTyeo"
+      },
+      {
+        "id": "hdARaiFTojg",
+        "title": "Endocarditis: Clinical Nursing Care",
+        "channel": "Osmosis from Elsevier",
+        "views": 98842,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hdARaiFTojg"
+      },
+      {
+        "id": "lyiLcpxa2FU",
+        "title": "Infective Endocarditis | Cardiac Pathology | Cardiology🫀",
+        "channel": "Dr. Najeeb Lectures",
+        "views": 115339,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=lyiLcpxa2FU"
+      }
+    ],
+    "youtube_score": 0.71,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "iaO8110iSzI",
+    "bandcamp_url": "https://endocarditisgore.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=845862227/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-16"
+  },
+  "JACQUELINE": {
+    "youtube_candidates": [
+      {
+        "id": "UUmMwIj3yZ4",
+        "title": "Jacqueline",
+        "channel": "Franz Ferdinand - Topic",
+        "views": 1817255,
+        "score": 0.78,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=UUmMwIj3yZ4"
+      },
+      {
+        "id": "60Db8igcIxw",
+        "title": "stop hating on me guys 😖💔😣🥺🥺😖💔💔😣☹️☹️🥺🥺🙁💔💔😕😕💔😔😔💔💔😞😢😢😿😿",
+        "channel": "Jaqueline Aragon",
+        "views": 1360625,
+        "score": 0.77,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=60Db8igcIxw"
+      },
+      {
+        "id": "di0WX74eBLk",
+        "title": "On a joué à GTA VI avec Jacqueline, 82 ans",
+        "channel": "M6 Info",
+        "views": 161398,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=di0WX74eBLk"
+      },
+      {
+        "id": "uWan64dQXOw",
+        "title": "&quot;Dans GTA VI, je suis très bonne au tir&quot; (Jacqueline, 82 ans)",
+        "channel": "franceinfo",
+        "views": 61972,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uWan64dQXOw"
+      },
+      {
+        "id": "2dc_HhVIvNE",
+        "title": "Jaqueline",
+        "channel": "Oskid Productions - Topic",
+        "views": 436131,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2dc_HhVIvNE"
+      },
+      {
+        "id": "oxidw2HKhNg",
+        "title": "​@jaquelinearagonn  #friendship #fypシ #hater #jackie #love #viral",
+        "channel": "Jackie Hater ",
+        "views": 376338,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oxidw2HKhNg"
+      },
+      {
+        "id": "S-zfgPX7Stk",
+        "title": "On a joué à GTA VI avec Jacqueline, 82 ans",
+        "channel": "M6 Info",
+        "views": 148922,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=S-zfgPX7Stk"
+      },
+      {
+        "id": "iyWHv8x87R8",
+        "title": "Étrennes : ne donnez PLUS d&#39;argent à vos petits-enfants",
+        "channel": "Mamie Jacqueline - La vie tout seul",
+        "views": 11248,
+        "score": 1.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=iyWHv8x87R8"
+      }
+    ],
+    "youtube_score": 1.51,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "iyWHv8x87R8",
+    "bandcamp_url": "https://ducktails.bandcamp.com/track/jacqueline",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1907184271/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-16"
+  },
+  "LAST ONES": {
+    "youtube_candidates": [
+      {
+        "id": "hiAV2BQDYQw",
+        "title": "BIGBODYGANGWAY KOBE X BINOFALLOUT - LAST ONES (Official Video)",
+        "channel": "BIGBODYGANGWAY KOBE",
+        "views": 125236,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hiAV2BQDYQw"
+      },
+      {
+        "id": "IidhUqrVm20",
+        "title": "2pac - Last Ones Left",
+        "channel": "2pacdresnoop",
+        "views": 4854717,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=IidhUqrVm20"
+      },
+      {
+        "id": "HocE1DVxUgc",
+        "title": "BinoFallout Ft. BigBodyGangwayKobe - Last Ones Pt 2. ( Official Music Video )",
+        "channel": "BinoFallout",
+        "views": 169441,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=HocE1DVxUgc"
+      },
+      {
+        "id": "LHzWgTFwllg",
+        "title": "G Maneski - Last Ones (Feat. LouieBeenGucci) Shot by 🎥 @1Carterr ",
+        "channel": "Murdaa ManeSki",
+        "views": 50,
+        "score": 0.21,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=LHzWgTFwllg"
+      },
+      {
+        "id": "lQjZSBiNLPs",
+        "title": "LastOnesLeft",
+        "channel": "2Pac - Topic",
+        "views": 15137147,
+        "score": 0.9,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=lQjZSBiNLPs"
+      },
+      {
+        "id": "ggecZo7PTes",
+        "title": "Last ones",
+        "channel": "BIGBODYGANGWAY KOBE - Topic",
+        "views": 18423,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ggecZo7PTes"
+      },
+      {
+        "id": "O0Dg6t997zI",
+        "title": "Amaal - Last ones (Official Video)",
+        "channel": "Amaal Nuux",
+        "views": 186976,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=O0Dg6t997zI"
+      },
+      {
+        "id": "Jkp131TxZeg",
+        "title": "LAST ONES OUT",
+        "channel": "Sheltoh - Topic",
+        "views": 5753,
+        "score": 0.47,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Jkp131TxZeg"
+      }
+    ],
+    "youtube_score": 0.9,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "lQjZSBiNLPs",
+    "bandcamp_url": "https://therunawaywild.bandcamp.com/track/the-last-ones-left",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1007925086/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-16"
+  },
+  "PITIRYASIS": {
+    "youtube_candidates": [
+      {
+        "id": "TCJTqIwOB2A",
+        "title": "Pitiryasis - demo 2 (Goregrind/Gorenoise - France)",
+        "channel": "wizardofgore",
+        "views": 19,
+        "score": 0.16,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=TCJTqIwOB2A"
+      },
+      {
+        "id": "QsgTVfgoUnQ",
+        "title": "Bercak putih di pipi anak, tidak perlu panikk moms 😃",
+        "channel": "Dr. Beatrice Belinda",
+        "views": 75002,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=QsgTVfgoUnQ"
+      },
+      {
+        "id": "tAXjYMeqeG0",
+        "title": "Bercak Putih di Kulit Anak? Panu atau Bukan?",
+        "channel": "Tentang Anak",
+        "views": 66734,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=tAXjYMeqeG0"
+      },
+      {
+        "id": "Chs11IObbmc",
+        "title": "OBAT GATAL EKSIM SKABIES PANU KADAS KUDIS KURAP EXIM DERMATITIS PSORIASIS SARCOPTES 3  IN 1",
+        "channel": "klik shop",
+        "views": 66,
+        "score": 0.23,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Chs11IObbmc"
+      },
+      {
+        "id": "00VtYybecWg",
+        "title": "OBAT GATAL EKSIM KURAP EXIM PANU HERPES KUTU AIR JAMUR KULIT MELANOMA PSORIASIS SARCOPTES 3 IN 1",
+        "channel": "klik shop",
+        "views": 93,
+        "score": 0.25,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=00VtYybecWg"
+      }
+    ],
+    "youtube_score": 0.61,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "QsgTVfgoUnQ",
+    "bandcamp_url": "https://longdivisionfestival.bandcamp.com/track/for-christmas-i-got-pityriasis-rosea",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=232582506/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-16"
+  },
+  "PROTOCOLE SANITAIRE": {
+    "youtube_candidates": [
+      {
+        "id": "ofXBGzLsiHI",
+        "title": "Thermalisme et protocole sanitaire",
+        "channel": "Grands Thermes de Bagnères de Bigorre",
+        "views": 2149,
+        "score": 0.42,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ofXBGzLsiHI"
+      },
+      {
+        "id": "-IeoPL6NsS8",
+        "title": "Collège : quel protocole sanitaire ? - La Maison des parents #LMDP",
+        "channel": "La Maison des Maternelles - France Télévisions",
+        "views": 1161,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-IeoPL6NsS8"
+      },
+      {
+        "id": "OayHjDOvBg8",
+        "title": "Comment appliquer le protocole sanitaire en Ecole Dehors ? [S1 Ep.10]",
+        "channel": "Laura NICOLAS Ma Petite Forêt",
+        "views": 117,
+        "score": 0.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OayHjDOvBg8"
+      },
+      {
+        "id": "zSuyjTCm7hA",
+        "title": "Protocole sanitaire - Le traitement de l&#39;air à Préventica Lyon 2021",
+        "channel": "Préventica",
+        "views": 78,
+        "score": 0.24,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=zSuyjTCm7hA"
+      },
+      {
+        "id": "fNt9PbSoW7o",
+        "title": "Le protocole sanitaire à l&#39;école - Le Moment Meurice",
+        "channel": "France Inter",
+        "views": 241541,
+        "score": 0.67,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=fNt9PbSoW7o"
+      },
+      {
+        "id": "gSp6unCMDTk",
+        "title": "Ecole : quel protocole sanitaire en cas de Covid ?",
+        "channel": "CNEWS",
+        "views": 1219,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=gSp6unCMDTk"
+      },
+      {
+        "id": "rZiwDiDUSdw",
+        "title": "Covid-19 : vers un allègement du protocole sanitaire dans les écoles ?",
+        "channel": "RMC",
+        "views": 468,
+        "score": 0.33,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rZiwDiDUSdw"
+      },
+      {
+        "id": "_xm50pzuNmQ",
+        "title": "LES COULISSES DE L&#39;ÉCOLE : LE PROTOCOLE SANITAIRE DE LA RENTRÉE SCOLAIRE !",
+        "channel": "JEUX Révise !",
+        "views": 126,
+        "score": 0.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=_xm50pzuNmQ"
+      }
+    ],
+    "youtube_score": 0.67,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "fNt9PbSoW7o",
+    "bandcamp_url": "https://allianceprotocole.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4174441817/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-16"
+  },
+  "SYPHILIZATION": {
+    "youtube_candidates": [
+      {
+        "id": "9nPMmtmXvro",
+        "title": "Syphilization",
+        "channel": "Dali's Llama - Topic",
+        "views": 309,
+        "score": 0.31,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=9nPMmtmXvro"
+      },
+      {
+        "id": "ltMBdVOtA7g",
+        "title": "Total Seclusion - Syphilization (The Insanity of Being Sane) Incl. Lyrics",
+        "channel": "Total Seclusion",
+        "views": 176,
+        "score": 0.28,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ltMBdVOtA7g"
+      },
+      {
+        "id": "SOvn0XC6a-c",
+        "title": "What does syphilization mean",
+        "channel": "botcaster bot (B Bot)",
+        "views": 3,
+        "score": 0.08,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SOvn0XC6a-c"
+      },
+      {
+        "id": "vVMzblX8CYM",
+        "title": "Syphilization - Syphilization Song",
+        "channel": "Sakke Sexton",
+        "views": 167,
+        "score": 0.28,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=vVMzblX8CYM"
+      },
+      {
+        "id": "lbG5L0WtdJU",
+        "title": "Democrazy and Syphilization",
+        "channel": "Biipiigwan - Topic",
+        "views": 47,
+        "score": 0.21,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=lbG5L0WtdJU"
+      },
+      {
+        "id": "0QNCFqA-GD4",
+        "title": "ALOHA BURNS (Turku, Finland):  Syphilization (Demo 2014)",
+        "channel": "Mc Snitch",
+        "views": 18,
+        "score": 0.16,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0QNCFqA-GD4"
+      },
+      {
+        "id": "tc6nB3gqLfg",
+        "title": "Pikinos | Πίκινος - Western Syphilization music feat. Nassia Gofa",
+        "channel": "Nassia Gofa",
+        "views": 159,
+        "score": 0.28,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=tc6nB3gqLfg"
+      },
+      {
+        "id": "KDfwMGpYeOA",
+        "title": "How to Pronounce Syphilization",
+        "channel": "Pronunciation Guide",
+        "views": 5,
+        "score": 0.1,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=KDfwMGpYeOA"
+      }
+    ],
+    "youtube_score": 0.31,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "9nPMmtmXvro",
+    "bandcamp_url": "https://syphilisation.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1955532080/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-16"
+  },
+  "Voix": {
+    "youtube_candidates": [
+      {
+        "id": "k7AAJhSV7s4",
+        "title": "Elsa imite la voix de Michou avec un ballon 🤣",
+        "channel": "Le Chauffeur faucheur 🪓",
+        "views": 4381826,
+        "score": 0.83,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=k7AAJhSV7s4"
+      },
+      {
+        "id": "he2FVgTZEJg",
+        "title": "JESU ULANDENGELELA |  Official Music Video | VOIXT",
+        "channel": "VOIXT",
+        "views": 256477,
+        "score": 1.68,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=he2FVgTZEJg"
+      },
+      {
+        "id": "0RuaqopIrYc",
+        "title": "9 voix de Disney sur HAKUNA MATATA ??! #disney #imitations",
+        "channel": "Sarah Schwab",
+        "views": 6209961,
+        "score": 0.85,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0RuaqopIrYc"
+      },
+      {
+        "id": "h-Bi5mJ-OOk",
+        "title": "Voix",
+        "channel": "Gary Numan - Topic",
+        "views": 42881,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=h-Bi5mJ-OOk"
+      },
+      {
+        "id": "PGK7GJ1KgIo",
+        "title": "Des voix dans nos têtes - Vous m&#39;avez buté ma vie, épisode 1",
+        "channel": "France TV - ICI Auvergne-Rhône-Alpes",
+        "views": 74402,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=PGK7GJ1KgIo"
+      },
+      {
+        "id": "gdmujIq7uwc",
+        "title": "&quot;Splendide !&quot; La voix de The Mask, c&#39;est lui ! 🎙️ Emmanuel Curtil #TheMask #Shorts",
+        "channel": "AlloCiné - Interviews",
+        "views": 4314040,
+        "score": 0.83,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=gdmujIq7uwc"
+      },
+      {
+        "id": "j3oXU63VgEI",
+        "title": "MILLE RAISONS DE TE DIRE MERCI — SAINTE VOIX | Puissant chant de reconnaissance de fin d’année",
+        "channel": "Sainte Voix",
+        "views": 393,
+        "score": 1.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=j3oXU63VgEI"
+      },
+      {
+        "id": "wp29dzOEs7w",
+        "title": "BARACK LA VOIX D&#39;OR - CONTENT - FEAT @SkanayyyOfficiel ( Clip Officiel )",
+        "channel": "Barack La Voix D'or officiel ",
+        "views": 4319198,
+        "score": 1.83,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wp29dzOEs7w"
+      }
+    ],
+    "youtube_score": 1.83,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "wp29dzOEs7w",
+    "bandcamp_url": "https://aluktodolo.bandcamp.com/album/voix",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=942574353/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-19"
+  },
+  "voix": {
+    "youtube_candidates": [
+      {
+        "id": "PGK7GJ1KgIo",
+        "title": "Des voix dans nos têtes - Vous m&#39;avez buté ma vie, épisode 1",
+        "channel": "France TV - ICI Auvergne-Rhône-Alpes",
+        "views": 74402,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=PGK7GJ1KgIo"
+      },
+      {
+        "id": "WjzHY6cj-Cc",
+        "title": "Sophie chante &quot;Je voudrais un bonhomme de neige&quot; | The Voice Kids 2026 | Auditions à l&#39;aveugle",
+        "channel": "The Voice Kids France",
+        "views": 1241312,
+        "score": 0.76,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WjzHY6cj-Cc"
+      },
+      {
+        "id": "0hnPg1fb2Wg",
+        "title": "Dadju - Reine | Lisa |  The Voice Kids France 2019 | Blind Audition",
+        "channel": "The Voice Kids France",
+        "views": 18254738,
+        "score": 0.91,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0hnPg1fb2Wg"
+      },
+      {
+        "id": "suY8Dc8a3Jg",
+        "title": "Vous ne détestez pas votre voix (c’est pire)",
+        "channel": "Dis Cyril",
+        "views": 121409,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=suY8Dc8a3Jg"
+      },
+      {
+        "id": "ktycDdoqkYw",
+        "title": "Tayc et Ilyana - Le temps | The Voice Kids France 2023 | Finale",
+        "channel": "The Voice Kids France",
+        "views": 5284380,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ktycDdoqkYw"
+      },
+      {
+        "id": "k7AAJhSV7s4",
+        "title": "Elsa imite la voix de Michou avec un ballon 🤣",
+        "channel": "Le Chauffeur faucheur 🪓",
+        "views": 4381826,
+        "score": 0.83,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=k7AAJhSV7s4"
+      },
+      {
+        "id": "SjXpqoDihPk",
+        "title": "&quot;Le bleu lumière&quot; de Cerise Calixte | Mathilde | The Voice 2026 | Auditions à l&#39;aveugle",
+        "channel": "The Voice : la plus belle voix",
+        "views": 762357,
+        "score": 1.74,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=SjXpqoDihPk"
+      },
+      {
+        "id": "2gkIOziFLyg",
+        "title": "Lisandro et Gaspard - &quot; Est-ce que tu m&#39;aimes&quot; de Gims | The Voice Kids 2026 | Auditions à l&#39;aveugle",
+        "channel": "The Voice Kids France",
+        "views": 660535,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2gkIOziFLyg"
+      }
+    ],
+    "youtube_score": 1.74,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "SjXpqoDihPk",
+    "bandcamp_url": "https://aluktodolo.bandcamp.com/album/voix",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=942574353/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-19"
+  },
+  "PRAIRIE MEUH MEUH": {
+    "youtube_candidates": [
+      {
+        "id": "sm79hsfTm6g",
+        "title": "Mario Kart Wii - Prairie Meuh Meuh",
+        "channel": "MyYoshi102",
+        "views": 16872,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=sm79hsfTm6g"
+      },
+      {
+        "id": "mcZXP4HHUUw",
+        "title": "Prairie Meuh Meuh - &quot;Ghost Busters&quot; live au Petites Fugues",
+        "channel": "Prairie Meuh Meuh",
+        "views": 1223,
+        "score": 5.39,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=mcZXP4HHUUw"
+      },
+      {
+        "id": "2GkPNOqPY5U",
+        "title": "Emplacement des 5 PANNEAU ? dans la PRAIRIE MEUH MEUH | Mario Kart World",
+        "channel": "BORAMY",
+        "views": 3101,
+        "score": 0.44,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=2GkPNOqPY5U"
+      },
+      {
+        "id": "ViCHzPVtyNk",
+        "title": "Twats",
+        "channel": "Prairie Meuh Meuh - Topic",
+        "views": 779,
+        "score": 1.36,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ViCHzPVtyNk"
+      },
+      {
+        "id": "xR_Vtl-EpX0",
+        "title": "Wii - Prairie Meuh Meuh — Mario Kart 8 Deluxe (musique)",
+        "channel": "Mat 0802",
+        "views": 13143,
+        "score": 0.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xR_Vtl-EpX0"
+      },
+      {
+        "id": "RzMWZVTLfO4",
+        "title": "L&#39;évolution des Mario kart: Wii Prairie Meuh Meuh (2008-2025)",
+        "channel": "Lenoil",
+        "views": 137,
+        "score": 0.27,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=RzMWZVTLfO4"
+      },
+      {
+        "id": "e1LFbBri_6A",
+        "title": "Mario Kart World : les Panneaux ? de la course &quot;Prairie Meuh Meuh&quot;",
+        "channel": "Supersoluce",
+        "views": 63,
+        "score": 0.23,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=e1LFbBri_6A"
+      },
+      {
+        "id": "UkdUTEDz8yk",
+        "title": "🐮 Prairie Meuh Meuh: Mario Kart World [4K 60 FPS]",
+        "channel": "Testeur Exigeant",
+        "views": 128,
+        "score": 0.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=UkdUTEDz8yk"
+      }
+    ],
+    "youtube_score": 5.39,
+    "youtube_validated": true,
+    "youtube_auto_validated": true,
+    "youtube_video_id": "mcZXP4HHUUw",
+    "bandcamp_url": "https://meuh.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2742914441/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-21"
+  },
+  "HAPPY VALLEY BOYS": {
+    "youtube_candidates": [
+      {
+        "id": "EpONA9y_8Y8",
+        "title": "The Bailey Brothers &amp; The Happy Valley Boys - Take Me Back To Happy Valley (Official Audio)",
+        "channel": "Rounder Records",
+        "views": 163,
+        "score": 0.28,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EpONA9y_8Y8"
+      },
+      {
+        "id": "6M55OBxjjKo",
+        "title": "The Happy Valley Boys",
+        "channel": "Teresa Parkins",
+        "views": 1573,
+        "score": 0.4,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6M55OBxjjKo"
+      },
+      {
+        "id": "aiI6KiRUVdI",
+        "title": "Happy Valley Boys",
+        "channel": "Teresa Parkins",
+        "views": 893,
+        "score": 0.37,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=aiI6KiRUVdI"
+      },
+      {
+        "id": "Wi9-HU-zR9M",
+        "title": "Tianjin Happy Valley gets me excited! 😍 #happyvalley #npc #cosplay #chineseboy #boy #china",
+        "channel": "Annchi Rin",
+        "views": 60212,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Wi9-HU-zR9M"
+      },
+      {
+        "id": "WDx4n9UyA4A",
+        "title": "How Happy Valley&#39;s Ryan grew from a boy to a man | BBC",
+        "channel": "BBC",
+        "views": 155363,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WDx4n9UyA4A"
+      },
+      {
+        "id": "pXj0dfRbHyo",
+        "title": "Sarah Lancashire won a TV Bafta for her performance in Happy Valley. #HappyValley #Baftas #BBCNews",
+        "channel": "BBC News",
+        "views": 27213,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=pXj0dfRbHyo"
+      },
+      {
+        "id": "SYGUAkMNBHY",
+        "title": "Happy Valley’s Sarah Lancashire helped rewrite series finale says show&#39;s creator - BBC Newsnight",
+        "channel": "BBC News",
+        "views": 74740,
+        "score": 3.61,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=SYGUAkMNBHY"
+      },
+      {
+        "id": "6tAAKuZnI64",
+        "title": "Happy Valley stars Siobhan Finneran, James Norton and crew on the show&#39;s final series | BFI Q&amp;A",
+        "channel": "BFI",
+        "views": 213148,
+        "score": 3.67,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=6tAAKuZnI64"
+      }
+    ],
+    "youtube_score": 3.67,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "6tAAKuZnI64",
+    "bandcamp_url": "https://happyvalleyband.bandcamp.com/album/organvm-perceptvs",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2795831671/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-22"
+  },
+  "HASTE": {
+    "youtube_candidates": [
+      {
+        "id": "qZsNqKIs41Y",
+        "title": "HASTE: Broken Worlds - SUPER SPEED #hastebrokenworlds #haste #landfall  #runninggames",
+        "channel": "Arugo7",
+        "views": 180797,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=qZsNqKIs41Y"
+      },
+      {
+        "id": "rzYsQvlomz4",
+        "title": "Haste -『BREAKNECK』in Summer Festival",
+        "channel": "RTA in Japan",
+        "views": 12026,
+        "score": 0.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rzYsQvlomz4"
+      },
+      {
+        "id": "Wol9Ca1Narw",
+        "title": "They Made A Totally Accurate RUNNING Simulator (HASTE)",
+        "channel": "Blitz",
+        "views": 79910,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Wol9Ca1Narw"
+      },
+      {
+        "id": "atWSEK749Zg",
+        "title": "DMZ Beta Veteran Plays the Full Release for the First Time",
+        "channel": "Haste",
+        "views": 10716,
+        "score": 2.5,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=atWSEK749Zg"
+      },
+      {
+        "id": "R-hfAR1db2I",
+        "title": "This Team Shouldn&#39;t Be Allowed in DMZ...",
+        "channel": "Haste",
+        "views": 43862,
+        "score": 2.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=R-hfAR1db2I"
+      },
+      {
+        "id": "0mI1CB32XB4",
+        "title": "What If Haste Had a Voice Line. || Doors: The Archives",
+        "channel": "Psst",
+        "views": 174207,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0mI1CB32XB4"
+      },
+      {
+        "id": "93MYOOPRjVY",
+        "title": "HASTE is so fun &amp; cute omg",
+        "channel": "YuB",
+        "views": 51500,
+        "score": 0.59,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=93MYOOPRjVY"
+      },
+      {
+        "id": "J-qYwadDlf8",
+        "title": "Doors - New Haste Entity Jumpscare",
+        "channel": "TheWellRoundedPotato",
+        "views": 1277439,
+        "score": 0.76,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=J-qYwadDlf8"
+      }
+    ],
+    "youtube_score": 2.58,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "R-hfAR1db2I",
+    "bandcamp_url": "https://karlflodin.bandcamp.com/album/haste-original-soundtrack",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3197064698/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-22"
+  },
+  "JIMI DEWISH": {
+    "youtube_candidates": [
+      {
+        "id": "CJurYs12ay4",
+        "title": "Jimmy Carr on Holocaust &amp; Jehovah&#39;s Witnesses Joke | HIS DARK MATERIAL",
+        "channel": "Comedy Centre",
+        "views": 326925,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=CJurYs12ay4"
+      },
+      {
+        "id": "R-UskaJ08yM",
+        "title": "Jimmy Carr Crowd Work: American Heckler Gets a History Lesson",
+        "channel": "Jimmy Carr",
+        "views": 5244044,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=R-UskaJ08yM"
+      },
+      {
+        "id": "3IiICcSH8iY",
+        "title": "Funniest Joke I Ever Heard 1984 Jimmy Stewart",
+        "channel": "Awards Show Network",
+        "views": 15127404,
+        "score": 0.9,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=3IiICcSH8iY"
+      },
+      {
+        "id": "4Nmjr6qe3N4",
+        "title": "Dr. Dre Found Eminem&#39;s Tape In Jimmy Iovine&#39;s Garage 😳📼🔥",
+        "channel": "Marshall Law",
+        "views": 1360,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=4Nmjr6qe3N4"
+      },
+      {
+        "id": "fsMHFSQKNes",
+        "title": "Zoey Deutch Quizzes Jimmy on His Yiddish Vocabulary (Extended) | The Tonight Show",
+        "channel": "The Tonight Show Starring Jimmy Fallon",
+        "views": 395715,
+        "score": 3.7,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=fsMHFSQKNes"
+      },
+      {
+        "id": "XDTKzVNl2fA",
+        "title": "I&#39;m Jewish btw just thought I&#39;d mention again 🕎✡️🤣 | Gianmarco Soresi | Stand Up Comedy",
+        "channel": "Gianmarco Soresi",
+        "views": 5150918,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=XDTKzVNl2fA"
+      },
+      {
+        "id": "r_7Eao5Vkgk",
+        "title": "Jimmy Akin - Judaism, the True Israel, and the End Times",
+        "channel": "Catholic Answers Live",
+        "views": 59708,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=r_7Eao5Vkgk"
+      },
+      {
+        "id": "EURriesRel0",
+        "title": "JIMMY – Official Trailer",
+        "channel": "Burns & Co.",
+        "views": 5696867,
+        "score": 0.84,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EURriesRel0"
+      }
+    ],
+    "youtube_score": 3.7,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "fsMHFSQKNes",
+    "bandcamp_url": "https://ecoulsnd.bandcamp.com/album/dybde",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4156852604/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-22"
+  },
+  "REFLECKT": {
+    "youtube_candidates": [
+      {
+        "id": "c7s9eKDQn9c",
+        "title": "Reflekt Feat. Delline Bass - Need To Feel Loved (Adam K &amp; Soha Vocal Mix)",
+        "channel": "Altra Moda Music",
+        "views": 37503844,
+        "score": 0.95,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=c7s9eKDQn9c"
+      },
+      {
+        "id": "H6Sp0u7exPA",
+        "title": "Reflekt - Need To Feel Loved (Adam K &amp; Soha Edit) (Official Video)",
+        "channel": "Altra Moda Music",
+        "views": 52044023,
+        "score": 0.96,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=H6Sp0u7exPA"
+      },
+      {
+        "id": "sSicwfq9EjA",
+        "title": "Tiësto &amp; Reflekt ft Delline Bass - Need To Feel Loved (Official Video)",
+        "channel": "Altra Moda Music",
+        "views": 3572221,
+        "score": 0.82,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=sSicwfq9EjA"
+      },
+      {
+        "id": "DEuYCconQog",
+        "title": "Reflekt Featuring Delline Bass - Need To Feel Loved (Official Video)",
+        "channel": "Altra Moda Music",
+        "views": 3186354,
+        "score": 0.81,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=DEuYCconQog"
+      },
+      {
+        "id": "jyBQwqFAn6w",
+        "title": "The story behind &quot;Need To Feel Loved&quot; by Reflekt #shorts",
+        "channel": "muzikxpress",
+        "views": 2598,
+        "score": 0.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=jyBQwqFAn6w"
+      },
+      {
+        "id": "YhgZyYMXSWE",
+        "title": "Reflekt Feat. Delline Bass - Need To Feel Loved (12&quot; Club Mix)",
+        "channel": "Altra Moda Music",
+        "views": 408109,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=YhgZyYMXSWE"
+      },
+      {
+        "id": "AQhXdaY7owc",
+        "title": "Reflekt - &quot;Need To Feel Loved&quot;: The story behind the iconic sample #shorts",
+        "channel": "muzikxpress",
+        "views": 1197,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=AQhXdaY7owc"
+      },
+      {
+        "id": "ca0luTRj7H8",
+        "title": "Tiësto &amp; Reflekt ft. Delline Bass – Need To Feel Loved (Ableton Remake)",
+        "channel": "Faded Echo",
+        "views": 220,
+        "score": 0.29,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ca0luTRj7H8"
+      }
+    ],
+    "youtube_score": 0.96,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "H6Sp0u7exPA",
+    "bandcamp_url": "https://bockwurschtbude.bandcamp.com/album/back-to-the-roots",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2048980616/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-22"
+  },
+  "SPARTAK": {
+    "youtube_candidates": [
+      {
+        "id": "B2d7kkNCtmM",
+        "title": "🎄 УГРЮМ | Новогодний мини-фильм «Спартака»",
+        "channel": "FC Spartak Moscow",
+        "views": 33842,
+        "score": 1.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=B2d7kkNCtmM"
+      },
+      {
+        "id": "FOErfDqjEc8",
+        "title": "ЦСКА - СПАРТАК | Обзор матча Фонбет КХЛ сезон 2026/2027 | 29.12.2026 | МОСКОВСКОЕ ДЕРБИ",
+        "channel": "КХЛ",
+        "views": 55986,
+        "score": 0.59,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=FOErfDqjEc8"
+      },
+      {
+        "id": "wkgt2UaJzRw",
+        "title": "МакSим – Знаешь ли ты | Матч звезд «Спартака» | 11.09.2024",
+        "channel": "FC Spartak Moscow",
+        "views": 10320394,
+        "score": 1.88,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wkgt2UaJzRw"
+      },
+      {
+        "id": "ZtoACnBG1dE",
+        "title": "Spartak Arakelyan - Inchqan - Inchqan / Ինչքան - Ինչքան",
+        "channel": "Spartak Arakelyan (Spo)",
+        "views": 226324,
+        "score": 1.67,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ZtoACnBG1dE"
+      },
+      {
+        "id": "VGMtdkoocb4",
+        "title": "SPARTAK SU 🆚BEOGAD  3:0 /12. KOLO BANKA POŠTANSKA ŠTEDIONICA SUPERLIGE ZA ODBOJKAŠICE/",
+        "channel": "OSSRB Odbojkaški savez Srbije",
+        "views": 3933,
+        "score": 0.45,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=VGMtdkoocb4"
+      },
+      {
+        "id": "VrkW4leCd6Y",
+        "title": "TORT SPARTAK (MEDOVIK CU CACAO) I Valerie&#39;s Food",
+        "channel": "Valerie's Food",
+        "views": 139257,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=VrkW4leCd6Y"
+      },
+      {
+        "id": "rE3lJs7GLew",
+        "title": "😁 ЗА ЧТО ГОРЛУКОВИЧ ПОЛЮБИЛ ГЕРМАНИЮ?",
+        "channel": "FC Spartak Moscow",
+        "views": 139850,
+        "score": 1.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=rE3lJs7GLew"
+      },
+      {
+        "id": "sA4sAS8dDrE",
+        "title": "ГОРЛУКОВИЧ: Марадона, золото Олимпиады и пиво с сосисками в перерыве | «Царский подкаст»",
+        "channel": "FC Spartak Moscow",
+        "views": 68380,
+        "score": 1.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=sA4sAS8dDrE"
+      }
+    ],
+    "youtube_score": 1.88,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "wkgt2UaJzRw",
+    "bandcamp_url": "https://beachcoma-recordings.bandcamp.com/album/spartak",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=858140961/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-22"
+  },
+  "Winger Fest : NIJINKIS": {
+    "youtube_video_id": "I2cB0WOmYs4",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-22"
+  },
+  "ADRENOCHROME": {
+    "youtube_candidates": [
+      {
+        "id": "OS_8VDgYumU",
+        "title": "Adrenochrome Explained",
+        "channel": "Stories by Thomas Jacob",
+        "views": 71886,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OS_8VDgYumU"
+      },
+      {
+        "id": "ocPtWtWfKWs",
+        "title": "The Adrenochrome Lie the Internet Won’t Stop Talking About",
+        "channel": "Jillian Michaels",
+        "views": 38447,
+        "score": 0.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ocPtWtWfKWs"
+      },
+      {
+        "id": "WmmGckS-Y8o",
+        "title": "Adrenochrome: Dark Conspiracy or the Real Reason Epstein’s Elite Stayed Untouchable?",
+        "channel": "Checklist Chuck",
+        "views": 14654,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WmmGckS-Y8o"
+      },
+      {
+        "id": "I7AFRiIao_A",
+        "title": "What is Adrenochrome? 06.05.2025",
+        "channel": "Happy Dave",
+        "views": 16508,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=I7AFRiIao_A"
+      },
+      {
+        "id": "7EkHiJLQWRQ",
+        "title": "What is Adrenochrome? | STUFF THEY DON&#39;T WANT YOU TO KNOW",
+        "channel": "Stuff They Don't Want You To Know",
+        "views": 94348,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7EkHiJLQWRQ"
+      },
+      {
+        "id": "dwXPiLghBEM",
+        "title": "Adrenochrome: The Shocking Truth About Their Rituals #shorts",
+        "channel": "Truth About History",
+        "views": 15888,
+        "score": 0.53,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=dwXPiLghBEM"
+      },
+      {
+        "id": "kbhiVPv6L3Y",
+        "title": "The Truth Behind the Adrenochrome Conspiracy Theory #life #shorts #reality",
+        "channel": "TruthBro",
+        "views": 202078,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=kbhiVPv6L3Y"
+      },
+      {
+        "id": "6qirwujdNtw",
+        "title": "Military Intelligence Knew About Adrenochrome Trafficking",
+        "channel": "Truth Hurts Show",
+        "views": 9212,
+        "score": 0.5,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6qirwujdNtw"
+      }
+    ],
+    "youtube_score": 0.66,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "kbhiVPv6L3Y",
+    "bandcamp_url": "https://adrenochromeoakland.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1703480938/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-23"
+  },
+  "BOCC": {
+    "youtube_candidates": [
+      {
+        "id": "RXDgxL9W5ug",
+        "title": "BOCC - Demolarium (Full Album 2026)",
+        "channel": "Death Madness",
+        "views": 5006,
+        "score": 0.46,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=RXDgxL9W5ug"
+      },
+      {
+        "id": "61fJDsNven4",
+        "title": "REACTION ฮักนะ My Boss (My Boss I Love You) EP.5 | Yoshi Rinrada",
+        "channel": "Yoshi Rinrada โยชิ รินรดา",
+        "views": 20155,
+        "score": 0.54,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=61fJDsNven4"
+      },
+      {
+        "id": "kBLGf1Z0I2U",
+        "title": "Bigg Boss Tamil 10 Shama 1st Live After Bigg Boss | BB Shama Speech About TTF Vasan, Jason Kaushi",
+        "channel": "Tamil Galatta Updates",
+        "views": 47929,
+        "score": 3.59,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=kBLGf1Z0I2U"
+      },
+      {
+        "id": "r7FIFP3WlX8",
+        "title": "BOCC &quot;Demolarium&quot; (Single 2026 Night Terrors Records)",
+        "channel": "NIGHT TERRORS RECORDS",
+        "views": 1024,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=r7FIFP3WlX8"
+      },
+      {
+        "id": "trbF4LlZIzQ",
+        "title": "HOW TO BEAT THE AURORA // New Boss Showcase &amp; Guide [Nullscape Glacial Grave]",
+        "channel": "Shaadth",
+        "views": 60369,
+        "score": 3.6,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=trbF4LlZIzQ"
+      },
+      {
+        "id": "Lcl-wKNEKrY",
+        "title": "Silk Boss x ABROAD BOSS (donkey Bwoy)Kraff diss ",
+        "channel": "Silk Boss Official",
+        "views": 170428,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Lcl-wKNEKrY"
+      },
+      {
+        "id": "7DYnAlf2yYs",
+        "title": "Jamie Carragher meets Mikel Arteta | Boss | Episode 5",
+        "channel": "Sky Sports Premier League",
+        "views": 706332,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7DYnAlf2yYs"
+      },
+      {
+        "id": "NtFIjn78lzE",
+        "title": "Demolarium",
+        "channel": "Bocc - Topic",
+        "views": 541,
+        "score": 1.34,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=NtFIjn78lzE"
+      }
+    ],
+    "youtube_score": 3.6,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "trbF4LlZIzQ",
+    "bandcamp_url": "https://bocc.bandcamp.com/music",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1024432367/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-23"
+  },
+  "CHIHUAS OF DEATH": {
+    "youtube_candidates": [
+      {
+        "id": "8dCEXlY8F2A",
+        "title": "Police: Buckhead dog sitter beat Chihuahua to death, dumped body now facing felony charges",
+        "channel": "WSB-TV",
+        "views": 2910,
+        "score": 0.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=8dCEXlY8F2A"
+      },
+      {
+        "id": "lfXa5XxSBpM",
+        "title": "What&#39;s Trending: Day of the dead feat Chihuahuas",
+        "channel": "Hawaii News Now",
+        "views": 1058,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=lfXa5XxSBpM"
+      },
+      {
+        "id": "6vn8zgzbscE",
+        "title": "Our Chihuahua Died Giving Birth To 6 Puppies | Goodbye Zoom! 🐶🥲",
+        "channel": "Sosyal Studies",
+        "views": 7995,
+        "score": 0.49,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6vn8zgzbscE"
+      },
+      {
+        "id": "Hn8V6c6U4Y0",
+        "title": "Chihuahuas dress up for Day of the Dead celebration in Mexico City",
+        "channel": "CBS New York",
+        "views": 6927,
+        "score": 0.48,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Hn8V6c6U4Y0"
+      },
+      {
+        "id": "HF_Xhb0klqY",
+        "title": "THE SUDDEN DEATH OF BLACK CHIHUAHUA PUPPY",
+        "channel": "Animals and Entertainment Vlogs",
+        "views": 1984,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=HF_Xhb0klqY"
+      },
+      {
+        "id": "_dPhmxCjccs",
+        "title": "Chihuahua of Death",
+        "channel": "Andrea Henderson",
+        "views": 78,
+        "score": 0.24,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=_dPhmxCjccs"
+      },
+      {
+        "id": "NFV1ruprPcI",
+        "title": "Chihuahuas spin on playing dead 🙃🤣🤣🤣",
+        "channel": "Mila The Chi",
+        "views": 23720,
+        "score": 0.55,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=NFV1ruprPcI"
+      },
+      {
+        "id": "902hHZlzvoo",
+        "title": "Chihuahuas show off ghoulish costumes for Day of the Dead in Mexico | Paraluman News",
+        "channel": "Paraluman News",
+        "views": 349,
+        "score": 3.32,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=902hHZlzvoo"
+      }
+    ],
+    "youtube_score": 3.32,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "902hHZlzvoo",
+    "bandcamp_url": "https://chihuasofdepths.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1938470172/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-23"
+  },
+  "MR MAD MOOSE": {
+    "youtube_candidates": [
+      {
+        "id": "wvZXOXUN98w",
+        "title": "Mr. Big Fat Mad Moose &amp; the Soulfamily - LIVE @ CITYSPEKTAKEL (Stadtfest) DELMENHORST",
+        "channel": "Gerd Wollnitz",
+        "views": 5631,
+        "score": 3.47,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=wvZXOXUN98w"
+      },
+      {
+        "id": "wT7KSARSL50",
+        "title": "Mr Mad Moose – Joe (2025) | Stoner Rock / Desert Rock",
+        "channel": "Mr Mad Moose",
+        "views": 119,
+        "score": 5.26,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=wT7KSARSL50"
+      },
+      {
+        "id": "1QdkyViLpeQ",
+        "title": "Mr Mad Moose – Full EP (2025) | Stoner Rock / Desert Rock",
+        "channel": "Mr Mad Moose",
+        "views": 520,
+        "score": 5.34,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=1QdkyViLpeQ"
+      },
+      {
+        "id": "woeXN_dpa1w",
+        "title": "Mr Mad Moose – Mr Mad Moose (EP 2025)",
+        "channel": "666MrDoom",
+        "views": 646,
+        "score": 0.35,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=woeXN_dpa1w"
+      },
+      {
+        "id": "xWvWVy5Mbyk",
+        "title": "Mr. Big Fat Mad Moose &amp; The Soulfamily     Rescue From Jail   1999",
+        "channel": "Sir Moose",
+        "views": 1038,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xWvWVy5Mbyk"
+      },
+      {
+        "id": "uD0oxtO2k5o",
+        "title": "Acting Tough",
+        "channel": "Mr Mad Moose - Topic",
+        "views": 7,
+        "score": 1.11,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uD0oxtO2k5o"
+      },
+      {
+        "id": "_dLFJ1x__h8",
+        "title": "Beerpocalypse",
+        "channel": "Mr Mad Moose - Topic",
+        "views": 0,
+        "score": 1.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=_dLFJ1x__h8"
+      },
+      {
+        "id": "EZZ4aQ6UB10",
+        "title": "Space Dwarf",
+        "channel": "Mr Mad Moose - Topic",
+        "views": 5,
+        "score": 1.1,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EZZ4aQ6UB10"
+      }
+    ],
+    "youtube_score": 5.34,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "1QdkyViLpeQ",
+    "bandcamp_url": "https://mrmadmoose.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=640232283/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-23"
+  },
+  "OSSERP": {
+    "youtube_candidates": [
+      {
+        "id": "lYq8xARsbgk",
+        "title": "OSSERP - OCCISIÓ AMB CARNATGE (VIDEOCLIP)",
+        "channel": "OSSERP",
+        "views": 1544,
+        "score": 5.4,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=lYq8xARsbgk"
+      },
+      {
+        "id": "mooFcbAQfKc",
+        "title": "ÓSSERP – Caça furtiva (Live in Barcelona, 11.09.2025) – Death Metal in Catalan!",
+        "channel": "Metal·lem!",
+        "views": 227,
+        "score": 3.29,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=mooFcbAQfKc"
+      },
+      {
+        "id": "Z9Gd_KgJizI",
+        "title": "ÓSSERP – El rival més fort (Live in Barcelona, 11.09.2025) – Catalan Death Metal!",
+        "channel": "Metal·lem!",
+        "views": 268,
+        "score": 3.3,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=Z9Gd_KgJizI"
+      },
+      {
+        "id": "RogY36FQAZk",
+        "title": "L&#39;INFINIT JOU DE L&#39;ATZAR",
+        "channel": "Ósserp - Topic",
+        "views": 337,
+        "score": 0.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=RogY36FQAZk"
+      },
+      {
+        "id": "4BcsycnnUKg",
+        "title": "Misery of Loss ft Osserp",
+        "channel": "Eight Ounces - Topic",
+        "views": 31,
+        "score": 0.19,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=4BcsycnnUKg"
+      },
+      {
+        "id": "grDSLzHdo2E",
+        "title": "ENTRE REGNES",
+        "channel": "OSSERP - Topic",
+        "views": 264,
+        "score": 1.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=grDSLzHdo2E"
+      },
+      {
+        "id": "FbM0ok8vSeM",
+        "title": "ÓSSERP- Baluerna (Sala Estraperlo 8-3-14)",
+        "channel": "Punkike Punk",
+        "views": 1420,
+        "score": 0.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=FbM0ok8vSeM"
+      },
+      {
+        "id": "lbrxYtAD32E",
+        "title": "Osserp-LES HOMILIES DEL DESENGANY[Official Stream](2026)SSB Exclusive",
+        "channel": "Superslam Bros",
+        "views": 271,
+        "score": 0.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=lbrxYtAD32E"
+      }
+    ],
+    "youtube_score": 5.4,
+    "youtube_validated": true,
+    "youtube_auto_validated": true,
+    "youtube_video_id": "lYq8xARsbgk",
+    "bandcamp_url": "https://osserp.bandcamp.com/album/els-nous-cants-de-la-sibil-la",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3054347656/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-23"
+  },
+  "Winger Fest : IRON LUNGS": {
+    "youtube_candidates": [
+      {
+        "id": "H96MEx73tDc",
+        "title": "Nirvana - Radio Friendly Unit Shifter (Live And Loud, Seattle / 1993)",
+        "channel": "NirvanaVEVO",
+        "views": 5237784,
+        "score": 3.84,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=H96MEx73tDc"
+      },
+      {
+        "id": "74mV9qwlCgg",
+        "title": "Aerosmith, YUNGBLUD - My Only Angel (Official Visualizer)",
+        "channel": "YUNGBLUDVEVO",
+        "views": 9863403,
+        "score": 0.87,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=74mV9qwlCgg"
+      },
+      {
+        "id": "wMK0E1QV2rg",
+        "title": "real",
+        "channel": "Miilato",
+        "views": 529530,
+        "score": 0.72,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=wMK0E1QV2rg"
+      },
+      {
+        "id": "cz_qoMXb-og",
+        "title": "How to convert India into a superpower nation ? | Nivin Pauly | Lyrical Dialogue | Banglore Days |",
+        "channel": "Ultimate Memer",
+        "views": 257870,
+        "score": 0.68,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=cz_qoMXb-og"
+      },
+      {
+        "id": "dxisbkoYA4g",
+        "title": "Why I Quit Smoking Cigars #cigars #cigarsdaily #pssita",
+        "channel": "Cigars Daily",
+        "views": 502297,
+        "score": 0.71,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=dxisbkoYA4g"
+      },
+      {
+        "id": "-65dGVe_J9U",
+        "title": "Best Hairstyles for Men 2026 | #shorts #viral #hairstyle",
+        "channel": "Naya Being",
+        "views": 723692,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=-65dGVe_J9U"
+      },
+      {
+        "id": "MIogmeGEIkQ",
+        "title": "The Konspirators - Holiday In Cambodia (live al Pecora Nera Festival)",
+        "channel": "The Konspirators",
+        "views": 159,
+        "score": 3.28,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=MIogmeGEIkQ"
+      },
+      {
+        "id": "nrhCZJaxp9w",
+        "title": "Just Radiohead Cover Bass",
+        "channel": "ZonaBass - Daniele Bianconi",
+        "views": 71,
+        "score": 0.23,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=nrhCZJaxp9w"
+      }
+    ],
+    "youtube_score": 3.84,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "H96MEx73tDc",
+    "bandcamp_url": "https://weareironlungs.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=189752266/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-23"
+  },
+  "CHEESECAKE": {
+    "youtube_candidates": [
+      {
+        "id": "3tUiagzSN5o",
+        "title": "🍰 Le Cheesecake",
+        "channel": "Philippe Etchebest",
+        "views": 399124,
+        "score": 0.7,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=3tUiagzSN5o"
+      },
+      {
+        "id": "tspdJ6hxqnc",
+        "title": "The Best New York Cheesecake Recipe | Emojoie Cuisine",
+        "channel": "Emojoie",
+        "views": 27154519,
+        "score": 0.93,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=tspdJ6hxqnc"
+      },
+      {
+        "id": "Mfig-pIyh-g",
+        "title": "Classic Cheesecake Recipe | Light and Creamy Cheesecake",
+        "channel": "The Cooking Foodie",
+        "views": 973179,
+        "score": 0.75,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Mfig-pIyh-g"
+      },
+      {
+        "id": "heid5-dD6Uc",
+        "title": "وصفة تشيزكيك بأسهل طريقة وبدون فرن وب5 مكونات فقط أروع وألذ مايكون❤️😋Cheesecake Lotus sans cuisson",
+        "channel": "Sahar MZ",
+        "views": 686501,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=heid5-dD6Uc"
+      },
+      {
+        "id": "7cTn7zQ50wY",
+        "title": "New York Baked Cheesecake Recipe By Food Fusion",
+        "channel": "Food Fusion",
+        "views": 154331,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=7cTn7zQ50wY"
+      },
+      {
+        "id": "5KzDltdMpaQ",
+        "title": "BASQUE CHEESECAKE Super Easy Recipe",
+        "channel": "Savor Easy",
+        "views": 649340,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=5KzDltdMpaQ"
+      },
+      {
+        "id": "KlKY_H4lJAA",
+        "title": "No-Bake Lotus Biscoff Cheesecake. Only 5 Ingredients. No Gelatine, No Eggs. Easy and Yummy!",
+        "channel": "Easy & Yummy",
+        "views": 2749335,
+        "score": 0.8,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=KlKY_H4lJAA"
+      },
+      {
+        "id": "xknGfzR3mX8",
+        "title": "I Spent 30 Years Making Cheesecake Wrong Until I Tried This Method",
+        "channel": "Chef Billy Parisi",
+        "views": 77879,
+        "score": 0.61,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xknGfzR3mX8"
+      }
+    ],
+    "youtube_score": 0.93,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "tspdJ6hxqnc",
+    "bandcamp_url": "https://moonharbour.bandcamp.com/album/cheesecake",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3662853776/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-24"
+  },
+  "DANS LA MACHINE DE STACKTRACE": {
+    "youtube_candidates": [
+      {
+        "id": "olHLPI8suB4",
+        "title": "Wake Up the Machine!",
+        "channel": "Stack Trace - Topic",
+        "views": 9,
+        "score": 0.12,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=olHLPI8suB4"
+      },
+      {
+        "id": "lCX4ywfr8ec",
+        "title": "Stack Trace - Wake Up The Machine! (Official Music Video)",
+        "channel": "Stack Trace Music",
+        "views": 0,
+        "score": 0.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=lCX4ywfr8ec"
+      },
+      {
+        "id": "uKdvVu8SNJI",
+        "title": "Coding agents can be stopped mid-action—Stacktrace adds a gate | Breach Protocol #Shorts",
+        "channel": "Breach Protocol: Inside the AI Blackbox",
+        "views": 17,
+        "score": 0.16,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uKdvVu8SNJI"
+      },
+      {
+        "id": "vIDNsXlEy6Y",
+        "title": "Roland TR-505 Rhythm Composer",
+        "channel": "STACKTRACE",
+        "views": 1233,
+        "score": 1.39,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=vIDNsXlEy6Y"
+      },
+      {
+        "id": "CYy-fbBZYmY",
+        "title": "03 Figure8 Stack OOM",
+        "channel": "Robert Long on YouTube",
+        "views": 146,
+        "score": 0.27,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=CYy-fbBZYmY"
+      },
+      {
+        "id": "8aN80THee6c",
+        "title": "Why AI Starts Copying Itself #animation",
+        "channel": "The Stack Trace",
+        "views": 119,
+        "score": 0.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=8aN80THee6c"
+      },
+      {
+        "id": "Q1toEvFVW0c",
+        "title": "TraceBug: capture a bug, Claude Code fixes it (free, open source)",
+        "channel": "TraceBug",
+        "views": 191,
+        "score": 0.29,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Q1toEvFVW0c"
+      },
+      {
+        "id": "AipXo7BljNE",
+        "title": "10,000 FAKE AI Skills Tricked Your Agent?!",
+        "channel": "StackTrace AI News",
+        "views": 13,
+        "score": 0.14,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=AipXo7BljNE"
+      }
+    ],
+    "youtube_score": 1.39,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "vIDNsXlEy6Y",
+    "bandcamp_url": "https://egregorecollective.bandcamp.com/track/ah-wa-ya-wan",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=879684458/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-24"
+  },
+  "DEADBANE X PRUNG": {
+    "youtube_candidates": [
+      {
+        "id": "6g3IHpWr4xk",
+        "title": "Thermostat Replacement | 2 Wire | Heat Only",
+        "channel": "Find Out",
+        "views": 84641,
+        "score": 0.62,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6g3IHpWr4xk"
+      }
+    ],
+    "youtube_score": 0.62,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "6g3IHpWr4xk",
+    "bandcamp_url": "https://bandcamp.com/pandaura",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3074712331/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-24"
+  },
+  "LOWS": {
+    "youtube_candidates": [
+      {
+        "id": "4kdaKZnRtLQ",
+        "title": "SZA - Low (Official Video) ft. Travis Scott ",
+        "channel": "SZA",
+        "views": 938076,
+        "score": 0.75,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=4kdaKZnRtLQ"
+      },
+      {
+        "id": "onHQN4LHRU4",
+        "title": "Pink Sweat$ - Lows [Official Music Video]",
+        "channel": "Pink Sweats",
+        "views": 3934878,
+        "score": 0.82,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=onHQN4LHRU4"
+      },
+      {
+        "id": "Es7hLsV0QkU",
+        "title": "Prinz - Highs &amp; Lows (Lyrics) &quot;you know that i&#39;ll be there for the highs and lows&quot;",
+        "channel": "BangersOnly",
+        "views": 31370719,
+        "score": 0.94,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Es7hLsV0QkU"
+      },
+      {
+        "id": "U2waT9TxPU0",
+        "title": "Flo Rida - Low (feat. T-Pain) [Official Video]",
+        "channel": "Flo Rida Videos",
+        "views": 696677281,
+        "score": 1.11,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=U2waT9TxPU0"
+      },
+      {
+        "id": "fIxExK1IsjY",
+        "title": "Viktor Sheen – Lows (Text)",
+        "channel": "Viktor Sheen",
+        "views": 757791,
+        "score": 0.73,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=fIxExK1IsjY"
+      },
+      {
+        "id": "xf7Fei3Tql8",
+        "title": "Bitcoin Social Interest Hits Historic Lows",
+        "channel": "Benjamin Cowen",
+        "views": 106910,
+        "score": 0.63,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xf7Fei3Tql8"
+      },
+      {
+        "id": "iTRyz2dN5hs",
+        "title": "Pink Sweat$ - Lows [Official Audio]",
+        "channel": "Pink Sweats",
+        "views": 1244961,
+        "score": 0.76,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=iTRyz2dN5hs"
+      },
+      {
+        "id": "CxPc1Q3-0zc",
+        "title": "Flo Rida feat. T-Pain - Low | Lyrics",
+        "channel": "Dark City Sounds",
+        "views": 104025676,
+        "score": 1.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=CxPc1Q3-0zc"
+      }
+    ],
+    "youtube_score": 1.11,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "U2waT9TxPU0",
+    "bandcamp_url": "https://lowes.bandcamp.com/track/awake-at-night",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1941931645/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-24"
+  },
+  "WHOOSH?": {
+    "youtube_candidates": [
+      {
+        "id": "94f_1PRcXzk",
+        "title": "Utang Whoosh ke China Jadi 80 Tahun, Good Deal or Bad Deal? | FILONOMICS E100",
+        "channel": "Kompas.com",
+        "views": 42913,
+        "score": 0.58,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=94f_1PRcXzk"
+      },
+      {
+        "id": "0zzfy3ifRJg",
+        "title": "Ayo Naik Whoosh! 🚄 Lagu Anak Kereta Tercepat di Indonesia (Animasi 3D)",
+        "channel": "Migu",
+        "views": 33958,
+        "score": 0.57,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=0zzfy3ifRJg"
+      },
+      {
+        "id": "KZw4E1yp6rQ",
+        "title": "Full Speed Ahead: Whoosh Passing Karawang 🚄⚡",
+        "channel": "Life at a Glance",
+        "views": 2714,
+        "score": 0.43,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=KZw4E1yp6rQ"
+      },
+      {
+        "id": "Ske70bT0q9w",
+        "title": "Jakarta&#39;s FIRST CLASS Bullet Train To Bandung - WHOOSH 🇮🇩💨",
+        "channel": "Rhea Shanika",
+        "views": 192176,
+        "score": 0.66,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Ske70bT0q9w"
+      },
+      {
+        "id": "EpTn8F8aWns",
+        "title": "Long Cinematic Whoosh Sound Effect",
+        "channel": "YouTube Sound Effects",
+        "views": 2397199,
+        "score": 0.8,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=EpTn8F8aWns"
+      },
+      {
+        "id": "w_Knwz6Ll9Q",
+        "title": "Apa pendapat VTuber Jepang setelah naik Whoosh!?【IDVlog】",
+        "channel": "落乃いなほ-Ochinai Inaho-",
+        "views": 152425,
+        "score": 0.65,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=w_Knwz6Ll9Q"
+      },
+      {
+        "id": "ceCeFJzVYs0",
+        "title": "Whoosh 350 KM/Jam Kena Hujan Lebat, Dibatasi Jadi Berapa? #Whoosh #Hujan #shorts",
+        "channel": "Rodapedia",
+        "views": 14330,
+        "score": 0.52,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ceCeFJzVYs0"
+      },
+      {
+        "id": "yXF1EC1I3eU",
+        "title": "Naik Whoosh ke Bandung",
+        "channel": "kevinchocs",
+        "views": 63791,
+        "score": 0.6,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=yXF1EC1I3eU"
+      }
+    ],
+    "youtube_score": 0.8,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "EpTn8F8aWns",
+    "bandcamp_url": "https://thestroppies.bandcamp.com/album/whoosh",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2058174014/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-24"
+  },
+  "Winger Fest : SPOOKY CHERRY BLOSSOM": {
+    "youtube_candidates": [
+      {
+        "id": "OjyZKfdwlng",
+        "title": "Warrant - Cherry Pie (Official Video)",
+        "channel": "WarrantVEVO",
+        "views": 78521437,
+        "score": 0.99,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=OjyZKfdwlng"
+      },
+      {
+        "id": "JeLB_NYjIHU",
+        "title": "Christmas Light Show 2026",
+        "channel": "Ohio Lights",
+        "views": 615216,
+        "score": 3.72,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=JeLB_NYjIHU"
+      },
+      {
+        "id": "Vk7IqwP0ubU",
+        "title": "*EASY TUTORIAL* HOW TO GET SNOWFLAKES FAST IN DTI WINTER 2026 UPDATE! || #dresstoimpress #dti",
+        "channel": "Earthqwacks",
+        "views": 303767,
+        "score": 0.69,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=Vk7IqwP0ubU"
+      },
+      {
+        "id": "hYCuxOKTugk",
+        "title": "6 MILLION GINGERBREAD Shopping Spree!! | Roblox Adopt Me Christmas 2025 | Riivv3r",
+        "channel": "Riivv3r",
+        "views": 125891,
+        "score": 0.64,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hYCuxOKTugk"
+      },
+      {
+        "id": "ksGiLaIx39c",
+        "title": "Seasons Song for Kids (Autumn Version) 🍂 | Pancake Manor",
+        "channel": "Pancake Manor - Kids Songs",
+        "views": 12492958,
+        "score": 0.89,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ksGiLaIx39c"
+      },
+      {
+        "id": "uhbpMCZTe8c",
+        "title": "Geese: Tiny Desk Concert",
+        "channel": "NPR Music",
+        "views": 2286714,
+        "score": 3.79,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=uhbpMCZTe8c"
+      },
+      {
+        "id": "XK2Z8ZEB1ig",
+        "title": "Day 2/7 of Winter Outfits ❄️ #outfitideas",
+        "channel": "Ishita Khanna",
+        "views": 2534355,
+        "score": 0.8,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=XK2Z8ZEB1ig"
+      },
+      {
+        "id": "_DztOU9e1gg",
+        "title": "Primus - Those Damn Blue Collar Tweekers | Live at Woodstock &#39;94 Highlights (1994)",
+        "channel": "Alt Vault",
+        "views": 2113024,
+        "score": 3.79,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=_DztOU9e1gg"
+      }
+    ],
+    "youtube_score": 3.79,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "uhbpMCZTe8c",
+    "bandcamp_url": "https://bandcamp.com/EmbeddedPlayer/album=4036872307/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3065804284/transparent=true/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4036872307/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-24"
+  },
+  "CONTROLLTEK": {
+    "youtube_candidates": [
+      {
+        "id": "B26xpGpdI1Y",
+        "title": "Desentupidora Esgoto - Controlltec Desentupidora - Desentupimento de esgoto",
+        "channel": "Controlltec Desentupiodora",
+        "views": 7556,
+        "score": 0.48,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=B26xpGpdI1Y"
+      },
+      {
+        "id": "w7RXJFJv5Pc",
+        "title": "Desentupir ralo, Hidrojateamento, Desentupir esgoto, Desentupimento ralo - Controlltec Desentupidora",
+        "channel": "Controlltec Desentupiodora",
+        "views": 56,
+        "score": 0.22,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=w7RXJFJv5Pc"
+      },
+      {
+        "id": "WZpbuR3bg5M",
+        "title": "Desentupir esgoto, Desentupimento ralo, Desentupidora pia - Controlltec Desentupidora",
+        "channel": "Controlltec Desentupiodora",
+        "views": 11493,
+        "score": 0.51,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=WZpbuR3bg5M"
+      },
+      {
+        "id": "kFniBJTuXXA",
+        "title": "Desentupidora 24 horas em São Paulo - Controlltec Desentupidora",
+        "channel": "Controlltec Desentupiodora",
+        "views": 424,
+        "score": 0.33,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=kFniBJTuXXA"
+      },
+      {
+        "id": "LofZ8mqG18c",
+        "title": "Desentupir pia, Desentupimento vaso, Desentupidora Fossa - Controlltec Desentupidora",
+        "channel": "Controlltec Desentupiodora",
+        "views": 121,
+        "score": 0.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=LofZ8mqG18c"
+      },
+      {
+        "id": "snKIrvBYmYs",
+        "title": "Controlltec Desentupidora - Desentupidora 24 horas em São Paulo",
+        "channel": "Controlltec Desentupiodora",
+        "views": 1996,
+        "score": 0.41,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=snKIrvBYmYs"
+      },
+      {
+        "id": "uvpNge8mghI",
+        "title": "Wacom Intuos Pro - Liberte sua imaginação",
+        "channel": "Controlltec Brasil",
+        "views": 86,
+        "score": 0.24,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=uvpNge8mghI"
+      },
+      {
+        "id": "UgJQpEwTUek",
+        "title": "Desentupidora em São Paulo - Controlltec Desentupidora",
+        "channel": "Controlltec Desentupiodora",
+        "views": 100,
+        "score": 0.25,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=UgJQpEwTUek"
+      }
+    ],
+    "youtube_score": 0.51,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "WZpbuR3bg5M",
+    "bandcamp_url": "",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-29"
+  },
+  "JESSIE_V1000": {
+    "youtube_candidates": [
+      {
+        "id": "m9eUCWyyLZU",
+        "title": "John dans la baleine",
+        "channel": "Jessie_V1000",
+        "views": 39,
+        "score": 2.2,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=m9eUCWyyLZU"
+      },
+      {
+        "id": "UCuYdwlGy8Y",
+        "title": "Kachou - Live Festa tudo Bem festival",
+        "channel": "Jessie_V1000",
+        "views": 93,
+        "score": 5.25,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=UCuYdwlGy8Y"
+      },
+      {
+        "id": "O7_RTRct5jk",
+        "title": "Chico Buarque  -  Samba E Amor (Kachou cover)",
+        "channel": "Jessie_V1000",
+        "views": 111,
+        "score": 2.26,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=O7_RTRct5jk"
+      },
+      {
+        "id": "hW5geyyRHwg",
+        "title": "Berceuse pour cachalot - Kachou",
+        "channel": "Jessie_V1000",
+        "views": 188,
+        "score": 2.28,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hW5geyyRHwg"
+      },
+      {
+        "id": "ueRS-xUI4Ao",
+        "title": "Kachou - Carte blanche Loop Session Toulouse",
+        "channel": "Jessie_V1000",
+        "views": 715,
+        "score": 5.36,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=ueRS-xUI4Ao"
+      }
+    ],
+    "youtube_score": 5.36,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "ueRS-xUI4Ao",
+    "bandcamp_url": "https://bandcamp.com/EmbeddedPlayer/v=2/track=92373717/size=short/bgcol=FFFFFF/linkcol=0687f5/",
+    "bandcamp_embed_url": "",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-30"
+  },
+  "LYSA EN SOLO": {
+    "youtube_candidates": [
+      {
+        "id": "t6CRu8kEVpE",
+        "title": "LYSA - Ta Voix l LIVING WORSHIP l 2026                      Chanson d’adoration chrétienne ",
+        "channel": "LYSA",
+        "views": 1729,
+        "score": 1.4,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=t6CRu8kEVpE"
+      },
+      {
+        "id": "hdY17ZdiUNk",
+        "title": "Lysa Ritual Review - Does it Work or a Scam?",
+        "channel": "Verify Beta",
+        "views": 954,
+        "score": 0.37,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=hdY17ZdiUNk"
+      },
+      {
+        "id": "oe4XJ851oOk",
+        "title": "LiSA『ReawakeR (feat. Felix of Stray Kids)』MUSiC CLiP",
+        "channel": "LiSA Official YouTube",
+        "views": 59663628,
+        "score": 0.97,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=oe4XJ851oOk"
+      },
+      {
+        "id": "w62vZn2VgkM",
+        "title": "LILI&#39;s FILM #1 - LISA Dance Performance Video",
+        "channel": "Lilifilm Official",
+        "views": 49076091,
+        "score": 0.96,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=w62vZn2VgkM"
+      },
+      {
+        "id": "awkkyBH2zEo",
+        "title": "LISA - &#39;LALISA&#39; M/V",
+        "channel": "BLACKPINK",
+        "views": 788790081,
+        "score": 1.11,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=awkkyBH2zEo"
+      },
+      {
+        "id": "ZJ6QQLDIzrI",
+        "title": "LISA - &#39;LALISA&#39; DANCE PRACTICE VIDEO",
+        "channel": "BLACKPINK",
+        "views": 101229145,
+        "score": 1.0,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=ZJ6QQLDIzrI"
+      },
+      {
+        "id": "FCQw99j3cJw",
+        "title": "Finale Solo Lysa",
+        "channel": "mystercam33",
+        "views": 10,
+        "score": 0.13,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=FCQw99j3cJw"
+      },
+      {
+        "id": "aU416zkQqEY",
+        "title": "Lysa Arryn, 12 años después | Kate Dickie #Shorts",
+        "channel": "withintrendes",
+        "views": 1145,
+        "score": 0.38,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=aU416zkQqEY"
+      }
+    ],
+    "youtube_score": 1.4,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "t6CRu8kEVpE",
+    "bandcamp_url": "https://soloansamblis.bandcamp.com/music",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1888058853/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-30"
+  },
+  "MADCHAMB": {
+    "youtube_candidates": [
+      {
+        "id": "1qfZ2-iWh5w",
+        "title": "The Door - .madchamb [Official Music Video]",
+        "channel": "madchamb",
+        "views": 2971,
+        "score": 5.43,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=1qfZ2-iWh5w"
+      },
+      {
+        "id": "B5qyw4hwmvU",
+        "title": "The Door",
+        "channel": "madchamb - Topic",
+        "views": 387,
+        "score": 1.32,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=B5qyw4hwmvU"
+      },
+      {
+        "id": "mcCKbB4Jr-A",
+        "title": "Despicable",
+        "channel": "madchamb - Topic",
+        "views": 425,
+        "score": 1.33,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=mcCKbB4Jr-A"
+      },
+      {
+        "id": "43jpLns0vz4",
+        "title": ".madchamb (live) - 12 12 2026 - little o clock #altrock #live #toulouse #music #livemusic",
+        "channel": "madchamb",
+        "views": 35,
+        "score": 5.19,
+        "live": 1,
+        "url": "https://www.youtube.com/watch?v=43jpLns0vz4"
+      },
+      {
+        "id": "yqSoK4T-nKA",
+        "title": "Tomorrow Me",
+        "channel": "madchamb - Topic",
+        "views": 145,
+        "score": 1.27,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=yqSoK4T-nKA"
+      },
+      {
+        "id": "6KxZN7mFOus",
+        "title": "Ease The Pain",
+        "channel": "madchamb - Topic",
+        "views": 137,
+        "score": 1.27,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=6KxZN7mFOus"
+      },
+      {
+        "id": "xO8wpHKqcbQ",
+        "title": "Essential",
+        "channel": "madchamb - Topic",
+        "views": 184,
+        "score": 1.28,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=xO8wpHKqcbQ"
+      },
+      {
+        "id": "BzNVn4r5l2c",
+        "title": "We Can Get Away",
+        "channel": "madchamb - Topic",
+        "views": 238,
+        "score": 1.3,
+        "live": 0,
+        "url": "https://www.youtube.com/watch?v=BzNVn4r5l2c"
+      }
+    ],
+    "youtube_score": 5.43,
+    "youtube_auto_validated": false,
+    "youtube_video_id": "1qfZ2-iWh5w",
+    "bandcamp_url": "https://madchamb.bandcamp.com/",
+    "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3283809439/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
+    "bandcamp_searched": true,
+    "event_date": "2027-01-30"
   }
 }
