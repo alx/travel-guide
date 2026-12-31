@@ -49537,13 +49537,14 @@
     ],
     "youtube_score": 0.62,
     "youtube_auto_validated": false,
-    "youtube_video_id": "vrORjXtqFa4",
+    "youtube_video_id": "",
     "bandcamp_url": "https://fliessgewaesser.bandcamp.com/",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2141194684/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
     "event_date": "2027-01-11",
     "youtube_rejected_ids": [
-      "5-0lXWJsPYI"
+      "5-0lXWJsPYI",
+      "vrORjXtqFa4"
     ],
     "youtube_validated": false
   },
