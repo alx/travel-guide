@@ -48838,11 +48838,15 @@
     "youtube_validated": false
   },
   "Winger Fest : 6PHONÉS": {
-    "youtube_video_id": "I2cB0WOmYs4",
+    "youtube_video_id": "",
     "bandcamp_url": "",
     "bandcamp_embed_url": "",
     "bandcamp_searched": true,
-    "event_date": "2027-01-08"
+    "event_date": "2027-01-08",
+    "youtube_rejected_ids": [
+      "I2cB0WOmYs4"
+    ],
+    "youtube_validated": false
   },
   "BIG TIME": {
     "youtube_candidates": [
