@@ -48827,11 +48827,15 @@
     ],
     "youtube_score": 0.71,
     "youtube_auto_validated": false,
-    "youtube_video_id": "l-0dciDUymw",
+    "youtube_video_id": "",
     "bandcamp_url": "https://t0rphy.bandcamp.com/album/toxine",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=4119664316/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2027-01-08"
+    "event_date": "2027-01-08",
+    "youtube_rejected_ids": [
+      "l-0dciDUymw"
+    ],
+    "youtube_validated": false
   },
   "Winger Fest : 6PHONÉS": {
     "youtube_video_id": "I2cB0WOmYs4",
