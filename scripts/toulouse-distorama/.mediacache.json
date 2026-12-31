@@ -49023,7 +49023,10 @@
     "bandcamp_url": "https://nickhollow.bandcamp.com/",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2412836008/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2027-01-09"
+    "event_date": "2027-01-09",
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-12-31"
   },
   "Winger Fest : DONC": {
     "youtube_candidates": [
