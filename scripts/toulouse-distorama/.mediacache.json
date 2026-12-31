@@ -49362,11 +49362,15 @@
     ],
     "youtube_score": 0.6,
     "youtube_auto_validated": false,
-    "youtube_video_id": "3ooVcuj_dqI",
+    "youtube_video_id": "",
     "bandcamp_url": "https://winterwonderbandfolk.bandcamp.com/album/joy-illimited",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=913252562/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2027-01-10"
+    "event_date": "2027-01-10",
+    "youtube_rejected_ids": [
+      "3ooVcuj_dqI"
+    ],
+    "youtube_validated": false
   },
   "ABOVE THE TREE": {
     "youtube_candidates": [
