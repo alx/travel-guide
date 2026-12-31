@@ -1480,7 +1480,11 @@
       }
     ],
     "youtube_score": 5.38,
-    "youtube_auto_validated": false
+    "youtube_auto_validated": false,
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-12-31",
+    "event_date": "2027-01-08"
   },
   "TINA": {
     "youtube_video_id": "",
