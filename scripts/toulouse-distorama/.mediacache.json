@@ -49275,11 +49275,15 @@
     ],
     "youtube_score": 0.79,
     "youtube_auto_validated": false,
-    "youtube_video_id": "F0XnpVMMxSE",
+    "youtube_video_id": "",
     "bandcamp_url": "https://sitsushitech.bandcamp.com/music",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=3106438191/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2027-01-10"
+    "event_date": "2027-01-10",
+    "youtube_rejected_ids": [
+      "F0XnpVMMxSE"
+    ],
+    "youtube_validated": false
   },
   "Winger Fest : JEDAM": {
     "youtube_candidates": [
