@@ -48932,11 +48932,15 @@
     "event_date": "2027-01-09"
   },
   "GEARGEIST COLLECTIF": {
-    "youtube_video_id": "MJz5hyQTbN4",
+    "youtube_video_id": "",
     "bandcamp_url": "https://collectifmetieratisser.bandcamp.com/",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1247079763/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2027-01-09"
+    "event_date": "2027-01-09",
+    "youtube_rejected_ids": [
+      "MJz5hyQTbN4"
+    ],
+    "youtube_validated": false
   },
   "NICK HOLLOW": {
     "youtube_candidates": [
