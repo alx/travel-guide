@@ -49458,7 +49458,10 @@
     "bandcamp_url": "https://abovethetree1.bandcamp.com/",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=88288799/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
-    "event_date": "2027-01-11"
+    "event_date": "2027-01-11",
+    "youtube_validated": true,
+    "youtube_validated_via": "discord-reaction",
+    "youtube_validated_at": "2026-12-31"
   },
   "FLIESSGEWÄSSER": {
     "youtube_candidates": [
