@@ -48938,14 +48938,15 @@
     "event_date": "2027-01-09"
   },
   "GEARGEIST COLLECTIF": {
-    "youtube_video_id": "dsYA-yXdmBs",
+    "youtube_video_id": "",
     "bandcamp_url": "https://collectifmetieratisser.bandcamp.com/",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1247079763/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
     "event_date": "2027-01-09",
     "youtube_rejected_ids": [
       "MJz5hyQTbN4",
-      "t_mbyHObRDA"
+      "t_mbyHObRDA",
+      "dsYA-yXdmBs"
     ],
     "youtube_validated": false
   },
