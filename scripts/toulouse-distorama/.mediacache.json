@@ -49373,14 +49373,15 @@
     ],
     "youtube_score": 0.66,
     "youtube_auto_validated": false,
-    "youtube_video_id": "UQaKzMuyjlE",
+    "youtube_video_id": "",
     "bandcamp_url": "https://oakheartproductions.bandcamp.com/album/hymne-to-a-dismal-starre",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1927783033/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
     "event_date": "2027-01-10",
     "youtube_rejected_ids": [
       "3ooVcuj_dqI",
-      "f-bUVOJDqyI"
+      "f-bUVOJDqyI",
+      "UQaKzMuyjlE"
     ],
     "youtube_validated": false
   },
