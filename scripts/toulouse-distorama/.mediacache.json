@@ -48574,13 +48574,14 @@
     ],
     "youtube_score": 1.58,
     "youtube_auto_validated": false,
-    "youtube_video_id": "pszfbHr8gSQ",
+    "youtube_video_id": "",
     "bandcamp_url": "https://elnegocito.bandcamp.com/track/gifle",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2607914975/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
     "event_date": "2027-01-08",
     "youtube_rejected_ids": [
-      "PFWie2iG8U0"
+      "PFWie2iG8U0",
+      "pszfbHr8gSQ"
     ],
     "youtube_validated": false
   },
