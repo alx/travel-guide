@@ -49196,14 +49196,15 @@
     ],
     "youtube_score": 0.41,
     "youtube_auto_validated": false,
-    "youtube_video_id": "QXAtShJnS_M",
+    "youtube_video_id": "",
     "bandcamp_url": "https://bandcamp.com/MelitaJay",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=2804828422/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
     "event_date": "2027-01-10",
     "youtube_rejected_ids": [
       "nj-tNSH6znI",
-      "Kx2xLA1xKYs"
+      "Kx2xLA1xKYs",
+      "QXAtShJnS_M"
     ],
     "youtube_validated": false
   },
