@@ -49900,13 +49900,14 @@
     ],
     "youtube_score": 0.37,
     "youtube_auto_validated": false,
-    "youtube_video_id": "K137k4sHL6o",
+    "youtube_video_id": "",
     "bandcamp_url": "https://adev.bandcamp.com/album/vestibulaire-solidaire",
     "bandcamp_embed_url": "https://bandcamp.com/EmbeddedPlayer/album=1386240698/size=small/bgcol=111111/linkcol=ffffff/transparent=true/",
     "bandcamp_searched": true,
     "event_date": "2027-01-15",
     "youtube_rejected_ids": [
-      "nh8OffYVGpk"
+      "nh8OffYVGpk",
+      "K137k4sHL6o"
     ],
     "youtube_validated": false
   },
